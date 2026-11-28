@@ -3526,3 +3526,30 @@ report_et,report_utc,game_date,game_time_et,matchup,team,player,status,prev_stat
 2026-11-27 20:45,2026-11-28 01:45,2026-11-27,09:30,LAL@SAS,San Antonio Spurs,De'Aaron Fox,Available,Questionable,-,status
 2026-11-27 20:45,2026-11-28 01:45,2026-11-27,09:30,LAL@SAS,San Antonio Spurs,Dylan Harper,Available,Questionable,-,status
 2026-11-27 20:45,2026-11-28 01:45,2026-11-27,09:30,LAL@SAS,San Antonio Spurs,David Jones Garcia,Out,,G League - Two-Way,new
+2026-11-28 12:30,2026-11-28 17:30,2026-11-28,08:30,PHI@HOU,Houston Rockets,Steven Adams,Out,Questionable,Injury/Illness - Right Patellofemoral Pain,status
+2026-11-28 13:00,2026-11-28 18:00,2026-11-28,06:00,BKN@CHA,Brooklyn Nets,Tyler Bilodeau,Out,,G League - Two-Way,new
+2026-11-28 13:00,2026-11-28 18:00,2026-11-28,06:00,BKN@CHA,Brooklyn Nets,Joshua Jefferson,Out,,G League - On Assignment,new
+2026-11-28 13:00,2026-11-28 18:00,2026-11-28,06:00,BKN@CHA,Brooklyn Nets,Drake Powell,Out,,G League - On Assignment,new
+2026-11-28 13:00,2026-11-28 18:00,2026-11-28,06:00,BKN@CHA,Brooklyn Nets,Nolan Traore,Out,,Injury/Illness - Right Hamstring Strain,new
+2026-11-28 13:00,2026-11-28 18:00,2026-11-28,06:00,BKN@CHA,Brooklyn Nets,Moritz Wagner,Out,,Injury/Illness - Left Knee Injury Management,new
+2026-11-28 13:00,2026-11-28 18:00,2026-11-28,06:00,BKN@CHA,Charlotte Hornets,Grayson Allen,Probable,Questionable,Concussion Protocol,status
+2026-11-28 13:00,2026-11-28 18:00,2026-11-28,06:00,BKN@CHA,Charlotte Hornets,Ryan Kalkbrenner,Available,Probable,Injury/Illness - Left Hip Soreness / Tightness,status
+2026-11-28 13:15,2026-11-28 18:15,2026-11-28,08:00,IND@CHI,Chicago Bulls,Josh Giddey,Questionable,,Injury/Illness - Right Ankle Soreness,new
+2026-11-28 13:15,2026-11-28 18:15,2026-11-28,08:00,IND@CHI,Chicago Bulls,Dailyn Swain,Questionable,Out,G League - On Assignment,status
+2026-11-28 14:00,2026-11-28 19:00,2026-11-28,08:00,IND@CHI,Indiana Pacers,Johnny Furphy,Out,,Injury/Illness - Right ACL Repair / Surgery,new
+2026-11-28 14:00,2026-11-28 19:00,2026-11-28,08:00,IND@CHI,Indiana Pacers,Tyrese Haliburton,Out,,Injury/Illness - Left Hamstring Strain,new
+2026-11-28 14:00,2026-11-28 19:00,2026-11-28,08:00,IND@CHI,Indiana Pacers,Quenton Jackson,Out,,Personal Reasons,new
+2026-11-28 14:00,2026-11-28 19:00,2026-11-28,08:00,IND@CHI,Indiana Pacers,T.J. McConnell,Questionable,,Injury/Illness - Left Hamstring Injury Management,new
+2026-11-28 14:00,2026-11-28 19:00,2026-11-28,08:00,IND@CHI,Indiana Pacers,Ben Sheppard,Out,,Injury/Illness - Left Meniscus Surgery,new
+2026-11-28 14:00,2026-11-28 19:00,2026-11-28,08:30,PHI@HOU,Philadelphia 76ers,Dominick Barlow,Out,,Injury/Illness - Low Back Injury Management,new
+2026-11-28 14:00,2026-11-28 19:00,2026-11-28,08:30,PHI@HOU,Philadelphia 76ers,Jaylen Brown,Out,,Injury/Illness - Left Hamstring Injury Management,new
+2026-11-28 14:00,2026-11-28 19:00,2026-11-28,08:30,PHI@HOU,Philadelphia 76ers,Kentavious Caldwell-Pope,Questionable,,Injury/Illness - Left Hand Sprain,new
+2026-11-28 14:00,2026-11-28 19:00,2026-11-28,08:30,PHI@HOU,Philadelphia 76ers,Joel Embiid,Out,,Injury/Illness - Right Foot Plantar Fascia Injury Management,new
+2026-11-28 14:00,2026-11-28 19:00,2026-11-28,08:30,PHI@HOU,Philadelphia 76ers,Ariel Hukporti,Out,,Injury/Illness - Right Achilles Tendon Rupture / Tear,new
+2026-11-28 14:00,2026-11-28 19:00,2026-11-28,08:30,PHI@HOU,Philadelphia 76ers,LeBron James,Out,,Injury/Illness - Low Back/Sciatica Management,new
+2026-11-28 14:00,2026-11-28 19:00,2026-11-28,08:30,PHI@HOU,Philadelphia 76ers,Dean Wade,Out,,Injury/Illness - Left Hamstring Injury Management,new
+2026-11-28 14:30,2026-11-28 19:30,2026-11-28,08:00,OKC@MIL,Milwaukee Bucks,Tyler Herro,Out,,Injury/Illness - Right Foot Inflammation / Soreness,new
+2026-11-28 14:30,2026-11-28 19:30,2026-11-28,08:00,OKC@MIL,Milwaukee Bucks,Kasparas Jakucionis,Out,,Injury/Illness - Left Ankle Tenosynovitis,new
+2026-11-28 14:30,2026-11-28 19:30,2026-11-28,08:00,OKC@MIL,Milwaukee Bucks,Jaime Jaquez Jr.,Out,,Injury/Illness - Right Ankle Impingement,new
+2026-11-28 14:30,2026-11-28 19:30,2026-11-28,08:00,OKC@MIL,Milwaukee Bucks,Kyle Kuzma,Out,,Injury/Illness - Left Foot Inflammation / Soreness,new
+2026-11-28 14:30,2026-11-28 19:30,2026-11-28,08:00,OKC@MIL,Milwaukee Bucks,Bogoljub Markovic,Out,,G League - On Assignment,new
