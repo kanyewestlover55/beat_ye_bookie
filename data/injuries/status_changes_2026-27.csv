@@ -3515,3 +3515,14 @@ report_et,report_utc,game_date,game_time_et,matchup,team,player,status,prev_stat
 2026-11-27 20:00,2026-11-28 01:00,2026-11-27,09:00,DAL@PHX,Phoenix Suns,Duop Reath,Out,,G League - Two-Way,new
 2026-11-27 20:00,2026-11-28 01:00,2026-11-27,09:00,DAL@PHX,Phoenix Suns,Pat Spencer,Out,,G League - Two-Way,new
 2026-11-27 20:00,2026-11-28 01:00,2026-11-27,09:00,DAL@PHX,Phoenix Suns,Drew Timme,Out,,G League - Two-Way,new
+2026-11-27 20:15,2026-11-28 01:15,2026-11-27,09:30,NOP@LAC,New Orleans Pelicans,Bennedict Mathurin,Out,Doubtful,Injury/Illness - Left Plantar Fasciitis,status
+2026-11-27 20:15,2026-11-28 01:15,2026-11-27,09:30,NOP@LAC,New Orleans Pelicans,Trendon Watford,Available,Probable,Injury/Illness - Right Ankle Sprain,status
+2026-11-27 20:15,2026-11-28 01:15,2026-11-27,09:30,NOP@LAC,LA Clippers,Cam Christie,Out,Questionable,G League - Two-Way,status
+2026-11-27 20:15,2026-11-28 01:15,2026-11-27,09:30,NOP@LAC,LA Clippers,Nick Martinelli,Available,Questionable,G League - Two-Way,status
+2026-11-27 20:15,2026-11-28 01:15,2026-11-27,09:30,NOP@LAC,LA Clippers,Jalen Pickett,Out,Questionable,G League - Two-Way,status
+2026-11-27 20:30,2026-11-28 01:30,2026-11-27,09:30,DEN@UTA,Utah Jazz,Mo Bamba,Out,Questionable,Injury/Illness - Illness,status
+2026-11-27 20:30,2026-11-28 01:30,2026-11-27,09:30,DEN@UTA,Utah Jazz,Jaxson Hayes,Available,Questionable,Injury/Illness - Left Knee Strain,status
+2026-11-27 20:30,2026-11-28 01:30,2026-11-27,09:30,DEN@UTA,Utah Jazz,Jusuf Nurkic,Available,Questionable,Injury/Illness - Right 2nd Plantar Plate Tear,status
+2026-11-27 20:45,2026-11-28 01:45,2026-11-27,09:30,LAL@SAS,San Antonio Spurs,De'Aaron Fox,Available,Questionable,-,status
+2026-11-27 20:45,2026-11-28 01:45,2026-11-27,09:30,LAL@SAS,San Antonio Spurs,Dylan Harper,Available,Questionable,-,status
+2026-11-27 20:45,2026-11-28 01:45,2026-11-27,09:30,LAL@SAS,San Antonio Spurs,David Jones Garcia,Out,,G League - Two-Way,new
