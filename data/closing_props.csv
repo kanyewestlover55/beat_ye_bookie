@@ -23656,3 +23656,121 @@ captured_utc,minutes_to_tip,event_id,commence_utc,away,home,book,market,player,s
 2026-11-27T23:59:21Z,40.6,5b64071f3e3bf67b0fdea8d1ac81d0ec,2026-11-28T00:40:00Z,Philadelphia 76ers,Indiana Pacers,betonlineag,player_threes,Kentavious Caldwell-Pope,Under,1.5,1.61
 2026-11-27T23:59:21Z,40.6,5b64071f3e3bf67b0fdea8d1ac81d0ec,2026-11-28T00:40:00Z,Philadelphia 76ers,Indiana Pacers,betonlineag,player_threes,Quenton Jackson,Over,0.5,1.66
 2026-11-27T23:59:21Z,40.6,5b64071f3e3bf67b0fdea8d1ac81d0ec,2026-11-28T00:40:00Z,Philadelphia 76ers,Indiana Pacers,betonlineag,player_threes,Quenton Jackson,Under,0.5,2.16
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,fanduel,player_threes,Mikel Brown Jr.,Over,1.5,1.54
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,fanduel,player_threes,Mikel Brown Jr.,Under,1.5,2.42
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,fanduel,player_threes,Coby White,Over,2.5,2.14
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,fanduel,player_threes,Coby White,Under,2.5,1.68
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,fanduel,player_threes,Grayson Allen,Over,2.5,2.04
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,fanduel,player_threes,Grayson Allen,Under,2.5,1.76
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,fanduel,player_threes,Egor Demin,Over,1.5,1.65
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,fanduel,player_threes,Egor Demin,Under,1.5,2.2
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,fanduel,player_threes,Michael Porter Jr,Over,2.5,1.78
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,fanduel,player_threes,Michael Porter Jr,Under,2.5,2.0
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,fanduel,player_threes,Brandon Miller,Over,3.5,2.1
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,fanduel,player_threes,Brandon Miller,Under,3.5,1.71
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,fanduel,player_threes,Julius Randle,Over,1.5,2.18
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,fanduel,player_threes,Julius Randle,Under,1.5,1.67
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,fanduel,player_threes,Danny Wolf,Over,1.5,2.54
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,fanduel,player_threes,Danny Wolf,Under,1.5,1.5
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,fanduel,player_threes,Naz Reid,Over,2.5,2.02
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,fanduel,player_threes,Naz Reid,Under,2.5,1.77
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betonlineag,player_threes,Brandon Miller,Over,3.5,2.24
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betonlineag,player_threes,Brandon Miller,Under,3.5,1.62
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betonlineag,player_threes,Michael Porter Jr,Over,2.5,1.7
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betonlineag,player_threes,Michael Porter Jr,Under,2.5,2.1
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betonlineag,player_threes,Coby White,Over,2.5,2.17
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betonlineag,player_threes,Coby White,Under,2.5,1.66
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betonlineag,player_threes,Naz Reid,Over,2.5,2.02
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betonlineag,player_threes,Naz Reid,Under,2.5,1.76
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betonlineag,player_threes,Grayson Allen,Over,2.5,2.1
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betonlineag,player_threes,Grayson Allen,Under,2.5,1.7
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betonlineag,player_threes,Danny Wolf,Over,1.5,2.67
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betonlineag,player_threes,Danny Wolf,Under,1.5,1.45
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betonlineag,player_threes,Julius Randle,Over,1.5,2.22
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betonlineag,player_threes,Julius Randle,Under,1.5,1.63
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betonlineag,player_threes,Mikel Brown Jr.,Over,1.5,1.57
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betonlineag,player_threes,Mikel Brown Jr.,Under,1.5,2.34
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betonlineag,player_threes,Egor Demin,Over,1.5,1.65
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betonlineag,player_threes,Egor Demin,Under,1.5,2.19
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betrivers,player_threes,Danny Wolf,Over,1.5,2.7
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betrivers,player_threes,Danny Wolf,Under,1.5,1.42
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betrivers,player_threes,Naz Reid,Over,2.5,2.12
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betrivers,player_threes,Naz Reid,Under,2.5,1.66
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betrivers,player_threes,Brandon Miller,Over,3.5,2.14
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betrivers,player_threes,Brandon Miller,Under,3.5,1.65
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betrivers,player_threes,Mikel Brown Jr.,Over,1.5,1.56
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betrivers,player_threes,Mikel Brown Jr.,Under,1.5,2.32
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betrivers,player_threes,Grayson Allen,Over,2.5,1.93
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betrivers,player_threes,Grayson Allen,Under,2.5,1.79
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betrivers,player_threes,Egor Demin,Over,1.5,1.57
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betrivers,player_threes,Egor Demin,Under,1.5,2.25
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betrivers,player_threes,Michael Porter Jr,Over,2.5,1.76
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betrivers,player_threes,Michael Porter Jr,Under,2.5,1.97
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betrivers,player_threes,Julius Randle,Over,1.5,2.2
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betrivers,player_threes,Julius Randle,Under,1.5,1.62
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betrivers,player_threes,Coby White,Over,2.5,2.12
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betrivers,player_threes,Coby White,Under,2.5,1.66
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,draftkings,player_threes,Brandon Miller,Over,3.5,1.92
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,draftkings,player_threes,Brandon Miller,Under,3.5,1.83
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,draftkings,player_threes,Michael Porter Jr,Over,2.5,1.82
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,draftkings,player_threes,Michael Porter Jr,Under,2.5,1.93
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,draftkings,player_threes,Grayson Allen,Over,2.5,1.89
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,draftkings,player_threes,Grayson Allen,Under,2.5,1.85
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,draftkings,player_threes,Naz Reid,Over,2.5,1.94
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,draftkings,player_threes,Naz Reid,Under,2.5,1.81
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,draftkings,player_threes,Coby White,Over,2.5,2.16
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,draftkings,player_threes,Coby White,Under,2.5,1.65
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,draftkings,player_threes,Mikel Brown Jr.,Over,2.5,2.4
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,draftkings,player_threes,Mikel Brown Jr.,Under,2.5,1.54
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,draftkings,player_threes,Egor Demin,Over,1.5,1.67
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,draftkings,player_threes,Egor Demin,Under,1.5,2.14
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,draftkings,player_threes,Julius Randle,Over,1.5,2.15
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,draftkings,player_threes,Julius Randle,Under,1.5,1.66
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,draftkings,player_threes,Danny Wolf,Over,1.5,2.69
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,draftkings,player_threes,Danny Wolf,Under,1.5,1.44
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betmgm,player_threes,Brandon Miller,Over,3.5,2.1
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betmgm,player_threes,Brandon Miller,Under,3.5,1.67
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betmgm,player_threes,Naz Reid,Over,2.5,2.1
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betmgm,player_threes,Naz Reid,Under,2.5,1.67
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betmgm,player_threes,Danny Wolf,Over,1.5,2.75
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betmgm,player_threes,Danny Wolf,Under,1.5,1.43
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betmgm,player_threes,Julius Randle,Over,1.5,2.35
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betmgm,player_threes,Julius Randle,Under,1.5,1.54
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betmgm,player_threes,Michael Porter Jr,Over,2.5,1.8
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betmgm,player_threes,Michael Porter Jr,Under,2.5,1.95
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betmgm,player_threes,Coby White,Over,2.5,2.15
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betmgm,player_threes,Coby White,Under,2.5,1.65
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betmgm,player_threes,Grayson Allen,Over,2.5,1.95
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betmgm,player_threes,Grayson Allen,Under,2.5,1.8
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betmgm,player_threes,Egor Demin,Over,1.5,1.57
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betmgm,player_threes,Egor Demin,Under,1.5,2.3
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Brandon Miller,Over,2.5,1.4
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Brandon Miller,Under,2.5,2.85
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Brandon Miller,Over,3.5,2.0
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Brandon Miller,Under,3.5,1.77
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Coby White,Over,1.5,1.36
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Coby White,Under,1.5,3.0
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Coby White,Over,2.5,2.15
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Coby White,Under,2.5,1.67
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Danny Wolf,Over,0.5,1.36
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Danny Wolf,Under,0.5,3.0
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Danny Wolf,Over,1.5,2.7
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Danny Wolf,Under,1.5,1.43
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Egor Demin,Over,1.5,1.67
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Egor Demin,Under,1.5,2.15
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Egor Demin,Over,2.5,2.9
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Egor Demin,Under,2.5,1.38
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Grayson Allen,Over,2.5,1.91
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Grayson Allen,Under,2.5,1.83
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Julius Randle,Over,1.5,2.15
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Julius Randle,Under,1.5,1.67
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Michael Porter Jr,Over,2.5,1.83
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Michael Porter Jr,Under,2.5,1.91
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Michael Porter Jr,Over,3.5,3.1
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Michael Porter Jr,Under,3.5,1.34
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Mikel Brown Jr.,Over,1.5,1.45
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Mikel Brown Jr.,Under,1.5,2.65
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Mikel Brown Jr.,Over,2.5,2.4
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Mikel Brown Jr.,Under,2.5,1.54
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Naz Reid,Over,2.5,1.95
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,player_threes,Naz Reid,Under,2.5,1.8

@@ -8369,3 +8369,147 @@ captured_utc,minutes_to_tip,event_id,commence_utc,away,home,book,market,selectio
 2026-11-27T23:59:21Z,160.6,13d9ca3bcb664829c603755d31401002,2026-11-28T02:40:00Z,Los Angeles Lakers,San Antonio Spurs,betus,spreads,San Antonio Spurs,-6.0,1.91
 2026-11-27T23:59:21Z,160.6,13d9ca3bcb664829c603755d31401002,2026-11-28T02:40:00Z,Los Angeles Lakers,San Antonio Spurs,betus,totals,Over,226.5,1.91
 2026-11-27T23:59:21Z,160.6,13d9ca3bcb664829c603755d31401002,2026-11-28T02:40:00Z,Los Angeles Lakers,San Antonio Spurs,betus,totals,Under,226.5,1.91
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,fanduel,spreads,Brooklyn Nets,6.5,1.95
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,fanduel,spreads,Charlotte Hornets,-6.5,1.87
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,fanduel,totals,Over,212.5,1.91
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,fanduel,totals,Under,212.5,1.91
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betonlineag,spreads,Brooklyn Nets,7.0,1.89
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betonlineag,spreads,Charlotte Hornets,-7.0,1.93
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betonlineag,totals,Over,212.5,1.91
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betonlineag,totals,Under,212.5,1.91
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,lowvig,spreads,Brooklyn Nets,7.0,1.93
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,lowvig,spreads,Charlotte Hornets,-7.0,1.96
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,lowvig,totals,Over,212.5,1.93
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,lowvig,totals,Under,212.5,1.93
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,mybookieag,spreads,Brooklyn Nets,7.0,1.91
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,mybookieag,spreads,Charlotte Hornets,-7.0,1.91
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,mybookieag,totals,Over,212.5,1.91
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,mybookieag,totals,Under,212.5,1.91
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betrivers,spreads,Brooklyn Nets,7.5,1.87
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betrivers,spreads,Charlotte Hornets,-7.5,1.93
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betrivers,totals,Over,213.5,1.93
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betrivers,totals,Under,213.5,1.87
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,draftkings,spreads,Brooklyn Nets,6.5,1.89
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,draftkings,spreads,Charlotte Hornets,-6.5,1.93
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,draftkings,totals,Over,212.5,1.91
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,draftkings,totals,Under,212.5,1.91
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betmgm,spreads,Brooklyn Nets,6.5,1.95
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betmgm,spreads,Charlotte Hornets,-6.5,1.87
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betmgm,totals,Over,212.5,1.91
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betmgm,totals,Under,212.5,1.91
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,spreads,Brooklyn Nets,7.0,1.87
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,spreads,Charlotte Hornets,-7.0,1.95
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,totals,Over,213.0,1.91
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,bovada,totals,Under,213.0,1.91
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betus,spreads,Brooklyn Nets,7.0,1.91
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betus,spreads,Charlotte Hornets,-7.0,1.91
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betus,totals,Over,212.5,1.91
+2026-11-28T22:28:01Z,42.0,a05c295062d5e2b8e9fa633c2797880e,2026-11-28T23:10:00Z,Brooklyn Nets,Charlotte Hornets,betus,totals,Under,212.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,fanduel,spreads,Chicago Bulls,1.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,fanduel,spreads,Indiana Pacers,-1.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,fanduel,totals,Over,231.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,fanduel,totals,Under,231.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,betonlineag,spreads,Chicago Bulls,1.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,betonlineag,spreads,Indiana Pacers,-1.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,betonlineag,totals,Over,231.0,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,betonlineag,totals,Under,231.0,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,lowvig,spreads,Chicago Bulls,1.5,1.94
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,lowvig,spreads,Indiana Pacers,-1.5,1.94
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,lowvig,totals,Over,231.0,1.93
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,lowvig,totals,Under,231.0,1.93
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,mybookieag,spreads,Chicago Bulls,1.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,mybookieag,spreads,Indiana Pacers,-1.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,mybookieag,totals,Over,231.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,mybookieag,totals,Under,231.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,draftkings,spreads,Chicago Bulls,1.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,draftkings,spreads,Indiana Pacers,-1.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,draftkings,totals,Over,231.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,draftkings,totals,Under,231.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,betmgm,spreads,Chicago Bulls,1.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,betmgm,spreads,Indiana Pacers,-1.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,betmgm,totals,Over,231.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,betmgm,totals,Under,231.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,betrivers,spreads,Chicago Bulls,-0.5,1.93
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,betrivers,spreads,Indiana Pacers,0.5,1.87
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,betrivers,totals,Over,231.5,1.93
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,betrivers,totals,Under,231.5,1.87
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,bovada,spreads,Chicago Bulls,1.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,bovada,spreads,Indiana Pacers,-1.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,bovada,totals,Over,231.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,bovada,totals,Under,231.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,betus,spreads,Chicago Bulls,1.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,betus,spreads,Indiana Pacers,-1.5,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,betus,totals,Over,232.0,1.91
+2026-11-28T22:28:01Z,162.0,1ef1f5b9c8c88c584772f64a0d9a9435,2026-11-29T01:10:00Z,Indiana Pacers,Chicago Bulls,betus,totals,Under,232.0,1.91
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,fanduel,spreads,Milwaukee Bucks,12.5,1.91
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,fanduel,spreads,Oklahoma City Thunder,-12.5,1.91
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,fanduel,totals,Over,223.5,1.95
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,fanduel,totals,Under,223.5,1.87
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,betonlineag,spreads,Milwaukee Bucks,13.0,1.91
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,betonlineag,spreads,Oklahoma City Thunder,-13.0,1.91
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,betonlineag,totals,Over,222.5,1.91
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,betonlineag,totals,Under,222.5,1.91
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,lowvig,spreads,Milwaukee Bucks,13.0,1.94
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,lowvig,spreads,Oklahoma City Thunder,-13.0,1.94
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,lowvig,totals,Over,222.5,1.93
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,lowvig,totals,Under,222.5,1.93
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,mybookieag,spreads,Milwaukee Bucks,13.0,1.91
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,mybookieag,spreads,Oklahoma City Thunder,-13.0,1.91
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,mybookieag,totals,Over,222.5,1.91
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,mybookieag,totals,Under,222.5,1.91
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,draftkings,spreads,Milwaukee Bucks,12.5,1.94
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,draftkings,spreads,Oklahoma City Thunder,-12.5,1.88
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,draftkings,totals,Over,222.5,1.88
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,draftkings,totals,Under,222.5,1.93
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,betmgm,spreads,Milwaukee Bucks,12.5,1.95
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,betmgm,spreads,Oklahoma City Thunder,-12.5,1.87
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,betmgm,totals,Over,222.5,1.87
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,betmgm,totals,Under,222.5,1.95
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,betrivers,spreads,Milwaukee Bucks,13.5,1.85
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,betrivers,spreads,Oklahoma City Thunder,-13.5,1.95
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,betrivers,totals,Over,223.5,1.89
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,betrivers,totals,Under,223.5,1.91
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,bovada,spreads,Milwaukee Bucks,13.0,1.91
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,bovada,spreads,Oklahoma City Thunder,-13.0,1.91
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,bovada,totals,Over,223.0,1.91
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,bovada,totals,Under,223.0,1.91
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,betus,spreads,Milwaukee Bucks,13.0,1.91
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,betus,spreads,Oklahoma City Thunder,-13.0,1.91
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,betus,totals,Over,222.5,1.91
+2026-11-28T22:28:01Z,162.0,638cefeed67cdd691e1686e024981563,2026-11-29T01:10:00Z,Oklahoma City Thunder,Milwaukee Bucks,betus,totals,Under,222.5,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,fanduel,spreads,Houston Rockets,-13.5,1.93
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,fanduel,spreads,Philadelphia 76ers,13.5,1.89
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,fanduel,totals,Over,220.5,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,fanduel,totals,Under,220.5,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,draftkings,spreads,Houston Rockets,-13.5,1.93
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,draftkings,spreads,Philadelphia 76ers,13.5,1.89
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,draftkings,totals,Over,220.5,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,draftkings,totals,Under,220.5,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,betrivers,spreads,Houston Rockets,-13.5,1.88
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,betrivers,spreads,Philadelphia 76ers,13.5,1.92
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,betrivers,totals,Over,220.5,1.93
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,betrivers,totals,Under,220.5,1.87
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,bovada,spreads,Houston Rockets,-13.5,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,bovada,spreads,Philadelphia 76ers,13.5,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,bovada,totals,Over,220.5,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,bovada,totals,Under,220.5,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,betmgm,spreads,Houston Rockets,-13.5,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,betmgm,spreads,Philadelphia 76ers,13.5,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,betmgm,totals,Over,220.5,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,betmgm,totals,Under,220.5,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,betonlineag,spreads,Houston Rockets,-13.5,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,betonlineag,spreads,Philadelphia 76ers,13.5,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,betonlineag,totals,Over,220.5,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,betonlineag,totals,Under,220.5,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,lowvig,spreads,Houston Rockets,-13.5,1.94
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,lowvig,spreads,Philadelphia 76ers,13.5,1.94
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,lowvig,totals,Over,220.5,1.93
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,lowvig,totals,Under,220.5,1.93
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,betus,spreads,Houston Rockets,-13.5,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,betus,spreads,Philadelphia 76ers,13.5,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,betus,totals,Over,220.0,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,betus,totals,Under,220.0,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,mybookieag,spreads,Houston Rockets,-13.5,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,mybookieag,spreads,Philadelphia 76ers,13.5,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,mybookieag,totals,Over,220.0,1.91
+2026-11-28T22:28:01Z,192.0,c4b53c6aebbd7b81fd821526ad9503e8,2026-11-29T01:40:00Z,Philadelphia 76ers,Houston Rockets,mybookieag,totals,Under,220.0,1.91
