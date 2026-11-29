@@ -3660,3 +3660,28 @@ report_et,report_utc,game_date,game_time_et,matchup,team,player,status,prev_stat
 2026-11-28 20:15,2026-11-29 01:15,2026-11-29,09:00,MIN@SAC,Sacramento Kings,Sean Pedulla,Out,,G League - Two-Way,new
 2026-11-28 20:15,2026-11-29 01:15,2026-11-29,09:00,MIN@SAC,Sacramento Kings,Maxime Raynaud,Out,,Injury/Illness - Right Patella Subluxation,new
 2026-11-28 20:15,2026-11-29 01:15,2026-11-29,09:00,MIN@SAC,Sacramento Kings,Ben Simmons,Out,,Injury/Illness - Right Achilles Tendon Repair / Surgery,new
+2026-11-29 10:45,2026-11-29 15:45,2026-11-29,03:30,MIA@CLE,Cleveland Cavaliers,Zack Austin,Questionable,Out,G League - Two-Way,status
+2026-11-29 10:45,2026-11-29 15:45,2026-11-29,03:30,MIA@CLE,Cleveland Cavaliers,Khalifa Diop,Available,Out,-,status
+2026-11-29 10:45,2026-11-29 15:45,2026-11-29,03:30,MIA@CLE,Cleveland Cavaliers,Norchad Omier,Questionable,,G League - Two-Way,new
+2026-11-29 11:00,2026-11-29 16:00,2026-11-29,04:00,LAL@MEM,Memphis Grizzlies,Zach Edey,Out,Doubtful,Injury/Illness - Left Ankle Soreness,status
+2026-11-29 12:15,2026-11-29 17:15,2026-11-29,06:00,NOP@POR,New Orleans Pelicans,Bennedict Mathurin,Out,Questionable,Injury/Illness - Left Plantar Fasciitis,status
+2026-11-29 12:30,2026-11-29 17:30,2026-11-29,06:00,ATL@NYK,New York Knicks,Jordan Clarkson,Probable,Questionable,Injury/Illness - Right Plantar Fasciitis,status
+2026-11-29 12:30,2026-11-29 17:30,2026-11-29,06:00,ATL@NYK,New York Knicks,Miles McBride,Probable,Questionable,Injury/Illness - Left Athletic Pubalgia,status
+2026-11-29 12:45,2026-11-29 17:45,2026-11-29,06:00,ORL@DET,Orlando Magic,Paolo Banchero,Out,,Injury/Illness - Right High Ankle Sprain,new
+2026-11-29 12:45,2026-11-29 17:45,2026-11-29,06:00,ORL@DET,Orlando Magic,Anthony Black,Questionable,,Injury/Illness - Back soreness,new
+2026-11-29 12:45,2026-11-29 17:45,2026-11-29,06:00,ORL@DET,Orlando Magic,Colin Castleton,Out,,G League - Two-Way,new
+2026-11-29 12:45,2026-11-29 17:45,2026-11-29,06:00,ORL@DET,Orlando Magic,Jonathan Isaac,Out,,Injury/Illness - Left Knee Injury Management,new
+2026-11-29 12:45,2026-11-29 17:45,2026-11-29,06:00,ORL@DET,Orlando Magic,Izaiyah Nelson,Out,,Injury/Illness - Left Ankle injury recovery,new
+2026-11-29 12:45,2026-11-29 17:45,2026-11-29,06:00,ORL@DET,Orlando Magic,Noah Penda,Out,,Injury/Illness - Right Partially torn hamstring,new
+2026-11-29 12:45,2026-11-29 17:45,2026-11-29,06:00,ORL@DET,Orlando Magic,Kevin Porter Jr.,Out,,Return to Competition Reconditioning,new
+2026-11-29 12:45,2026-11-29 17:45,2026-11-29,06:00,ORL@DET,Detroit Pistons,Duncan Robinson,Out,Doubtful,Injury/Illness - Left Quadriceps Strain,status
+2026-11-29 13:45,2026-11-29 18:45,2026-11-29,03:30,MIA@CLE,Cleveland Cavaliers,Zack Austin,Available,Questionable,G League - Two-Way,status
+2026-11-29 13:45,2026-11-29 18:45,2026-11-29,03:30,MIA@CLE,Cleveland Cavaliers,Norchad Omier,Out,Questionable,G League - Two-Way,status
+2026-11-29 14:45,2026-11-29 19:45,2026-11-29,04:00,BOS@SAS,Boston Celtics,Mitchell Robinson,Out,Questionable,Injury/Illness - Illness,status
+2026-11-29 14:45,2026-11-29 19:45,2026-11-29,04:00,BOS@SAS,Boston Celtics,Amari Williams,Available,Questionable,G League - Two-Way,status
+2026-11-29 14:45,2026-11-29 19:45,2026-11-29,09:00,MIN@SAC,Sacramento Kings,Zach LaVine,Out,Questionable,Injury/Illness - Right Knee Soreness,status
+2026-11-29 15:00,2026-11-29 20:00,2026-11-29,04:00,BOS@SAS,San Antonio Spurs,Maliq Brown,Out,,G League - Two-Way,new
+2026-11-29 15:00,2026-11-29 20:00,2026-11-29,04:00,BOS@SAS,San Antonio Spurs,Ja'Kobi Gillespie,Out,,G League - Two-Way,new
+2026-11-29 15:00,2026-11-29 20:00,2026-11-29,04:00,BOS@SAS,San Antonio Spurs,Keldon Johnson,Available,Questionable,-,status
+2026-11-29 15:00,2026-11-29 20:00,2026-11-29,04:00,BOS@SAS,San Antonio Spurs,David Jones Garcia,Out,,G League - Two-Way,new
+2026-11-29 15:15,2026-11-29 20:15,2026-11-29,04:00,LAL@MEM,Memphis Grizzlies,Isaiah Stewart,Available,Questionable,Injury/Illness - Right Hip Soreness,status
