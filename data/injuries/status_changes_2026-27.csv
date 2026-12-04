@@ -4075,3 +4075,24 @@ report_et,report_utc,game_date,game_time_et,matchup,team,player,status,prev_stat
 2026-12-02 20:00,2026-12-03 01:00,2026-12-03,10:00,UTA@POR,Portland Trail Blazers,Chris Youngblood,Questionable,,Injury/Illness - Right Heel Contusion / Bone Bruise,new
 2026-12-02 21:15,2026-12-03 02:15,2026-12-02,10:30,MIN@LAC,Minnesota Timberwolves,Rudy Gobert,Out,Questionable,Injury/Illness - Right Foot Inflammation / Soreness,status
 2026-12-02 21:15,2026-12-03 02:15,2026-12-02,10:30,MIN@LAC,LA Clippers,Rui Hachimura,Out,Questionable,Injury/Illness - Right Hamstring Tightness / Soreness,status
+2026-12-03 13:00,2026-12-03 18:00,2026-12-03,08:00,CLE@CHI,Chicago Bulls,Leonard Miller,Available,Probable,-,status
+2026-12-03 16:00,2026-12-03 21:00,2026-12-03,10:00,UTA@POR,Portland Trail Blazers,Robert Williams III,Out,Questionable,Injury/Illness - Gastrointestinal Illness,status
+2026-12-03 16:00,2026-12-03 21:00,2026-12-03,10:00,UTA@POR,Portland Trail Blazers,Chris Youngblood,Available,Questionable,Injury/Illness - Right Heel Contusion / Bone Bruise,status
+2026-12-03 17:00,2026-12-03 22:00,2026-12-04,07:00,PHI@ATL,Philadelphia 76ers,Jaylen Brown,Out,,Injury/Illness - Left Hamstring Injury Management,new
+2026-12-03 17:00,2026-12-03 22:00,2026-12-04,07:00,PHI@ATL,Philadelphia 76ers,Ariel Hukporti,Out,,Injury/Illness - Right Achilles Tendon Rupture / Tear,new
+2026-12-03 17:00,2026-12-03 22:00,2026-12-04,07:00,PHI@ATL,Philadelphia 76ers,Dean Wade,Out,,Injury/Illness - Left Hamstring Injury Management,new
+2026-12-03 17:00,2026-12-03 22:00,2026-12-04,07:00,PHI@ATL,Atlanta Hawks,Rafael Castro,Questionable,,G League - Two-Way,new
+2026-12-03 17:00,2026-12-03 22:00,2026-12-04,07:00,PHI@ATL,Atlanta Hawks,Mouhamed Gueye,Out,,Injury/Illness - Left Foot Fracture,new
+2026-12-03 17:00,2026-12-03 22:00,2026-12-04,07:00,PHI@ATL,Atlanta Hawks,CJ McCollum,Out,,Injury/Illness - Left Calf Strain,new
+2026-12-03 17:00,2026-12-03 22:00,2026-12-04,07:00,PHI@ATL,Atlanta Hawks,Asa Newell,Out,,Injury/Illness - Left Great Toe Surgery,new
+2026-12-03 17:00,2026-12-03 22:00,2026-12-04,07:00,PHI@ATL,Atlanta Hawks,Henri Veesaar,Out,,Injury/Illness - Right ACL Repair / Surgery,new
+2026-12-03 17:00,2026-12-03 22:00,2026-12-04,07:00,PHI@ATL,Atlanta Hawks,Jalen Wilson,Questionable,,G League - Two-Way,new
+2026-12-03 17:45,2026-12-03 22:45,2026-12-04,09:30,SAS@DAL,Dallas Mavericks,Tarik Biberovic,Out,,Injury/Illness - Right Heel Bursitis,new
+2026-12-03 17:45,2026-12-03 22:45,2026-12-04,09:30,SAS@DAL,Dallas Mavericks,Sergio de Larrea,Out,,Injury/Illness - Right Knee Sprain,new
+2026-12-03 17:45,2026-12-03 22:45,2026-12-04,09:30,SAS@DAL,Dallas Mavericks,Tobi Lawal,Questionable,,Injury/Illness - Right Groin Strain,new
+2026-12-03 17:45,2026-12-03 22:45,2026-12-04,09:30,SAS@DAL,Dallas Mavericks,Dereck Lively II,Out,,Injury/Illness - Right Foot Surgery,new
+2026-12-03 17:45,2026-12-03 22:45,2026-12-04,09:30,SAS@DAL,Dallas Mavericks,Caleb Martin,Doubtful,,Injury/Illness - Left Ankle Sprain,new
+2026-12-03 17:45,2026-12-03 22:45,2026-12-04,09:30,SAS@DAL,Dallas Mavericks,Marcus Sasser,Doubtful,,Injury/Illness - Left Tibialis Posterior Tendinopathy,new
+2026-12-03 18:15,2026-12-03 23:15,2026-12-04,09:30,SAS@DAL,San Antonio Spurs,Tobias Harris,Out,,Injury/Illness - Left Calf Strain,new
+2026-12-03 18:15,2026-12-03 23:15,2026-12-04,09:30,SAS@DAL,San Antonio Spurs,Jayden Quaintance,Out,,Injury/Illness - Right Knee Surgery,new
+2026-12-03 19:30,2026-12-04 00:30,2026-12-03,08:00,CLE@CHI,Cleveland Cavaliers,James Harden,Available,Questionable,Injury/Illness - Illness,status
