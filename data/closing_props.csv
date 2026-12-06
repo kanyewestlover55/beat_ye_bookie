@@ -24278,3 +24278,277 @@ captured_utc,minutes_to_tip,event_id,commence_utc,away,home,book,market,player,s
 2026-11-29T22:38:16Z,31.7,5aeadcadff3284becae4c7279bd252ec,2026-11-29T23:10:00Z,New Orleans Pelicans,Portland Trail Blazers,betonlineag,player_threes,Jrue Holiday,Under,2.5,1.81
 2026-11-29T22:38:16Z,31.7,5aeadcadff3284becae4c7279bd252ec,2026-11-29T23:10:00Z,New Orleans Pelicans,Portland Trail Blazers,betonlineag,player_threes,Scoot Henderson,Over,1.5,1.74
 2026-11-29T22:38:16Z,31.7,5aeadcadff3284becae4c7279bd252ec,2026-11-29T23:10:00Z,New Orleans Pelicans,Portland Trail Blazers,betonlineag,player_threes,Scoot Henderson,Under,1.5,2.04
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,fanduel,player_threes,Franz Wagner,Over,1.5,2.3
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,fanduel,player_threes,Franz Wagner,Under,1.5,1.6
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,fanduel,player_threes,Donovan Mitchell,Over,2.5,2.16
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,fanduel,player_threes,Donovan Mitchell,Under,2.5,1.68
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,fanduel,player_threes,Tristan da Silva,Over,2.5,1.78
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,fanduel,player_threes,Tristan da Silva,Under,2.5,2.0
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,fanduel,player_threes,Peyton Watson,Over,1.5,2.24
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,fanduel,player_threes,Peyton Watson,Under,1.5,1.62
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,fanduel,player_threes,Jalen Suggs,Over,1.5,1.72
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,fanduel,player_threes,Jalen Suggs,Under,1.5,2.08
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,fanduel,player_threes,James Harden,Over,2.5,2.26
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,fanduel,player_threes,James Harden,Under,2.5,1.62
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,fanduel,player_threes,Anthony Black,Over,1.5,2.44
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,fanduel,player_threes,Anthony Black,Under,1.5,1.54
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,fanduel,player_threes,Jaylon Tyson,Over,1.5,1.63
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,fanduel,player_threes,Jaylon Tyson,Under,1.5,2.24
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,fanduel,player_threes,Desmond Bane,Over,3.5,2.02
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,fanduel,player_threes,Desmond Bane,Under,3.5,1.77
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,Desmond Bane,Over,3.5,1.93
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,Desmond Bane,Under,3.5,1.83
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,Tristan da Silva,Over,2.5,1.74
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,Tristan da Silva,Under,2.5,2.02
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,Donovan Mitchell,Over,2.5,1.97
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,Donovan Mitchell,Under,2.5,1.79
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,James Harden,Over,2.5,1.98
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,James Harden,Under,2.5,1.78
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,Sam Merrill,Over,2.5,2.14
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,Sam Merrill,Under,2.5,1.66
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,Jalen Suggs,Over,1.5,1.64
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,Jalen Suggs,Under,1.5,2.19
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,Jaylon Tyson,Over,1.5,1.65
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,Jaylon Tyson,Under,1.5,2.17
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,Franz Wagner,Over,1.5,2.14
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,Franz Wagner,Under,1.5,1.66
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,Anthony Black,Over,1.5,2.26
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,Anthony Black,Under,1.5,1.6
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,Tyrese Proctor,Over,1.5,2.27
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,Tyrese Proctor,Under,1.5,1.6
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,Peyton Watson,Over,1.5,2.31
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,Peyton Watson,Under,1.5,1.58
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,Wendell Carter Jr,Over,0.5,1.56
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,draftkings,player_threes,Wendell Carter Jr,Under,0.5,2.36
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betmgm,player_threes,Peyton Watson,Over,1.5,2.3
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betmgm,player_threes,Peyton Watson,Under,1.5,1.57
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betmgm,player_threes,Jaylon Tyson,Over,1.5,1.61
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betmgm,player_threes,Jaylon Tyson,Under,1.5,2.25
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betmgm,player_threes,Donovan Mitchell,Over,2.5,2.0
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betmgm,player_threes,Donovan Mitchell,Under,2.5,1.74
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betmgm,player_threes,James Harden,Over,2.5,2.0
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betmgm,player_threes,James Harden,Under,2.5,1.74
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betmgm,player_threes,Franz Wagner,Over,1.5,2.15
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betmgm,player_threes,Franz Wagner,Under,1.5,1.65
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betmgm,player_threes,Anthony Black,Over,1.5,2.4
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betmgm,player_threes,Anthony Black,Under,1.5,1.53
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betmgm,player_threes,Desmond Bane,Over,3.5,2.0
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betmgm,player_threes,Desmond Bane,Under,3.5,1.74
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betmgm,player_threes,Jalen Suggs,Over,1.5,1.61
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betmgm,player_threes,Jalen Suggs,Under,1.5,2.25
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betmgm,player_threes,Wendell Carter Jr,Over,0.5,1.57
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betmgm,player_threes,Wendell Carter Jr,Under,0.5,2.3
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betmgm,player_threes,Tristan da Silva,Over,2.5,1.74
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betmgm,player_threes,Tristan da Silva,Under,2.5,2.0
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betmgm,player_threes,Sam Merrill,Over,2.5,2.45
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betmgm,player_threes,Sam Merrill,Under,2.5,1.5
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betrivers,player_threes,Wendell Carter Jr,Over,0.5,1.5
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betrivers,player_threes,Wendell Carter Jr,Under,0.5,2.43
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betrivers,player_threes,Peyton Watson,Over,1.5,2.15
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betrivers,player_threes,Peyton Watson,Under,1.5,1.64
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betrivers,player_threes,Sam Merrill,Over,2.5,2.3
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betrivers,player_threes,Sam Merrill,Under,2.5,1.56
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betrivers,player_threes,Jalen Suggs,Over,1.5,1.56
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betrivers,player_threes,Jalen Suggs,Under,1.5,2.28
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betrivers,player_threes,Donovan Mitchell,Over,2.5,2.08
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betrivers,player_threes,Donovan Mitchell,Under,2.5,1.68
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betrivers,player_threes,Desmond Bane,Over,3.5,1.97
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betrivers,player_threes,Desmond Bane,Under,3.5,1.75
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betrivers,player_threes,Franz Wagner,Over,1.5,2.45
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betrivers,player_threes,Franz Wagner,Under,1.5,1.5
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betrivers,player_threes,Tristan da Silva,Over,2.5,1.83
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betrivers,player_threes,Tristan da Silva,Under,2.5,1.89
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betrivers,player_threes,Jaylon Tyson,Over,1.5,1.64
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betrivers,player_threes,Jaylon Tyson,Under,1.5,2.15
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betrivers,player_threes,Anthony Black,Over,1.5,2.15
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betrivers,player_threes,Anthony Black,Under,1.5,1.64
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betrivers,player_threes,James Harden,Over,2.5,2.35
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betrivers,player_threes,James Harden,Under,2.5,1.54
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Anthony Black,Over,1.5,2.25
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Anthony Black,Under,1.5,1.61
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Desmond Bane,Over,2.5,1.36
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Desmond Bane,Under,2.5,3.05
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Desmond Bane,Over,3.5,1.91
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Desmond Bane,Under,3.5,1.83
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Desmond Bane,Over,4.5,3.05
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Desmond Bane,Under,4.5,1.36
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Donovan Mitchell,Over,2.5,1.95
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Donovan Mitchell,Under,2.5,1.8
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Franz Wagner,Over,1.5,2.15
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Franz Wagner,Under,1.5,1.67
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Jalen Suggs,Over,1.5,1.62
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Jalen Suggs,Under,1.5,2.2
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Jalen Suggs,Over,2.5,2.9
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Jalen Suggs,Under,2.5,1.38
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,James Harden,Over,2.5,2.0
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,James Harden,Under,2.5,1.77
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Jaylon Tyson,Over,1.5,1.62
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Jaylon Tyson,Under,1.5,2.2
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Jaylon Tyson,Over,2.5,2.9
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Jaylon Tyson,Under,2.5,1.38
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Peyton Watson,Over,1.5,2.3
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Peyton Watson,Under,1.5,1.59
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Sam Merrill,Over,1.5,1.36
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Sam Merrill,Under,1.5,3.0
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Sam Merrill,Over,2.5,2.15
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Sam Merrill,Under,2.5,1.67
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Tristan da Silva,Over,2.5,1.74
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Tristan da Silva,Under,2.5,2.05
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Tristan da Silva,Over,3.5,2.8
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Tristan da Silva,Under,3.5,1.41
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Tyrese Proctor,Over,1.5,2.3
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Tyrese Proctor,Under,1.5,1.59
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Wendell Carter Jr,Over,0.5,1.56
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,bovada,player_threes,Wendell Carter Jr,Under,0.5,2.35
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,Donovan Mitchell,Over,2.5,2.07
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,Donovan Mitchell,Under,2.5,1.72
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,Jalen Suggs,Over,1.5,1.67
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,Jalen Suggs,Under,1.5,2.15
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,Franz Wagner,Over,1.5,2.22
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,Franz Wagner,Under,1.5,1.63
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,Tristan da Silva,Over,2.5,1.8
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,Tristan da Silva,Under,2.5,1.97
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,James Harden,Over,2.5,2.12
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,James Harden,Under,2.5,1.69
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,Anthony Black,Over,1.5,2.39
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,Anthony Black,Under,1.5,1.55
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,Jaylon Tyson,Over,1.5,1.68
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,Jaylon Tyson,Under,1.5,2.13
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,Desmond Bane,Over,3.5,1.99
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,Desmond Bane,Under,3.5,1.78
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,Peyton Watson,Over,1.5,2.3
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,Peyton Watson,Under,1.5,1.59
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,Wendell Carter Jr,Over,0.5,1.56
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,Wendell Carter Jr,Under,0.5,2.37
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,Sam Merrill,Over,2.5,2.3
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,Sam Merrill,Under,2.5,1.59
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,Tyrese Proctor,Over,1.5,2.34
+2026-12-06T22:44:22Z,25.6,a0f9e8fe2bf16915a30b5f5033b2a519,2026-12-06T23:10:00Z,Orlando Magic,Cleveland Cavaliers,betonlineag,player_threes,Tyrese Proctor,Under,1.5,1.57
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,fanduel,player_threes,Jalen Brunson,Over,2.5,1.94
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,fanduel,player_threes,Jalen Brunson,Under,2.5,1.83
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,fanduel,player_threes,Josh Hart,Over,1.5,2.12
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,fanduel,player_threes,Josh Hart,Under,1.5,1.7
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,fanduel,player_threes,Alex Sarr,Over,1.5,3.0
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,fanduel,player_threes,Alex Sarr,Under,1.5,1.38
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,fanduel,player_threes,Kyshawn George,Over,2.5,2.36
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,fanduel,player_threes,Kyshawn George,Under,2.5,1.57
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,fanduel,player_threes,Mikal Bridges,Over,1.5,1.87
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,fanduel,player_threes,Mikal Bridges,Under,1.5,1.9
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,fanduel,player_threes,Karl-Anthony Towns,Over,1.5,1.72
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,fanduel,player_threes,Karl-Anthony Towns,Under,1.5,2.08
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,fanduel,player_threes,AJ Dybantsa,Over,1.5,2.44
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,fanduel,player_threes,AJ Dybantsa,Under,1.5,1.54
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,fanduel,player_threes,Trae Young,Over,2.5,2.54
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,fanduel,player_threes,Trae Young,Under,2.5,1.5
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,draftkings,player_threes,Jalen Brunson,Over,2.5,1.89
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,draftkings,player_threes,Jalen Brunson,Under,2.5,1.85
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,draftkings,player_threes,Kyshawn George,Over,2.5,2.27
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,draftkings,player_threes,Kyshawn George,Under,2.5,1.6
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,draftkings,player_threes,Landry Shamet,Over,2.5,2.33
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,draftkings,player_threes,Landry Shamet,Under,2.5,1.57
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,draftkings,player_threes,Trae Young,Over,1.5,1.56
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,draftkings,player_threes,Trae Young,Under,1.5,2.34
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,draftkings,player_threes,Karl-Anthony Towns,Over,1.5,1.8
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,draftkings,player_threes,Karl-Anthony Towns,Under,1.5,1.95
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,draftkings,player_threes,Mikal Bridges,Over,1.5,1.91
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,draftkings,player_threes,Mikal Bridges,Under,1.5,1.83
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,draftkings,player_threes,Josh Hart,Over,1.5,2.14
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,draftkings,player_threes,Josh Hart,Under,1.5,1.67
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,draftkings,player_threes,Tre Johnson,Over,1.5,2.27
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,draftkings,player_threes,Tre Johnson,Under,1.5,1.6
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,draftkings,player_threes,AJ Dybantsa,Over,1.5,2.3
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,draftkings,player_threes,AJ Dybantsa,Under,1.5,1.58
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,draftkings,player_threes,Alex Sarr,Over,1.5,2.75
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,draftkings,player_threes,Alex Sarr,Under,1.5,1.43
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betmgm,player_threes,Jalen Brunson,Over,2.5,1.8
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betmgm,player_threes,Jalen Brunson,Under,2.5,1.95
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betmgm,player_threes,Karl-Anthony Towns,Over,1.5,1.71
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betmgm,player_threes,Karl-Anthony Towns,Under,1.5,2.05
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betmgm,player_threes,Mikal Bridges,Over,1.5,2.05
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betmgm,player_threes,Mikal Bridges,Under,1.5,1.69
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betmgm,player_threes,Josh Hart,Over,1.5,2.05
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betmgm,player_threes,Josh Hart,Under,1.5,1.71
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betmgm,player_threes,Trae Young,Over,1.5,1.61
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betmgm,player_threes,Trae Young,Under,1.5,2.25
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betmgm,player_threes,Kyshawn George,Over,2.5,2.4
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betmgm,player_threes,Kyshawn George,Under,2.5,1.53
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betmgm,player_threes,AJ Dybantsa,Over,1.5,2.55
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betmgm,player_threes,AJ Dybantsa,Under,1.5,1.48
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betmgm,player_threes,Anthony Davis,Over,0.5,1.95
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betmgm,player_threes,Anthony Davis,Under,0.5,1.8
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betmgm,player_threes,Tre Johnson,Over,1.5,2.15
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betmgm,player_threes,Tre Johnson,Under,1.5,1.65
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betmgm,player_threes,Landry Shamet,Over,2.5,2.3
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betmgm,player_threes,Landry Shamet,Under,2.5,1.57
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,Tre Johnson,Over,1.5,2.33
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,Tre Johnson,Under,1.5,1.55
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,Alex Sarr,Over,0.5,1.44
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,Alex Sarr,Under,0.5,2.6
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,Anthony Davis,Over,0.5,1.91
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,Anthony Davis,Under,0.5,1.82
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,Bilal Coulibaly,Over,0.5,1.57
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,Bilal Coulibaly,Under,0.5,2.25
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,Kyshawn George,Over,2.5,2.43
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,Kyshawn George,Under,2.5,1.5
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,Mikal Bridges,Over,1.5,1.93
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,Mikal Bridges,Under,1.5,1.79
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,Trae Young,Over,1.5,1.54
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,Trae Young,Under,1.5,2.35
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,Josh Hart,Over,1.5,2.14
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,Josh Hart,Under,1.5,1.65
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,Jalen Brunson,Over,2.5,1.95
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,Jalen Brunson,Under,2.5,1.78
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,Landry Shamet,Over,2.5,2.35
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,Landry Shamet,Under,2.5,1.54
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,AJ Dybantsa,Over,1.5,2.2
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,AJ Dybantsa,Under,1.5,1.61
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,Karl-Anthony Towns,Over,1.5,1.8
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betrivers,player_threes,Karl-Anthony Towns,Under,1.5,1.93
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,AJ Dybantsa,Over,1.5,2.3
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,AJ Dybantsa,Under,1.5,1.59
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Alex Sarr,Over,0.5,1.36
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Alex Sarr,Under,0.5,3.0
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Alex Sarr,Over,1.5,2.75
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Alex Sarr,Under,1.5,1.42
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Jalen Brunson,Over,2.5,1.91
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Jalen Brunson,Under,2.5,1.83
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Josh Hart,Over,1.5,2.15
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Josh Hart,Under,1.5,1.67
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Karl-Anthony Towns,Over,1.5,1.8
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Karl-Anthony Towns,Under,1.5,1.95
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Kyshawn George,Over,1.5,1.42
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Kyshawn George,Under,1.5,2.75
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Kyshawn George,Over,2.5,2.3
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Kyshawn George,Under,2.5,1.59
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Landry Shamet,Over,1.5,1.45
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Landry Shamet,Under,1.5,2.65
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Landry Shamet,Over,2.5,2.35
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Landry Shamet,Under,2.5,1.56
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Mikal Bridges,Over,1.5,1.91
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Mikal Bridges,Under,1.5,1.83
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Trae Young,Over,1.5,1.56
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Trae Young,Under,1.5,2.35
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Trae Young,Over,2.5,2.7
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Trae Young,Under,2.5,1.43
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Tre Johnson,Over,1.5,2.3
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,bovada,player_threes,Tre Johnson,Under,1.5,1.59
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betonlineag,player_threes,Jalen Brunson,Over,2.5,1.92
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betonlineag,player_threes,Jalen Brunson,Under,2.5,1.84
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betonlineag,player_threes,Josh Hart,Over,1.5,2.13
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betonlineag,player_threes,Josh Hart,Under,1.5,1.68
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betonlineag,player_threes,Karl-Anthony Towns,Over,1.5,1.77
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betonlineag,player_threes,Karl-Anthony Towns,Under,1.5,2.0
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betonlineag,player_threes,Trae Young,Over,1.5,1.57
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betonlineag,player_threes,Trae Young,Under,1.5,2.35
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betonlineag,player_threes,AJ Dybantsa,Over,1.5,2.41
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betonlineag,player_threes,AJ Dybantsa,Under,1.5,1.54
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betonlineag,player_threes,Anthony Davis,Over,0.5,1.9
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betonlineag,player_threes,Anthony Davis,Under,0.5,1.86
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betonlineag,player_threes,Kyshawn George,Over,2.5,2.34
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betonlineag,player_threes,Kyshawn George,Under,2.5,1.57
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betonlineag,player_threes,Alex Sarr,Over,1.5,2.82
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betonlineag,player_threes,Alex Sarr,Under,1.5,1.41
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betonlineag,player_threes,Tre Johnson,Over,1.5,2.28
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betonlineag,player_threes,Tre Johnson,Under,1.5,1.6
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betonlineag,player_threes,Landry Shamet,Over,2.5,2.39
+2026-12-06T22:44:22Z,25.6,882987ed4060bb57d0b0e2304d93d5fd,2026-12-06T23:10:00Z,Washington Wizards,New York Knicks,betonlineag,player_threes,Landry Shamet,Under,2.5,1.55
