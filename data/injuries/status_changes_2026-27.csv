@@ -4244,3 +4244,17 @@ report_et,report_utc,game_date,game_time_et,matchup,team,player,status,prev_stat
 2026-12-06 18:00,2026-12-06 23:00,2026-12-07,08:00,GSW@NOP,Golden State Warriors,Moses Moody,Out,,Injury/Illness - Left Patellar Tendon Repair / Surgery,new
 2026-12-06 18:00,2026-12-06 23:00,2026-12-07,08:00,GSW@NOP,Golden State Warriors,Gary Payton II,Out,,Injury/Illness - Left Knee Effusion / Swelling,new
 2026-12-06 18:00,2026-12-06 23:00,2026-12-07,08:00,GSW@NOP,Golden State Warriors,Kristaps Porzingis,Out,,Not With Team,new
+2026-12-07 11:15,2026-12-07 16:15,2026-12-07,07:00,MIA@IND,Miami Heat,Pelle Larsson,Probable,Questionable,Injury/Illness - Right Ankle Sprain,status
+2026-12-07 12:30,2026-12-07 17:30,2026-12-07,08:00,BKN@CHI,Chicago Bulls,Norman Powell,Out,Doubtful,Injury/Illness - Right Hamstring Strain,status
+2026-12-07 12:30,2026-12-07 17:30,2026-12-07,08:00,GSW@NOP,New Orleans Pelicans,Bennedict Mathurin,Out,Questionable,Injury/Illness - Left Plantar Fasciitis,status
+2026-12-07 12:30,2026-12-07 17:30,2026-12-07,08:00,GSW@NOP,New Orleans Pelicans,Karlo Matkovic,Out,Probable,Injury/Illness - Left Achilles Soreness,status
+2026-12-07 12:45,2026-12-07 17:45,2026-12-07,07:30,CHA@TOR,Toronto Raptors,Kevin McCullar Jr.,Out,,G League - Two-Way,new
+2026-12-07 13:15,2026-12-07 18:15,2026-12-07,08:00,BKN@CHI,Brooklyn Nets,Egor Demin,Available,Probable,Injury/Illness - Back Stiffness,status
+2026-12-07 17:00,2026-12-07 22:00,2026-12-08,07:00,BOS@ATL,Atlanta Hawks,Luguentz Dort,Out,,Injury/Illness - Left Shoulder AC Joint Sprain,new
+2026-12-07 17:00,2026-12-07 22:00,2026-12-08,07:00,BOS@ATL,Atlanta Hawks,Mouhamed Gueye,Out,,Injury/Illness - Left Foot Fracture,new
+2026-12-07 17:00,2026-12-07 22:00,2026-12-08,07:00,BOS@ATL,Atlanta Hawks,CJ McCollum,Out,,Injury/Illness - Left Calf Strain,new
+2026-12-07 17:00,2026-12-07 22:00,2026-12-08,07:00,BOS@ATL,Atlanta Hawks,Asa Newell,Out,,Injury/Illness - Left Great Toe Surgery,new
+2026-12-07 17:00,2026-12-07 22:00,2026-12-08,07:00,BOS@ATL,Atlanta Hawks,Henri Veesaar,Out,,Injury/Illness - Right ACL Repair / Surgery,new
+2026-12-07 17:30,2026-12-07 22:30,2026-12-07,07:00,MIA@IND,Miami Heat,Giannis Antetokounmpo,Doubtful,Questionable,Injury/Illness - Left Toe Soreness,status
+2026-12-07 17:30,2026-12-07 22:30,2026-12-07,07:00,MIA@IND,Miami Heat,Pelle Larsson,Available,Probable,Injury/Illness - Right Ankle Sprain,status
+2026-12-07 17:30,2026-12-07 22:30,2026-12-07,07:30,CHA@TOR,Toronto Raptors,RJ Barrett,Doubtful,Questionable,Return to Competition Reconditioning,status
