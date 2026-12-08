@@ -4258,3 +4258,21 @@ report_et,report_utc,game_date,game_time_et,matchup,team,player,status,prev_stat
 2026-12-07 17:30,2026-12-07 22:30,2026-12-07,07:00,MIA@IND,Miami Heat,Giannis Antetokounmpo,Doubtful,Questionable,Injury/Illness - Left Toe Soreness,status
 2026-12-07 17:30,2026-12-07 22:30,2026-12-07,07:00,MIA@IND,Miami Heat,Pelle Larsson,Available,Probable,Injury/Illness - Right Ankle Sprain,status
 2026-12-07 17:30,2026-12-07 22:30,2026-12-07,07:30,CHA@TOR,Toronto Raptors,RJ Barrett,Doubtful,Questionable,Return to Competition Reconditioning,status
+2026-12-07 18:00,2026-12-07 23:00,2026-12-07,07:00,MIA@IND,Miami Heat,Giannis Antetokounmpo,Out,Doubtful,Injury/Illness - Left Toe Soreness,status
+2026-12-07 18:00,2026-12-07 23:00,2026-12-07,07:30,CHA@TOR,Toronto Raptors,RJ Barrett,Out,Doubtful,Return to Competition Reconditioning,status
+2026-12-07 18:00,2026-12-07 23:00,2026-12-07,08:00,BKN@CHI,Chicago Bulls,Josh Giddey,Questionable,,Injury/Illness - Right Hamstring Tightness / Soreness,new
+2026-12-07 18:00,2026-12-07 23:00,2026-12-08,09:30,SAS@MEM,San Antonio Spurs,Tobias Harris,Out,,Injury/Illness - Left Calf Strain,new
+2026-12-07 18:00,2026-12-07 23:00,2026-12-08,09:30,SAS@MEM,San Antonio Spurs,Jayden Quaintance,Out,,Injury/Illness - Right Knee Surgery,new
+2026-12-07 18:15,2026-12-07 23:15,2026-12-08,09:30,SAS@MEM,Memphis Grizzlies,Cameron Boozer,Out,,Injury/Illness - Right Medial Ankle Sprain,new
+2026-12-07 18:15,2026-12-07 23:15,2026-12-08,09:30,SAS@MEM,Memphis Grizzlies,Cedric Coward,Questionable,,Injury/Illness - Right Calf Soreness,new
+2026-12-07 18:15,2026-12-07 23:15,2026-12-08,09:30,SAS@MEM,Memphis Grizzlies,Jerami Grant,Questionable,,Injury/Illness - Left Calf Strain,new
+2026-12-07 18:15,2026-12-07 23:15,2026-12-08,09:30,SAS@MEM,Memphis Grizzlies,GG Jackson,Out,,Injury/Illness - Left 5th Metatarsal Fracture,new
+2026-12-07 18:15,2026-12-07 23:15,2026-12-08,09:30,SAS@MEM,Memphis Grizzlies,Ty Jerome,Questionable,,Injury/Illness - Right Hamstring Soreness,new
+2026-12-07 18:15,2026-12-07 23:15,2026-12-08,09:30,SAS@MEM,Memphis Grizzlies,Karim Lopez,Out,,G League - On Assignment,new
+2026-12-07 18:15,2026-12-07 23:15,2026-12-08,09:30,SAS@MEM,Memphis Grizzlies,Scotty Pippen Jr.,Questionable,,Injury/Illness - Lumbar Disc Herniation,new
+2026-12-07 18:15,2026-12-07 23:15,2026-12-08,09:30,SAS@MEM,Memphis Grizzlies,Richie Saunders,Out,,Injury/Illness - Right Knee Surgery,new
+2026-12-07 18:45,2026-12-07 23:45,2026-12-07,07:30,CHA@TOR,Charlotte Hornets,Coby White,Available,Questionable,Injury/Illness - Low Back Soreness,status
+2026-12-07 18:45,2026-12-07 23:45,2026-12-07,08:00,BKN@CHI,Chicago Bulls,Josh Giddey,Doubtful,Questionable,Injury/Illness - Right Hamstring Tightness / Soreness,status
+2026-12-07 18:45,2026-12-07 23:45,2026-12-07,08:00,BKN@CHI,Chicago Bulls,Jaylin Sellers,Available,Out,-,status
+2026-12-07 19:00,2026-12-08 00:00,2026-12-07,08:00,GSW@NOP,Golden State Warriors,Stephen Curry,Available,Questionable,Injury/Illness - Right Oblique Tear,status
+2026-12-07 19:15,2026-12-08 00:15,2026-12-07,08:00,BKN@CHI,Chicago Bulls,Josh Giddey,Out,Doubtful,Injury/Illness - Right Hamstring Tightness / Soreness,status
