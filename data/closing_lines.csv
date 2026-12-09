@@ -8907,3 +8907,37 @@ captured_utc,minutes_to_tip,event_id,commence_utc,away,home,book,market,selectio
 2026-12-06T22:44:22Z,205.6,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Sacramento Kings,Denver Nuggets,mybookieag,spreads,Sacramento Kings,14.0,1.91
 2026-12-06T22:44:22Z,205.6,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Sacramento Kings,Denver Nuggets,mybookieag,totals,Over,230.5,1.91
 2026-12-06T22:44:22Z,205.6,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Sacramento Kings,Denver Nuggets,mybookieag,totals,Under,230.5,1.91
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,draftkings,spreads,Memphis Grizzlies,9.5,1.91
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,draftkings,spreads,San Antonio Spurs,-9.5,1.91
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,draftkings,totals,Over,218.5,1.93
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,draftkings,totals,Under,218.5,1.88
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,fanduel,spreads,Memphis Grizzlies,9.5,1.88
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,fanduel,spreads,San Antonio Spurs,-9.5,1.94
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,fanduel,totals,Over,217.5,1.91
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,fanduel,totals,Under,217.5,1.91
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,betrivers,spreads,Memphis Grizzlies,9.5,1.92
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,betrivers,spreads,San Antonio Spurs,-9.5,1.88
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,betrivers,totals,Over,217.5,1.92
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,betrivers,totals,Under,217.5,1.88
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,betonlineag,spreads,Memphis Grizzlies,9.5,1.93
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,betonlineag,spreads,San Antonio Spurs,-9.5,1.88
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,betonlineag,totals,Over,217.5,1.87
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,betonlineag,totals,Under,217.5,1.95
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,lowvig,spreads,Memphis Grizzlies,9.5,1.97
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,lowvig,spreads,San Antonio Spurs,-9.5,1.92
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,lowvig,totals,Over,217.5,1.88
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,lowvig,totals,Under,217.5,1.98
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,betmgm,totals,Over,217.5,1.93
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,betmgm,totals,Under,217.5,1.91
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,bovada,spreads,Memphis Grizzlies,9.5,1.87
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,bovada,spreads,San Antonio Spurs,-9.5,1.95
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,bovada,totals,Over,217.5,1.87
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,bovada,totals,Under,217.5,1.95
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,mybookieag,spreads,Memphis Grizzlies,9.5,1.91
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,mybookieag,spreads,San Antonio Spurs,-9.5,1.91
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,mybookieag,totals,Over,217.5,1.91
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,mybookieag,totals,Under,217.5,1.91
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,betus,spreads,Memphis Grizzlies,9.5,1.87
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,betus,spreads,San Antonio Spurs,-9.5,1.95
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,betus,totals,Over,217.5,1.91
+2026-12-09T02:04:23Z,35.6,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,San Antonio Spurs,Memphis Grizzlies,betus,totals,Under,217.5,1.91
