@@ -4396,3 +4396,15 @@ report_et,report_utc,game_date,game_time_et,matchup,team,player,status,prev_stat
 2026-12-09 20:15,2026-12-10 01:15,2026-12-10,10:30,HOU@LAC,LA Clippers,Bradley Beal,Out,,Injury/Illness - Right Knee Injury Management,new
 2026-12-09 20:15,2026-12-10 01:15,2026-12-10,10:30,HOU@LAC,LA Clippers,Jordan Miller,Out,,Injury/Illness - Left Rotator Cuff Surgery,new
 2026-12-09 20:15,2026-12-10 01:15,2026-12-10,10:30,HOU@LAC,LA Clippers,Yanic Konan Niederhauser,Questionable,,Injury/Illness - Right Toe Injury Management,new
+2026-12-10 10:45,2026-12-10 15:45,2026-12-10,07:30,NOP@BKN,New Orleans Pelicans,DeAndre Jordan,Questionable,,Injury/Illness - Illness,new
+2026-12-10 10:45,2026-12-10 15:45,2026-12-10,07:30,NOP@BKN,New Orleans Pelicans,Karlo Matkovic,Questionable,Probable,Injury/Illness - Left Achilles Soreness,status
+2026-12-10 12:00,2026-12-10 17:00,2026-12-10,07:00,CHI@ORL,Chicago Bulls,Josh Giddey,Available,Probable,-,status
+2026-12-10 12:15,2026-12-10 17:15,2026-12-11,08:00,SAS@BOS,San Antonio Spurs,Dylan Harper,Questionable,,Injury/Illness - Right Ankle Sprain,new
+2026-12-10 12:15,2026-12-10 17:15,2026-12-11,08:00,SAS@BOS,San Antonio Spurs,Tobias Harris,Out,,Injury/Illness - Left Calf Strain,new
+2026-12-10 12:15,2026-12-10 17:15,2026-12-11,08:00,SAS@BOS,San Antonio Spurs,Keldon Johnson,Out,,Injury/Illness - Right Hamstring Strain,new
+2026-12-10 12:15,2026-12-10 17:15,2026-12-11,08:00,SAS@BOS,San Antonio Spurs,Luke Kornet,Out,,Personal Reasons,new
+2026-12-10 12:15,2026-12-10 17:15,2026-12-11,08:00,SAS@BOS,San Antonio Spurs,Jayden Quaintance,Out,,Injury/Illness - Right Knee Surgery,new
+2026-12-10 12:15,2026-12-10 17:15,2026-12-11,08:00,SAS@BOS,San Antonio Spurs,Victor Wembanyama,Questionable,,Injury/Illness - Left Knee Contusion,new
+2026-12-10 12:30,2026-12-10 17:30,2026-12-10,07:00,IND@WAS,Washington Wizards,AJ Dybantsa,Questionable,,Injury/Illness - Illness,new
+2026-12-10 13:00,2026-12-10 18:00,2026-12-10,07:30,CLE@MIA,Cleveland Cavaliers,Meleek Thomas,Doubtful,Questionable,Injury/Illness - Illness,status
+2026-12-10 13:00,2026-12-10 18:00,2026-12-10,07:30,CLE@MIA,Miami Heat,Klay Thompson,Available,Questionable,Injury/Illness - Left Ankle Sprain,status
