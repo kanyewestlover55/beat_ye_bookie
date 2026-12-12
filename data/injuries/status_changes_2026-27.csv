@@ -4521,3 +4521,35 @@ report_et,report_utc,game_date,game_time_et,matchup,team,player,status,prev_stat
 2026-12-11 20:15,2026-12-12 01:15,2026-12-12,10:00,ATL@POR,Portland Trail Blazers,Shaedon Sharpe,Out,,Injury/Illness - Right Meniscus Surgery,new
 2026-12-11 20:15,2026-12-12 01:15,2026-12-12,10:00,ATL@POR,Portland Trail Blazers,Hansen Yang,Questionable,,Injury/Illness - Left Ankle Sprain,new
 2026-12-11 23:00,2026-12-12 04:00,2026-12-12,07:30,ORL@PHI,Philadelphia 76ers,Justin Edwards,Available,Questionable,-,status
+2026-12-12 12:15,2026-12-12 17:15,2026-12-12,07:00,CHA@WAS,Washington Wizards,Deandre Ayton,Questionable,,Injury/Illness - Illness,new
+2026-12-12 12:30,2026-12-12 17:30,2026-12-12,08:00,GSW@CLE,Golden State Warriors,Draymond Green,Out,Questionable,Injury/Illness - Right Shoulder Impingement,status
+2026-12-12 12:30,2026-12-12 17:30,2026-12-12,08:00,GSW@CLE,Golden State Warriors,De'Anthony Melton,Probable,Questionable,Injury/Illness - Right Low Back Tightness,status
+2026-12-12 12:45,2026-12-12 17:45,2026-12-12,08:30,NYK@MIA,Miami Heat,Pelle Larsson,Out,Doubtful,Injury/Illness - Left Ankle Sprain,status
+2026-12-12 13:00,2026-12-12 18:00,2026-12-12,09:00,MIN@PHX,Minnesota Timberwolves,Terrence Shannon Jr,Questionable,,Injury/Illness - Left Wrist Contusion,new
+2026-12-12 15:15,2026-12-12 20:15,2026-12-12,10:00,ATL@POR,Atlanta Hawks,Jalen Wilson,Available,Questionable,G League - Two-Way,status
+2026-12-12 15:30,2026-12-12 20:30,2026-12-13,06:00,HOU@CHI,Chicago Bulls,Tobe Awaka,Out,,G League - Two-Way,new
+2026-12-12 15:30,2026-12-12 20:30,2026-12-13,06:00,HOU@CHI,Chicago Bulls,Leonard Miller,Questionable,,Injury/Illness - Illness,new
+2026-12-12 15:30,2026-12-12 20:30,2026-12-13,06:00,HOU@CHI,Chicago Bulls,Norman Powell,Out,,Injury/Illness - Right Hamstring Injury Management,new
+2026-12-12 15:30,2026-12-12 20:30,2026-12-13,06:00,HOU@CHI,Chicago Bulls,Jaylin Sellers,Out,,G League - Two-Way,new
+2026-12-12 15:30,2026-12-12 20:30,2026-12-13,06:00,HOU@CHI,Chicago Bulls,Caleb Wilson,Out,,Injury/Illness - Right Metacarpal Fracture,new
+2026-12-12 16:00,2026-12-12 21:00,2026-12-12,05:00,MIL@MEM,Milwaukee Bucks,Gary Trent Jr.,Out,Questionable,Injury/Illness - Left Adductor soreness,status
+2026-12-12 16:15,2026-12-12 21:15,2026-12-13,03:00,BOS@BKN,Boston Celtics,Paul George,Questionable,,Rest,new
+2026-12-12 16:15,2026-12-12 21:15,2026-12-13,03:00,BOS@BKN,Boston Celtics,Neemias Queta,Questionable,,Rest,new
+2026-12-12 16:30,2026-12-12 21:30,2026-12-13,05:00,DET@IND,Detroit Pistons,Cade Cunningham,Out,,Injury/Illness - Right Knee Tendinopathy,new
+2026-12-12 16:30,2026-12-12 21:30,2026-12-13,05:00,DET@IND,Detroit Pistons,Jalen Duren,Out,,"Injury/Illness - Right Hamstring Strain, Left Ankle Sprain",new
+2026-12-12 16:30,2026-12-12 21:30,2026-12-13,05:00,DET@IND,Detroit Pistons,Javonte Green,Out,,Injury/Illness - Left Adductor Strain,new
+2026-12-12 16:30,2026-12-12 21:30,2026-12-13,05:00,DET@IND,Detroit Pistons,Ugonna Onyenso,Out,,G League - Two-Way,new
+2026-12-12 16:30,2026-12-12 21:30,2026-12-13,05:00,DET@IND,Detroit Pistons,Taurean Prince,Out,,Injury/Illness - Right Knee Arthroscopy,new
+2026-12-12 16:30,2026-12-12 21:30,2026-12-13,05:00,DET@IND,Detroit Pistons,Paul Reed,Out,,Injury/Illness - Right Ankle Sprain,new
+2026-12-12 16:45,2026-12-12 21:45,2026-12-13,03:00,BOS@BKN,Brooklyn Nets,Joshua Jefferson,Out,,G League - On Assignment,new
+2026-12-12 16:45,2026-12-12 21:45,2026-12-13,03:00,BOS@BKN,Brooklyn Nets,Trey Murphy III,Questionable,,Trade Pending,new
+2026-12-12 16:45,2026-12-12 21:45,2026-12-13,03:00,BOS@BKN,Brooklyn Nets,Grant Nelson,Out,,Injury/Illness - Right Ankle Sprain,new
+2026-12-12 16:45,2026-12-12 21:45,2026-12-13,03:00,BOS@BKN,Brooklyn Nets,Jordan Poole,Questionable,,Trade Pending,new
+2026-12-12 16:45,2026-12-12 21:45,2026-12-13,03:00,BOS@BKN,Brooklyn Nets,Drake Powell,Out,,G League - On Assignment,new
+2026-12-12 16:45,2026-12-12 21:45,2026-12-13,03:00,BOS@BKN,Brooklyn Nets,Ben Saraf,Out,,G League - On Assignment,new
+2026-12-12 16:45,2026-12-12 21:45,2026-12-13,03:00,BOS@BKN,Brooklyn Nets,Nolan Traore,Out,,Injury/Illness - Right Hamstring Strain,new
+2026-12-12 16:45,2026-12-12 21:45,2026-12-13,03:00,BOS@BKN,Brooklyn Nets,Moritz Wagner,Out,,Injury/Illness - Left Knee Injury Management,new
+2026-12-12 17:00,2026-12-12 22:00,2026-12-13,05:00,DET@IND,Indiana Pacers,Johnny Furphy,Out,,Return to Competition Reconditioning,new
+2026-12-12 17:00,2026-12-12 22:00,2026-12-13,05:00,DET@IND,Indiana Pacers,Tyrese Haliburton,Questionable,,Injury/Illness - Right Calf Tightness / Soreness,new
+2026-12-12 17:00,2026-12-12 22:00,2026-12-13,05:00,DET@IND,Indiana Pacers,Quenton Jackson,Out,,Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture),new
+2026-12-12 17:00,2026-12-12 22:00,2026-12-13,05:00,DET@IND,Indiana Pacers,Ben Sheppard,Out,,Injury/Illness - Left Meniscus Surgery,new
