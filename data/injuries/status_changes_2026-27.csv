@@ -4553,3 +4553,56 @@ report_et,report_utc,game_date,game_time_et,matchup,team,player,status,prev_stat
 2026-12-12 17:00,2026-12-12 22:00,2026-12-13,05:00,DET@IND,Indiana Pacers,Tyrese Haliburton,Questionable,,Injury/Illness - Right Calf Tightness / Soreness,new
 2026-12-12 17:00,2026-12-12 22:00,2026-12-13,05:00,DET@IND,Indiana Pacers,Quenton Jackson,Out,,Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture),new
 2026-12-12 17:00,2026-12-12 22:00,2026-12-13,05:00,DET@IND,Indiana Pacers,Ben Sheppard,Out,,Injury/Illness - Left Meniscus Surgery,new
+2026-12-12 17:15,2026-12-12 22:15,2026-12-13,03:30,TOR@OKC,Toronto Raptors,Jaden Bradley,Out,,G League - On Assignment,new
+2026-12-12 17:15,2026-12-12 22:15,2026-12-13,03:30,TOR@OKC,Toronto Raptors,Trayce Jackson-Davis,Out,,Injury/Illness - Left Ankle Sprain,new
+2026-12-12 17:15,2026-12-12 22:15,2026-12-13,03:30,TOR@OKC,Toronto Raptors,Kawhi Leonard,Out,,Injury/Illness - Left Knee Injury Management,new
+2026-12-12 17:15,2026-12-12 22:15,2026-12-13,03:30,TOR@OKC,Toronto Raptors,Kevin McCullar Jr.,Out,,G League - Two-Way,new
+2026-12-12 17:15,2026-12-12 22:15,2026-12-13,03:30,TOR@OKC,Toronto Raptors,Collin Murray-Boyles,Questionable,,Injury/Illness - Left Shin / Tibia Contusion,new
+2026-12-12 17:15,2026-12-12 22:15,2026-12-13,03:30,TOR@OKC,Toronto Raptors,Malachi Smith,Out,,G League - Two-Way,new
+2026-12-12 18:00,2026-12-12 23:00,2026-12-12,07:00,CHA@WAS,Washington Wizards,Deandre Ayton,Available,Questionable,Injury/Illness - Illness,status
+2026-12-12 18:00,2026-12-12 23:00,2026-12-12,07:30,ORL@PHI,Orlando Magic,Alex Morales,Out,Questionable,Injury/Illness - Left Thumb Sprain,status
+2026-12-12 18:15,2026-12-12 23:15,2026-12-13,07:00,LAC@SAS,LA Clippers,Bradley Beal,Out,,Injury/Illness - Right Knee Injury Management,new
+2026-12-12 18:15,2026-12-12 23:15,2026-12-13,07:00,LAC@SAS,LA Clippers,Cam Christie,Out,,G League - Two-Way,new
+2026-12-12 18:15,2026-12-12 23:15,2026-12-13,07:00,LAC@SAS,LA Clippers,Nick Martinelli,Out,,G League - Two-Way,new
+2026-12-12 18:15,2026-12-12 23:15,2026-12-13,07:00,LAC@SAS,LA Clippers,Jordan Miller,Out,,Injury/Illness - Left Rotator Cuff Surgery,new
+2026-12-12 18:15,2026-12-12 23:15,2026-12-13,07:00,LAC@SAS,LA Clippers,Yanic Konan Niederhauser,Out,,G League - On Assignment,new
+2026-12-12 18:15,2026-12-12 23:15,2026-12-13,07:00,LAC@SAS,San Antonio Spurs,De'Aaron Fox,Out,,Injury/Illness - Right Hamstring Soreness,new
+2026-12-12 18:15,2026-12-12 23:15,2026-12-13,07:00,LAC@SAS,San Antonio Spurs,Dylan Harper,Questionable,,Injury/Illness - Right Ankle Soreness,new
+2026-12-12 18:15,2026-12-12 23:15,2026-12-13,07:00,LAC@SAS,San Antonio Spurs,Tobias Harris,Questionable,,Injury/Illness - Left Calf Strain,new
+2026-12-12 18:15,2026-12-12 23:15,2026-12-13,07:00,LAC@SAS,San Antonio Spurs,Keldon Johnson,Out,,Injury/Illness - Right Hamstring Strain,new
+2026-12-12 18:15,2026-12-12 23:15,2026-12-13,07:00,LAC@SAS,San Antonio Spurs,Jayden Quaintance,Out,,Injury/Illness - Right Knee Surgery,new
+2026-12-12 18:15,2026-12-12 23:15,2026-12-13,07:00,LAC@SAS,San Antonio Spurs,Victor Wembanyama,Questionable,,Injury/Illness - Left Hip Contusion,new
+2026-12-12 18:30,2026-12-12 23:30,2026-12-12,08:00,GSW@CLE,Cleveland Cavaliers,Craig Porter Jr.,Available,Questionable,Injury/Illness - Illness,status
+2026-12-12 18:30,2026-12-12 23:30,2026-12-12,08:00,GSW@CLE,Cleveland Cavaliers,Meleek Thomas,Available,Questionable,Injury/Illness - Illness,status
+2026-12-12 18:30,2026-12-12 23:30,2026-12-12,09:00,MIN@PHX,Minnesota Timberwolves,Terrence Shannon Jr,Out,Questionable,Injury/Illness - Left Wrist Contusion,status
+2026-12-12 18:30,2026-12-12 23:30,2026-12-13,03:30,TOR@OKC,Oklahoma City Thunder,Chet Holmgren,Out,,Injury/Illness - Right Knee/ Injury Recovery,new
+2026-12-12 18:30,2026-12-12 23:30,2026-12-13,03:30,TOR@OKC,Oklahoma City Thunder,Thomas Sorber,Out,,Injury/Illness - Right Knee Surgery,new
+2026-12-12 18:30,2026-12-12 23:30,2026-12-13,03:30,TOR@OKC,Oklahoma City Thunder,Cason Wallace,Out,,Injury/Illness - Left Shoulder Surgery,new
+2026-12-12 18:30,2026-12-12 23:30,2026-12-13,03:30,TOR@OKC,Oklahoma City Thunder,Jalen Williams,Out,,Injury/Illness - Left Ankle Surgery,new
+2026-12-12 18:45,2026-12-12 23:45,2026-12-13,03:30,TOR@OKC,Oklahoma City Thunder,Josh Dix,Out,,G League - Two-Way,new
+2026-12-12 18:45,2026-12-12 23:45,2026-12-13,03:30,TOR@OKC,Oklahoma City Thunder,Micah Peavy,Out,,G League - Two-Way,new
+2026-12-12 19:00,2026-12-13 00:00,2026-12-12,08:00,GSW@CLE,Golden State Warriors,De'Anthony Melton,Available,Probable,Injury/Illness - Right Low Back Tightness,status
+2026-12-12 19:00,2026-12-13 00:00,2026-12-12,08:30,NYK@MIA,New York Knicks,OG Anunoby,Available,Questionable,Injury/Illness - Right Hamstring Strain,status
+2026-12-12 19:00,2026-12-13 00:00,2026-12-12,09:00,MIN@PHX,Minnesota Timberwolves,Jaylen Clark,Out,Questionable,Injury/Illness - Right Hamstring Strain,status
+2026-12-12 19:15,2026-12-13 00:15,2026-12-12,08:00,GSW@CLE,Golden State Warriors,Charles Bassey,Available,Questionable,Injury/Illness - Left Quadriceps Soreness,status
+2026-12-12 19:15,2026-12-13 00:15,2026-12-13,09:00,NOP@SAC,New Orleans Pelicans,Malik Dia,Out,,G League - Two-Way,new
+2026-12-12 19:15,2026-12-13 00:15,2026-12-13,09:00,NOP@SAC,New Orleans Pelicans,AJ Johnson,Out,,G League - On Assignment,new
+2026-12-12 19:15,2026-12-13 00:15,2026-12-13,09:00,NOP@SAC,New Orleans Pelicans,Bennedict Mathurin,Questionable,,Injury/Illness - Left Plantar Fasciitis,new
+2026-12-12 19:15,2026-12-13 00:15,2026-12-13,09:00,NOP@SAC,New Orleans Pelicans,Karlo Matkovic,Questionable,,Injury/Illness - Left Achilles Tendinitis,new
+2026-12-12 19:15,2026-12-13 00:15,2026-12-13,09:00,NOP@SAC,New Orleans Pelicans,Jaron Pierre Jr.,Out,,G League - Two-Way,new
+2026-12-12 19:15,2026-12-13 00:15,2026-12-13,09:00,NOP@SAC,New Orleans Pelicans,Julian Reese,Out,,G League - Two-Way,new
+2026-12-12 19:45,2026-12-13 00:45,2026-12-12,09:00,MIN@PHX,Phoenix Suns,Luke Kennard,Out,Doubtful,Injury/Illness - Cervical Thoracic Soreness,status
+2026-12-12 19:45,2026-12-13 00:45,2026-12-12,09:00,MIN@PHX,Phoenix Suns,Duop Reath,Out,,G League - Two-Way,new
+2026-12-12 19:45,2026-12-13 00:45,2026-12-12,09:00,MIN@PHX,Phoenix Suns,Drew Timme,Out,,G League - Two-Way,new
+2026-12-12 20:00,2026-12-13 01:00,2026-12-12,09:00,MIN@PHX,Minnesota Timberwolves,Joan Beringer,Out,Questionable,Injury/Illness - Left Knee Soreness,status
+2026-12-12 20:00,2026-12-13 01:00,2026-12-12,10:00,ATL@POR,Atlanta Hawks,Rafael Castro,Out,Doubtful,G League - Two-Way,status
+2026-12-12 20:00,2026-12-13 01:00,2026-12-13,09:00,NOP@SAC,Sacramento Kings,Jonathan Mogbo,Out,,G League - Two-Way,new
+2026-12-12 20:00,2026-12-13 01:00,2026-12-13,09:00,NOP@SAC,Sacramento Kings,Keegan Murray,Questionable,,Injury/Illness - Left Ankle Injury Management,new
+2026-12-12 20:00,2026-12-13 01:00,2026-12-13,09:00,NOP@SAC,Sacramento Kings,Sean Pedulla,Out,,G League - Two-Way,new
+2026-12-12 20:00,2026-12-13 01:00,2026-12-13,09:00,NOP@SAC,Sacramento Kings,Ben Simmons,Out,,Injury/Illness - Right Achilles Tendon Repair / Surgery,new
+2026-12-12 20:30,2026-12-13 01:30,2026-12-12,09:30,DEN@UTA,Utah Jazz,Svi Mykhailiuk,Available,Questionable,Injury/Illness - Left Calf Strain,status
+2026-12-12 20:30,2026-12-13 01:30,2026-12-12,09:30,DEN@UTA,Utah Jazz,Jusuf Nurkic,Available,Questionable,Injury/Illness - Illness,status
+2026-12-12 20:30,2026-12-13 01:30,2026-12-12,10:00,ATL@POR,Portland Trail Blazers,Damian Lillard,Out,Doubtful,Injury/Illness - Right Calf Injury Management,status
+2026-12-12 20:30,2026-12-13 01:30,2026-12-12,10:00,ATL@POR,Portland Trail Blazers,Hansen Yang,Available,Questionable,Injury/Illness - Left Ankle Sprain,status
+2026-12-12 21:45,2026-12-13 02:45,2026-12-13,03:00,BOS@BKN,Brooklyn Nets,Trey Murphy III,Available,Questionable,Trade Pending,status
+2026-12-12 21:45,2026-12-13 02:45,2026-12-13,03:00,BOS@BKN,Brooklyn Nets,Jordan Poole,Available,Questionable,Trade Pending,status
