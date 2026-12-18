@@ -5143,3 +5143,22 @@ report_et,report_utc,game_date,game_time_et,matchup,team,player,status,prev_stat
 2026-12-17 18:30,2026-12-17 23:30,2026-12-17,07:00,DAL@PHI,Philadelphia 76ers,Dean Wade,Available,Questionable,Injury/Illness - Left Hamstring Injury Management,status
 2026-12-17 19:00,2026-12-18 00:00,2026-12-17,09:00,ATL@DEN,Atlanta Hawks,Rafael Castro,Out,Doubtful,G League - Two-Way,status
 2026-12-17 19:00,2026-12-18 00:00,2026-12-18,08:00,PHX@MIL,Milwaukee Bucks,Tyler Herro,Questionable,,Injury/Illness - Right Foot Soreness,new
+2026-12-18 10:30,2026-12-18 15:30,2026-12-18,07:30,ORL@BKN,Brooklyn Nets,Egor Demin,Questionable,,Injury/Illness - Illness,new
+2026-12-18 10:30,2026-12-18 15:30,2026-12-18,07:30,ORL@BKN,Brooklyn Nets,Moritz Wagner,Available,Probable,Injury/Illness - Left Knee Injury Management,status
+2026-12-18 12:30,2026-12-18 17:30,2026-12-18,07:30,ORL@BKN,Orlando Magic,Wendell Carter Jr.,Questionable,,Injury/Illness - Left Ankle Sprain,new
+2026-12-18 12:45,2026-12-18 17:45,2026-12-18,07:00,GSW@TOR,Golden State Warriors,Draymond Green,Out,Questionable,Injury/Illness - Left Abdominal Injury Management,status
+2026-12-18 12:45,2026-12-18 17:45,2026-12-18,07:00,NYK@WAS,Washington Wizards,Alex Sarr,Questionable,,Injury/Illness - Illness,new
+2026-12-18 12:45,2026-12-18 17:45,2026-12-18,07:30,CLE@DET,Detroit Pistons,Javonte Green,Out,Doubtful,Injury/Illness - Left Adductor Strain,status
+2026-12-18 12:45,2026-12-18 17:45,2026-12-18,07:30,CLE@DET,Detroit Pistons,Isaac Jones,Out,,G League - Two-Way,new
+2026-12-18 12:45,2026-12-18 17:45,2026-12-18,07:30,CLE@DET,Detroit Pistons,Paul Reed,Out,Doubtful,Injury/Illness - Right Ankle Sprain,status
+2026-12-18 12:45,2026-12-18 17:45,2026-12-18,08:00,LAL@MIN,Minnesota Timberwolves,Bones Hyland,Available,Questionable,Injury/Illness - Right Ankle Sprain,status
+2026-12-18 12:45,2026-12-18 17:45,2026-12-18,08:00,LAL@MIN,Minnesota Timberwolves,Jonathan Kuminga,Available,Questionable,Injury/Illness - Right Foot Inflammation / Soreness,status
+2026-12-18 12:45,2026-12-18 17:45,2026-12-18,08:00,LAL@MIN,Minnesota Timberwolves,Terrence Shannon Jr,Out,Questionable,Injury/Illness - Left Wrist Contusion,status
+2026-12-18 13:00,2026-12-18 18:00,2026-12-18,08:00,LAC@MIA,Miami Heat,Vladislav Goldin,Out,,G League - Two-Way,new
+2026-12-18 13:00,2026-12-18 18:00,2026-12-18,08:00,LAC@MIA,Miami Heat,Keshad Johnson,Out,,G League - Two-Way,new
+2026-12-18 13:00,2026-12-18 18:00,2026-12-18,08:00,LAC@MIA,Miami Heat,Davion Mitchell,Doubtful,,Injury/Illness - Bilateral Hamstring Soreness,new
+2026-12-18 13:00,2026-12-18 18:00,2026-12-18,08:00,LAC@MIA,Miami Heat,Andrew Wiggins,Out,,Personal Reasons,new
+2026-12-18 13:30,2026-12-18 18:30,2026-12-18,08:00,SAC@NOP,New Orleans Pelicans,Bryce McGowens,Out,Questionable,Injury/Illness - Flu-Like Symptoms,status
+2026-12-18 14:00,2026-12-18 19:00,2026-12-18,08:00,PHX@MIL,Milwaukee Bucks,Nate Ament,Out,Doubtful,Injury/Illness - Lumbar Spine Spasm,status
+2026-12-18 14:00,2026-12-18 19:00,2026-12-18,08:00,PHX@MIL,Milwaukee Bucks,Kyle Kuzma,Available,Probable,Injury/Illness - Right Adductor Injury Management,status
+2026-12-18 14:00,2026-12-18 19:00,2026-12-18,08:00,PHX@MIL,Milwaukee Bucks,Caris LeVert,Questionable,,Injury/Illness - Left Knee Soreness,new
