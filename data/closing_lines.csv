@@ -9481,3 +9481,147 @@ captured_utc,minutes_to_tip,event_id,commence_utc,away,home,book,market,selectio
 2026-12-18T23:51:05Z,78.9,ec59d150632cfc9bad431464a3499e16,2026-12-19T01:10:00Z,Sacramento Kings,New Orleans Pelicans,mybookieag,spreads,Sacramento Kings,8.0,1.91
 2026-12-18T23:51:05Z,78.9,ec59d150632cfc9bad431464a3499e16,2026-12-19T01:10:00Z,Sacramento Kings,New Orleans Pelicans,mybookieag,totals,Over,231.5,1.91
 2026-12-18T23:51:05Z,78.9,ec59d150632cfc9bad431464a3499e16,2026-12-19T01:10:00Z,Sacramento Kings,New Orleans Pelicans,mybookieag,totals,Under,231.5,1.91
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,fanduel,spreads,Charlotte Hornets,4.5,1.87
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,fanduel,spreads,Portland Trail Blazers,-4.5,1.95
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,fanduel,totals,Over,213.5,1.95
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,fanduel,totals,Under,213.5,1.87
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,mybookieag,spreads,Charlotte Hornets,4.0,1.91
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,mybookieag,spreads,Portland Trail Blazers,-4.0,1.91
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,mybookieag,totals,Over,213.0,1.91
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,mybookieag,totals,Under,213.0,1.91
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,bovada,spreads,Charlotte Hornets,4.0,1.95
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,bovada,spreads,Portland Trail Blazers,-4.0,1.87
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,bovada,totals,Over,213.5,1.91
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,bovada,totals,Under,213.5,1.91
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,draftkings,spreads,Charlotte Hornets,4.5,1.85
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,draftkings,spreads,Portland Trail Blazers,-4.5,1.97
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,draftkings,totals,Over,213.5,1.92
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,draftkings,totals,Under,213.5,1.9
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,betonlineag,spreads,Charlotte Hornets,4.0,1.91
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,betonlineag,spreads,Portland Trail Blazers,-4.0,1.91
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,betonlineag,totals,Over,213.0,1.89
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,betonlineag,totals,Under,213.0,1.93
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,lowvig,spreads,Charlotte Hornets,4.0,1.94
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,lowvig,spreads,Portland Trail Blazers,-4.0,1.94
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,lowvig,totals,Over,213.5,1.93
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,lowvig,totals,Under,213.5,1.93
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,betrivers,spreads,Charlotte Hornets,3.5,1.93
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,betrivers,spreads,Portland Trail Blazers,-3.5,1.88
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,betrivers,totals,Over,214.5,1.88
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,betrivers,totals,Under,214.5,1.93
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,betmgm,spreads,Charlotte Hornets,3.5,1.98
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,betmgm,spreads,Portland Trail Blazers,-3.5,1.85
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,betmgm,totals,Over,213.5,1.93
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,betmgm,totals,Under,213.5,1.89
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,betus,spreads,Charlotte Hornets,4.0,1.91
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,betus,spreads,Portland Trail Blazers,-4.0,1.91
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,betus,totals,Over,213.5,1.91
+2026-12-19T22:35:41Z,34.3,6fd275fee7cbf5509870e05b57267375,2026-12-19T23:10:00Z,Portland Trail Blazers,Charlotte Hornets,betus,totals,Under,213.5,1.91
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,fanduel,spreads,Atlanta Hawks,-4.5,1.95
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,fanduel,spreads,Orlando Magic,4.5,1.87
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,fanduel,totals,Over,216.5,1.94
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,fanduel,totals,Under,216.5,1.88
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,draftkings,spreads,Atlanta Hawks,-4.5,1.95
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,draftkings,spreads,Orlando Magic,4.5,1.87
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,draftkings,totals,Over,217.5,1.93
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,draftkings,totals,Under,217.5,1.88
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,betrivers,spreads,Atlanta Hawks,-4.5,1.91
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,betrivers,spreads,Orlando Magic,4.5,1.88
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,betrivers,totals,Over,217.5,1.93
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,betrivers,totals,Under,217.5,1.87
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,betmgm,spreads,Atlanta Hawks,-3.5,1.87
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,betmgm,spreads,Orlando Magic,3.5,1.98
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,betmgm,totals,Over,216.5,1.91
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,betmgm,totals,Under,216.5,1.93
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,mybookieag,spreads,Atlanta Hawks,-4.0,1.91
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,mybookieag,spreads,Orlando Magic,4.0,1.91
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,mybookieag,totals,Over,216.0,1.91
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,mybookieag,totals,Under,216.0,1.91
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,bovada,spreads,Atlanta Hawks,-4.0,1.91
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,bovada,spreads,Orlando Magic,4.0,1.91
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,bovada,totals,Over,216.5,1.91
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,bovada,totals,Under,216.5,1.91
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,lowvig,spreads,Atlanta Hawks,-4.0,1.94
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,lowvig,spreads,Orlando Magic,4.0,1.94
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,lowvig,totals,Over,215.5,1.88
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,lowvig,totals,Under,215.5,1.98
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,betonlineag,spreads,Atlanta Hawks,-4.0,1.91
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,betonlineag,spreads,Orlando Magic,4.0,1.91
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,betonlineag,totals,Over,215.5,1.87
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,betonlineag,totals,Under,215.5,1.95
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,betus,spreads,Atlanta Hawks,-4.0,1.91
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,betus,spreads,Orlando Magic,4.0,1.91
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,betus,totals,Over,215.5,1.91
+2026-12-19T22:35:41Z,94.3,eb144fd68b70fe42e639abfb73c195cd,2026-12-20T00:10:00Z,Orlando Magic,Atlanta Hawks,betus,totals,Under,215.5,1.91
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,fanduel,spreads,Chicago Bulls,6.5,1.87
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,fanduel,spreads,Dallas Mavericks,-6.5,1.95
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,fanduel,totals,Over,227.5,1.95
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,fanduel,totals,Under,227.5,1.87
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,mybookieag,spreads,Chicago Bulls,6.5,1.91
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,mybookieag,spreads,Dallas Mavericks,-6.5,1.91
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,mybookieag,totals,Over,226.5,1.91
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,mybookieag,totals,Under,226.5,1.91
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,betrivers,spreads,Chicago Bulls,6.5,1.88
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,betrivers,spreads,Dallas Mavericks,-6.5,1.91
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,betrivers,totals,Over,227.5,1.93
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,betrivers,totals,Under,227.5,1.87
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,draftkings,spreads,Chicago Bulls,6.5,1.91
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,draftkings,spreads,Dallas Mavericks,-6.5,1.91
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,draftkings,totals,Over,226.5,1.88
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,draftkings,totals,Under,226.5,1.94
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,betmgm,spreads,Chicago Bulls,6.5,1.91
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,betmgm,spreads,Dallas Mavericks,-6.5,1.91
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,betmgm,totals,Over,226.5,1.89
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,betmgm,totals,Under,226.5,1.95
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,bovada,spreads,Chicago Bulls,6.5,1.91
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,bovada,spreads,Dallas Mavericks,-6.5,1.91
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,bovada,totals,Over,227.0,1.91
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,bovada,totals,Under,227.0,1.91
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,lowvig,spreads,Chicago Bulls,6.5,1.94
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,lowvig,spreads,Dallas Mavericks,-6.5,1.94
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,lowvig,totals,Over,227.0,1.93
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,lowvig,totals,Under,227.0,1.93
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,betonlineag,spreads,Chicago Bulls,6.5,1.91
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,betonlineag,spreads,Dallas Mavericks,-6.5,1.91
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,betonlineag,totals,Over,227.0,1.91
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,betonlineag,totals,Under,227.0,1.91
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,betus,spreads,Chicago Bulls,6.5,1.91
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,betus,spreads,Dallas Mavericks,-6.5,1.91
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,betus,totals,Over,227.0,1.91
+2026-12-19T22:35:41Z,154.3,eda6e3b9d9b1bbf5672382761b9196bf,2026-12-20T01:10:00Z,Chicago Bulls,Dallas Mavericks,betus,totals,Under,227.0,1.91
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,fanduel,spreads,Denver Nuggets,-7.5,1.95
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,fanduel,spreads,Los Angeles Lakers,7.5,1.87
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,fanduel,totals,Over,231.5,1.91
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,fanduel,totals,Under,231.5,1.91
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,draftkings,spreads,Denver Nuggets,-7.5,1.97
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,draftkings,spreads,Los Angeles Lakers,7.5,1.85
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,draftkings,totals,Over,231.5,1.91
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,draftkings,totals,Under,231.5,1.91
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,betonlineag,spreads,Denver Nuggets,-7.0,1.91
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,betonlineag,spreads,Los Angeles Lakers,7.0,1.91
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,betonlineag,totals,Over,231.0,1.91
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,betonlineag,totals,Under,231.0,1.91
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,lowvig,spreads,Denver Nuggets,-7.0,1.94
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,lowvig,spreads,Los Angeles Lakers,7.0,1.94
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,lowvig,totals,Over,231.0,1.88
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,lowvig,totals,Under,231.0,1.98
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,bovada,spreads,Denver Nuggets,-7.0,1.91
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,bovada,spreads,Los Angeles Lakers,7.0,1.91
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,bovada,totals,Over,231.5,1.91
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,bovada,totals,Under,231.5,1.91
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,mybookieag,spreads,Denver Nuggets,-7.0,1.91
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,mybookieag,spreads,Los Angeles Lakers,7.0,1.91
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,mybookieag,totals,Over,231.5,1.91
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,mybookieag,totals,Under,231.5,1.91
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,betmgm,spreads,Denver Nuggets,-6.5,1.85
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,betmgm,spreads,Los Angeles Lakers,6.5,1.98
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,betmgm,totals,Over,231.5,1.93
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,betmgm,totals,Under,231.5,1.91
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,betrivers,spreads,Denver Nuggets,-7.5,1.92
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,betrivers,spreads,Los Angeles Lakers,7.5,1.88
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,betrivers,totals,Over,231.5,1.93
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,betrivers,totals,Under,231.5,1.87
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,betus,spreads,Denver Nuggets,-7.0,1.91
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,betus,spreads,Los Angeles Lakers,7.0,1.91
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,betus,totals,Over,231.0,1.91
+2026-12-19T22:35:41Z,214.3,8da3d43eeaf0f9bfd42607bad6dd5899,2026-12-20T02:10:00Z,Los Angeles Lakers,Denver Nuggets,betus,totals,Under,231.0,1.91
