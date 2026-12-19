@@ -5212,3 +5212,17 @@ report_et,report_utc,game_date,game_time_et,matchup,team,player,status,prev_stat
 2026-12-18 19:15,2026-12-19 00:15,2026-12-18,08:00,HOU@MEM,Memphis Grizzlies,Quinten Post,Out,Doubtful,Injury/Illness - Left Ankle Sprain,status
 2026-12-18 19:15,2026-12-19 00:15,2026-12-18,08:00,LAL@MIN,Los Angeles Lakers,Luka Doncic,Available,Questionable,Injury/Illness - Right Calf Contusion,status
 2026-12-18 20:15,2026-12-19 01:15,2026-12-18,07:30,CLE@DET,Detroit Pistons,Jalen Duren,Out,,Injury/Illness - Right Hamstring Tightness / Soreness,new
+2026-12-19 12:30,2026-12-19 17:30,2026-12-19,07:00,ORL@ATL,Atlanta Hawks,Rafael Castro,Doubtful,Questionable,G League - Two-Way,status
+2026-12-19 13:15,2026-12-19 18:15,2026-12-19,07:00,ORL@ATL,Orlando Magic,Paolo Banchero,Out,,Injury/Illness - Right High Ankle Sprain,new
+2026-12-19 13:15,2026-12-19 18:15,2026-12-19,07:00,ORL@ATL,Orlando Magic,Wendell Carter Jr.,Questionable,,Injury/Illness - Left Ankle Sprain,new
+2026-12-19 13:15,2026-12-19 18:15,2026-12-19,07:00,ORL@ATL,Orlando Magic,Jonathan Isaac,Out,,Injury/Illness - Left Knee Injury Management,new
+2026-12-19 13:15,2026-12-19 18:15,2026-12-19,07:00,ORL@ATL,Orlando Magic,Izaiyah Nelson,Out,,Injury/Illness - Left Ankle injury recovery,new
+2026-12-19 13:15,2026-12-19 18:15,2026-12-19,07:00,ORL@ATL,Orlando Magic,Noah Penda,Out,,Injury/Illness - Right Partially torn hamstring,new
+2026-12-19 13:15,2026-12-19 18:15,2026-12-19,07:00,ORL@ATL,Orlando Magic,Franz Wagner,Out,,Injury/Illness - Left Ankle Sprain,new
+2026-12-19 13:30,2026-12-19 18:30,2026-12-19,06:00,POR@CHA,Charlotte Hornets,Michael Ajayi,Out,,G League - Two-Way,new
+2026-12-19 13:30,2026-12-19 18:30,2026-12-19,06:00,POR@CHA,Charlotte Hornets,Kylan Boswell,Out,,G League - Two-Way,new
+2026-12-19 13:30,2026-12-19 18:30,2026-12-19,06:00,POR@CHA,Charlotte Hornets,PJ Hall,Out,,G League - Two-Way,new
+2026-12-19 13:30,2026-12-19 18:30,2026-12-19,06:00,POR@CHA,Charlotte Hornets,Kon Knueppel,Out,,Injury/Illness - Left Hamstring Strain,new
+2026-12-19 13:30,2026-12-19 18:30,2026-12-19,06:00,POR@CHA,Charlotte Hornets,Liam McNeeley,Out,,G League - On Assignment,new
+2026-12-19 13:30,2026-12-19 18:30,2026-12-19,06:00,POR@CHA,Charlotte Hornets,Brandon Miller,Probable,,Injury/Illness - Concussion-like symptoms,new
+2026-12-19 13:30,2026-12-19 18:30,2026-12-19,06:00,POR@CHA,Charlotte Hornets,Hannes Steinbach,Out,,G League - On Assignment,new
