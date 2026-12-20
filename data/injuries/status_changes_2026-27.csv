@@ -5374,3 +5374,24 @@ report_et,report_utc,game_date,game_time_et,matchup,team,player,status,prev_stat
 2026-12-19 20:15,2026-12-20 01:15,2026-12-20,10:00,IND@LAC,LA Clippers,Isaiah Jackson,Questionable,,Injury/Illness - Head Contusion,new
 2026-12-19 20:15,2026-12-20 01:15,2026-12-20,10:00,IND@LAC,LA Clippers,Jordan Miller,Out,,Injury/Illness - Left Rotator Cuff Surgery,new
 2026-12-19 20:15,2026-12-20 01:15,2026-12-20,10:00,IND@LAC,LA Clippers,Yanic Konan Niederhauser,Questionable,,Injury/Illness - Right Toe Injury Management,new
+2026-12-20 11:00,2026-12-20 16:00,2026-12-20,04:00,PHX@MEM,Memphis Grizzlies,Cameron Boozer,Out,Doubtful,Injury/Illness - Right Medial Ankle Sprain,status
+2026-12-20 12:45,2026-12-20 17:45,2026-12-20,06:00,SAC@MIA,Miami Heat,Davion Mitchell,Available,Probable,Injury/Illness - Bilateral Hamstring Soreness,status
+2026-12-20 12:45,2026-12-20 17:45,2026-12-20,06:00,SAC@MIA,Miami Heat,Andrew Wiggins,Available,Questionable,Personal Reasons,status
+2026-12-20 13:00,2026-12-20 18:00,2026-12-20,07:00,OKC@ATL,Atlanta Hawks,Rafael Castro,Doubtful,,G League - Two-Way,new
+2026-12-20 13:00,2026-12-20 18:00,2026-12-20,07:00,OKC@ATL,Atlanta Hawks,Mouhamed Gueye,Out,,Injury/Illness - Left Foot Fracture,new
+2026-12-20 13:00,2026-12-20 18:00,2026-12-20,07:00,OKC@ATL,Atlanta Hawks,Jalen Johnson,Out,,Injury/Illness - Left Ankle Sprain,new
+2026-12-20 13:00,2026-12-20 18:00,2026-12-20,07:00,OKC@ATL,Atlanta Hawks,CJ McCollum,Out,,Injury/Illness - Left Calf Strain,new
+2026-12-20 13:00,2026-12-20 18:00,2026-12-20,07:00,OKC@ATL,Atlanta Hawks,Asa Newell,Out,,Injury/Illness - Left Great Toe Surgery,new
+2026-12-20 13:00,2026-12-20 18:00,2026-12-20,07:00,OKC@ATL,Atlanta Hawks,Henri Veesaar,Out,,Injury/Illness - Right ACL Repair / Surgery,new
+2026-12-20 13:00,2026-12-20 18:00,2026-12-20,07:00,OKC@ATL,Atlanta Hawks,Aaron Wiggins,Out,,Injury/Illness - Left Achilles Tendinitis / Tendinopathy,new
+2026-12-20 13:00,2026-12-20 18:00,2026-12-20,08:00,GSW@MIL,Milwaukee Bucks,Nate Ament,Out,Questionable,Injury/Illness - Lumbar Spine Spasm,status
+2026-12-20 13:00,2026-12-20 18:00,2026-12-20,08:00,GSW@MIL,Milwaukee Bucks,Caris LeVert,Out,Questionable,Injury/Illness - Left Patellar Tendinopathy,status
+2026-12-20 13:30,2026-12-20 18:30,2026-12-20,08:00,DET@BOS,Detroit Pistons,Jalen Duren,Out,Questionable,Injury/Illness - Right Hamstring Tightness / Soreness,status
+2026-12-20 13:30,2026-12-20 18:30,2026-12-20,08:00,DET@BOS,Detroit Pistons,Isaac Jones,Out,Questionable,G League - Two-Way,status
+2026-12-20 13:45,2026-12-20 18:45,2026-12-20,08:00,GSW@MIL,Golden State Warriors,Draymond Green,Out,Questionable,Injury/Illness - Left Abdominal Injury Management,status
+2026-12-20 13:45,2026-12-20 18:45,2026-12-20,08:00,GSW@MIL,Golden State Warriors,Gui Santos,Probable,Questionable,Injury/Illness - Right Pelvic Contusion,status
+2026-12-20 14:00,2026-12-20 19:00,2026-12-20,03:00,WAS@BKN,Washington Wizards,Anthony Davis,Available,Questionable,Injury/Illness - Mid / Upper Back Spasm,status
+2026-12-20 14:00,2026-12-20 19:00,2026-12-20,03:00,WAS@BKN,Washington Wizards,Tre Johnson,Out,Questionable,Injury/Illness - Right Knee Contusion / Bone Bruise,status
+2026-12-20 14:00,2026-12-20 19:00,2026-12-20,03:30,HOU@TOR,Toronto Raptors,Jamison Battle,Available,Questionable,Injury/Illness - Low Back Tightness,status
+2026-12-20 14:00,2026-12-20 19:00,2026-12-20,03:30,HOU@TOR,Toronto Raptors,Jakob Poeltl,Out,Questionable,Injury/Illness - Right Oblique Strain,status
+2026-12-20 14:00,2026-12-20 19:00,2026-12-20,03:30,HOU@TOR,Toronto Raptors,Jamal Shead,Available,Questionable,Injury/Illness - Illness,status
