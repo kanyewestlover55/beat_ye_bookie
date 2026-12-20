@@ -5350,3 +5350,27 @@ report_et,report_utc,game_date,game_time_et,matchup,team,player,status,prev_stat
 2026-12-19 18:30,2026-12-19 23:30,2026-12-20,04:00,PHX@MEM,Phoenix Suns,Luke Kennard,Questionable,,Injury/Illness - Cervical Thoracic Sprain,new
 2026-12-19 18:30,2026-12-19 23:30,2026-12-20,04:00,PHX@MEM,Phoenix Suns,Koa Peat,Out,,Injury/Illness - Left Ankle Boney,new
 2026-12-19 18:30,2026-12-19 23:30,2026-12-20,04:00,PHX@MEM,Phoenix Suns,Mark Williams,Out,,Edema Injury/Illness - Left Shoulder Surgery Injury/Illness - Right Medial Ankle,new
+2026-12-19 18:45,2026-12-19 23:45,2026-12-19,08:00,CHI@DAL,Dallas Mavericks,Sergio de Larrea,Out,Doubtful,Injury/Illness - Right Knee Sprain,status
+2026-12-19 18:45,2026-12-19 23:45,2026-12-19,08:00,CHI@DAL,Dallas Mavericks,Tobi Lawal,Out,Doubtful,G League - Two-Way,status
+2026-12-19 19:00,2026-12-20 00:00,2026-12-20,07:00,SAS@NOP,San Antonio Spurs,Maliq Brown,Out,,G League - Two-Way,new
+2026-12-19 19:00,2026-12-20 00:00,2026-12-20,07:00,SAS@NOP,San Antonio Spurs,De'Aaron Fox,Out,,Injury/Illness - Right Hamstring Strain,new
+2026-12-19 19:00,2026-12-20 00:00,2026-12-20,07:00,SAS@NOP,San Antonio Spurs,Tobias Harris,Out,,Injury/Illness - Left Calf Injury Management,new
+2026-12-19 19:00,2026-12-20 00:00,2026-12-20,07:00,SAS@NOP,San Antonio Spurs,Keldon Johnson,Out,,Injury/Illness - Right Hamstring Strain,new
+2026-12-19 19:00,2026-12-20 00:00,2026-12-20,07:00,SAS@NOP,San Antonio Spurs,Jayden Quaintance,Out,,Injury/Illness - Right Knee Surgery,new
+2026-12-19 19:15,2026-12-20 00:15,2026-12-19,08:00,CHI@DAL,Chicago Bulls,Josh Giddey,Available,Probable,-,status
+2026-12-19 19:15,2026-12-20 00:15,2026-12-19,08:00,CHI@DAL,Chicago Bulls,Tre Jones,Available,Probable,-,status
+2026-12-19 19:15,2026-12-20 00:15,2026-12-19,08:00,CHI@DAL,Chicago Bulls,Norman Powell,Available,Probable,-,status
+2026-12-19 19:15,2026-12-20 00:15,2026-12-19,08:00,CHI@DAL,Chicago Bulls,Patrick Williams,Available,Probable,-,status
+2026-12-19 19:45,2026-12-20 00:45,2026-12-19,09:00,LAL@DEN,Los Angeles Lakers,Adou Thiero,Out,Questionable,Injury/Illness - Left Orbital Contusion,status
+2026-12-19 19:45,2026-12-20 00:45,2026-12-19,09:00,LAL@DEN,Los Angeles Lakers,Matisse Thybulle,Out,Questionable,Injury/Illness - Right Knee Contusion / Bone Bruise,status
+2026-12-19 20:00,2026-12-20 01:00,2026-12-20,10:00,IND@LAC,Indiana Pacers,Johnny Furphy,Questionable,,Return to Competition Reconditioning,new
+2026-12-19 20:00,2026-12-20 01:00,2026-12-20,10:00,IND@LAC,Indiana Pacers,Tyrese Haliburton,Out,,Injury/Illness - Left Hamstring Strain,new
+2026-12-19 20:00,2026-12-20 01:00,2026-12-20,10:00,IND@LAC,Indiana Pacers,Quenton Jackson,Out,,Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture),new
+2026-12-19 20:00,2026-12-20 01:00,2026-12-20,10:00,IND@LAC,Indiana Pacers,Ben Sheppard,Out,,Injury/Illness - Left Meniscus Surgery,new
+2026-12-19 20:00,2026-12-20 01:00,2026-12-20,10:00,IND@LAC,Indiana Pacers,Braden Smith,Questionable,,Injury/Illness - Right Shoulder Strain,new
+2026-12-19 20:15,2026-12-20 01:15,2026-12-20,10:00,IND@LAC,LA Clippers,Bradley Beal,Out,,Injury/Illness - Right Knee Injury Management,new
+2026-12-19 20:15,2026-12-20 01:15,2026-12-20,10:00,IND@LAC,LA Clippers,Aaron Gordon,Out,,Return to Competition Reconditioning,new
+2026-12-19 20:15,2026-12-20 01:15,2026-12-20,10:00,IND@LAC,LA Clippers,Brandon Ingram,Questionable,,Injury/Illness - Head Contusion,new
+2026-12-19 20:15,2026-12-20 01:15,2026-12-20,10:00,IND@LAC,LA Clippers,Isaiah Jackson,Questionable,,Injury/Illness - Head Contusion,new
+2026-12-19 20:15,2026-12-20 01:15,2026-12-20,10:00,IND@LAC,LA Clippers,Jordan Miller,Out,,Injury/Illness - Left Rotator Cuff Surgery,new
+2026-12-19 20:15,2026-12-20 01:15,2026-12-20,10:00,IND@LAC,LA Clippers,Yanic Konan Niederhauser,Questionable,,Injury/Illness - Right Toe Injury Management,new
