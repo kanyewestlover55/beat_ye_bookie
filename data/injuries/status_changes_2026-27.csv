@@ -5454,3 +5454,18 @@ report_et,report_utc,game_date,game_time_et,matchup,team,player,status,prev_stat
 2026-12-20 19:00,2026-12-21 00:00,2026-12-20,08:00,DET@BOS,Detroit Pistons,Javonte Green,Available,Questionable,Injury/Illness - Left Adductor Strain,status
 2026-12-20 19:00,2026-12-21 00:00,2026-12-20,08:00,DET@BOS,Detroit Pistons,Paul Reed,Available,Questionable,Injury/Illness - Right Ankle Sprain,status
 2026-12-20 19:00,2026-12-21 00:00,2026-12-20,08:00,GSW@MIL,Milwaukee Bucks,Tyler Herro,Out,Questionable,Injury/Illness - Lumbar Spine Spasm,status
+2026-12-20 19:15,2026-12-21 00:15,2026-12-20,08:00,GSW@MIL,Golden State Warriors,Stephen Curry,Available,Questionable,Injury/Illness - Right Elbow Injury Management,status
+2026-12-20 19:15,2026-12-21 00:15,2026-12-20,08:00,GSW@MIL,Golden State Warriors,De'Anthony Melton,Out,Questionable,Injury/Illness - Left Knee Injury Management,status
+2026-12-20 19:15,2026-12-21 00:15,2026-12-20,08:00,GSW@MIL,Golden State Warriors,Gui Santos,Available,Probable,Injury/Illness - Right Pelvic Contusion,status
+2026-12-20 20:00,2026-12-21 01:00,2026-12-21,10:30,DEN@LAC,Denver Nuggets,Trevon Brazile,Out,,Injury/Illness - Right Thumb Sprain,new
+2026-12-20 20:00,2026-12-21 01:00,2026-12-21,10:30,DEN@LAC,Denver Nuggets,DaRon Holmes II,Out,,G League - On Assignment,new
+2026-12-20 20:00,2026-12-21 01:00,2026-12-21,10:30,DEN@LAC,Denver Nuggets,Bryce Hopkins,Out,,G League - Two-Way,new
+2026-12-20 20:00,2026-12-21 01:00,2026-12-21,10:30,DEN@LAC,Denver Nuggets,Cam Whitmore,Out,,G League - Two-Way,new
+2026-12-20 20:15,2026-12-21 01:15,2026-12-21,07:30,POR@BKN,Portland Trail Blazers,Jrue Holiday,Questionable,,Injury/Illness - Left Shoulder Inflammation / Soreness,new
+2026-12-20 20:15,2026-12-21 01:15,2026-12-21,10:00,IND@LAL,Los Angeles Lakers,Quentin Grimes,Available,,Injury/Illness - Right Finger Splint,new
+2026-12-20 20:15,2026-12-21 01:15,2026-12-21,10:00,IND@LAL,Los Angeles Lakers,Adou Thiero,Questionable,,Injury/Illness - Left Orbital Contusion,new
+2026-12-20 20:15,2026-12-21 01:15,2026-12-21,10:00,IND@LAL,Los Angeles Lakers,Matisse Thybulle,Questionable,,Injury/Illness - Right Knee Contusion / Bone Bruise,new
+2026-12-20 21:00,2026-12-21 02:00,2026-12-20,10:00,IND@LAC,Indiana Pacers,Johnny Furphy,Available,Questionable,Return to Competition Reconditioning,status
+2026-12-20 21:00,2026-12-21 02:00,2026-12-20,10:00,IND@LAC,Indiana Pacers,Braden Smith,Out,Questionable,G League - Two-Way,status
+2026-12-20 21:15,2026-12-21 02:15,2026-12-20,10:00,IND@LAC,LA Clippers,Brandon Ingram,Available,Probable,Injury/Illness - Head Contusion,status
+2026-12-20 21:15,2026-12-21 02:15,2026-12-20,10:00,IND@LAC,LA Clippers,Isaiah Jackson,Available,Probable,Injury/Illness - Head Contusion,status
