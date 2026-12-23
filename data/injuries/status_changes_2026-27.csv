@@ -5719,3 +5719,30 @@ report_et,report_utc,game_date,game_time_et,matchup,team,player,status,prev_stat
 2026-12-22 21:30,2026-12-23 02:30,2026-12-22,10:30,DAL@GSW,Dallas Mavericks,Tobi Lawal,Out,Questionable,G League - Two-Way,status
 2026-12-22 21:30,2026-12-23 02:30,2026-12-22,10:30,DAL@GSW,Dallas Mavericks,Naji Marshall,Available,Questionable,Injury/Illness - Right Shoulder Stinger,status
 2026-12-22 21:30,2026-12-23 02:30,2026-12-22,10:30,DAL@GSW,Golden State Warriors,De'Anthony Melton,Out,Questionable,Injury/Illness - Left Knee Injury Management,status
+2026-12-23 11:15,2026-12-23 16:15,2026-12-23,07:30,CHI@MIA,Chicago Bulls,Noa Essengue,Doubtful,Questionable,Injury/Illness - Left Hip Contusion,status
+2026-12-23 11:15,2026-12-23 16:15,2026-12-23,07:30,CHI@MIA,Chicago Bulls,Patrick Williams,Questionable,,Injury/Illness - Right Hamstring Tightness / Soreness,new
+2026-12-23 11:15,2026-12-23 16:15,2026-12-23,07:30,CHI@MIA,Chicago Bulls,Caleb Wilson,Out,Doubtful,Injury/Illness - Right Metacarpal Fracture,status
+2026-12-23 11:30,2026-12-23 16:30,2026-12-23,07:30,POR@BOS,Boston Celtics,Amari Williams,Out,Questionable,Injury/Illness - Wisdom Teeth Extraction,status
+2026-12-23 11:30,2026-12-23 16:30,2026-12-23,07:30,SAS@BKN,Brooklyn Nets,Day'Ron Sharpe,Available,Questionable,Injury/Illness - Right Hip Impingement,status
+2026-12-23 12:00,2026-12-23 17:00,2026-12-23,07:30,HOU@PHI,Philadelphia 76ers,Rayan Rupert,Probable,Doubtful,Personal Reasons,status
+2026-12-23 12:15,2026-12-23 17:15,2026-12-23,07:00,CHA@ORL,Orlando Magic,Jase Richardson,Out,,Injury/Illness - Concussion,new
+2026-12-23 12:15,2026-12-23 17:15,2026-12-23,07:30,CHI@MIA,Miami Heat,Tre Donaldson,Available,Questionable,G League - Two-Way,status
+2026-12-23 12:15,2026-12-23 17:15,2026-12-23,07:30,CHI@MIA,Miami Heat,Vladislav Goldin,Available,Questionable,G League - Two-Way,status
+2026-12-23 12:15,2026-12-23 17:15,2026-12-23,07:30,CHI@MIA,Miami Heat,Keshad Johnson,Available,Questionable,G League - Two-Way,status
+2026-12-23 12:15,2026-12-23 17:15,2026-12-23,08:00,MIN@MIL,Minnesota Timberwolves,Isaiah Evans,Available,Out,G League - On Assignment,status
+2026-12-23 12:15,2026-12-23 17:15,2026-12-23,08:00,MIN@MIL,Minnesota Timberwolves,Terrence Shannon Jr,Out,Questionable,Injury/Illness - Left Wrist Contusion,status
+2026-12-23 12:30,2026-12-23 17:30,2026-12-23,07:00,CLE@WAS,Washington Wizards,Justin Champagnie,Out,,Injury/Illness - Right Foot Surgery,new
+2026-12-23 12:30,2026-12-23 17:30,2026-12-23,07:00,CLE@WAS,Washington Wizards,Anthony Davis,Questionable,,Injury/Illness - Mid back Soreness,new
+2026-12-23 12:30,2026-12-23 17:30,2026-12-23,07:00,CLE@WAS,Washington Wizards,Tristan Vukcevic,Out,,Injury/Illness - Left Hip Impingement,new
+2026-12-23 12:30,2026-12-23 17:30,2026-12-23,07:00,CLE@WAS,Washington Wizards,Jamir Watkins,Out,,Injury/Illness - Left ACL Repair / Surgery,new
+2026-12-23 12:45,2026-12-23 17:45,2026-12-23,08:00,OKC@NOP,New Orleans Pelicans,Karlo Matkovic,Out,Questionable,Injury/Illness - Left Achilles Tendinitis,status
+2026-12-23 12:45,2026-12-23 17:45,2026-12-23,08:00,OKC@NOP,New Orleans Pelicans,Zion Williamson,Out,,Personal Reasons,new
+2026-12-23 13:00,2026-12-23 18:00,2026-12-23,07:00,CLE@WAS,Cleveland Cavaliers,Khalifa Diop,Available,Out,-,status
+2026-12-23 13:00,2026-12-23 18:00,2026-12-23,07:00,CLE@WAS,Cleveland Cavaliers,Norchad Omier,Out,,G League - Two-Way,new
+2026-12-23 13:00,2026-12-23 18:00,2026-12-23,07:00,CLE@WAS,Cleveland Cavaliers,Jaylon Tyson,Out,Questionable,Injury/Illness - Right Ankle Injury Management,status
+2026-12-23 13:15,2026-12-23 18:15,2026-12-23,07:30,POR@BOS,Portland Trail Blazers,Ja Morant,Out,Doubtful,Injury/Illness - Nasal Fracture,status
+2026-12-23 13:30,2026-12-23 18:30,2026-12-23,07:00,DET@ATL,Detroit Pistons,Cade Cunningham,Out,,Injury/Illness - Right Knee Tendinopathy,new
+2026-12-23 13:30,2026-12-23 18:30,2026-12-23,07:00,DET@ATL,Detroit Pistons,Jalen Duren,Out,,Injury/Illness - Right Hamstring Injury Management,new
+2026-12-23 13:30,2026-12-23 18:30,2026-12-23,07:00,DET@ATL,Detroit Pistons,Isaac Jones,Out,,G League - Two-Way,new
+2026-12-23 13:30,2026-12-23 18:30,2026-12-23,07:00,DET@ATL,Detroit Pistons,Ugonna Onyenso,Out,,G League - Two-Way,new
+2026-12-23 13:30,2026-12-23 18:30,2026-12-23,07:00,DET@ATL,Detroit Pistons,Taurean Prince,Out,,Injury/Illness - Right Knee Arthroscopy,new
