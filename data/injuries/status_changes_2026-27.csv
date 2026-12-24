@@ -5808,3 +5808,13 @@ report_et,report_utc,game_date,game_time_et,matchup,team,player,status,prev_stat
 2026-12-23 20:00,2026-12-24 01:00,2026-12-23,09:00,IND@PHX,Indiana Pacers,Kelly Oubre Jr.,Available,Questionable,Injury/Illness - Illness,status
 2026-12-23 20:00,2026-12-24 01:00,2026-12-23,09:00,IND@PHX,Indiana Pacers,Braden Smith,Out,Questionable,G League - Two-Way,status
 2026-12-23 20:00,2026-12-24 01:00,2026-12-23,09:00,IND@PHX,Indiana Pacers,Ivica Zubac,Available,Questionable,Injury/Illness - Left Ankle Soreness,status
+2026-12-23 20:15,2026-12-24 01:15,2026-12-23,09:00,IND@PHX,Phoenix Suns,Miles Bridges,Available,Questionable,Injury/Illness - Left Foot/Ankle Sprain,status
+2026-12-23 20:15,2026-12-24 01:15,2026-12-23,09:00,IND@PHX,Phoenix Suns,Collin Gillespie,Out,Questionable,Injury/Illness - Right Ankle Sprain,status
+2026-12-23 20:15,2026-12-24 01:15,2026-12-23,09:00,IND@PHX,Phoenix Suns,Drew Timme,Out,,G League - Two-Way,new
+2026-12-23 20:15,2026-12-24 01:15,2026-12-23,10:00,DEN@LAL,Los Angeles Lakers,Adou Thiero,Available,Questionable,Injury/Illness - Left Orbital Contusion,status
+2026-12-23 21:45,2026-12-24 02:45,2026-12-23,10:00,DAL@SAC,Dallas Mavericks,Tarik Biberovic,Out,Questionable,Injury/Illness - Right Heel Bursitis,status
+2026-12-23 21:45,2026-12-24 02:45,2026-12-23,10:00,DAL@SAC,Dallas Mavericks,Naji Marshall,Out,Questionable,Injury/Illness - Right Shoulder Stinger,status
+2026-12-23 21:45,2026-12-24 02:45,2026-12-23,10:30,GSW@LAC,Golden State Warriors,Charles Bassey,Available,Probable,Injury/Illness - Illness,status
+2026-12-23 21:45,2026-12-24 02:45,2026-12-23,10:30,GSW@LAC,Golden State Warriors,Stephen Curry,Available,Questionable,Injury/Illness - Right Elbow Injury Management,status
+2026-12-23 21:45,2026-12-24 02:45,2026-12-23,10:30,GSW@LAC,Golden State Warriors,Draymond Green,Available,Questionable,Injury/Illness - Left Abdominal Injury Management,status
+2026-12-23 23:30,2026-12-24 04:30,2026-12-23,09:00,IND@PHX,Indiana Pacers,Kobe Brown,Out,,G League - Two-Way,new
