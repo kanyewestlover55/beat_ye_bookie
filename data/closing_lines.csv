@@ -9805,3 +9805,147 @@ captured_utc,minutes_to_tip,event_id,commence_utc,away,home,book,market,selectio
 2026-12-20T19:56:34Z,193.4,4d243c3c96b31d13fc381239e6cec042,2026-12-20T23:10:00Z,Sacramento Kings,Miami Heat,mybookieag,spreads,Sacramento Kings,14.0,1.91
 2026-12-20T19:56:34Z,193.4,4d243c3c96b31d13fc381239e6cec042,2026-12-20T23:10:00Z,Sacramento Kings,Miami Heat,mybookieag,totals,Over,232.0,1.91
 2026-12-20T19:56:34Z,193.4,4d243c3c96b31d13fc381239e6cec042,2026-12-20T23:10:00Z,Sacramento Kings,Miami Heat,mybookieag,totals,Under,232.0,1.91
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,fanduel,spreads,Indiana Pacers,1.5,1.95
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,fanduel,spreads,Phoenix Suns,-1.5,1.87
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,fanduel,totals,Over,224.5,1.88
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,fanduel,totals,Under,224.5,1.94
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,spreads,Indiana Pacers,1.5,1.95
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,spreads,Phoenix Suns,-1.5,1.85
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,totals,Over,224.5,1.92
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,totals,Under,224.5,1.88
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,spreads,Indiana Pacers,2.5,1.85
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,spreads,Phoenix Suns,-2.5,1.96
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,totals,Over,223.5,1.9
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,totals,Under,223.5,1.92
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betonlineag,spreads,Indiana Pacers,2.0,1.91
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betonlineag,spreads,Phoenix Suns,-2.0,1.91
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betonlineag,totals,Over,224.0,1.95
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betonlineag,totals,Under,224.0,1.87
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,lowvig,spreads,Indiana Pacers,2.0,1.95
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,lowvig,spreads,Phoenix Suns,-2.0,1.93
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,lowvig,totals,Over,224.0,1.98
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,lowvig,totals,Under,224.0,1.88
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betmgm,spreads,Indiana Pacers,2.5,1.87
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betmgm,spreads,Phoenix Suns,-2.5,1.98
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betmgm,totals,Over,223.5,1.91
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betmgm,totals,Under,223.5,1.93
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betus,spreads,Indiana Pacers,1.5,1.95
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betus,spreads,Phoenix Suns,-1.5,1.87
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betus,totals,Over,224.0,1.91
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betus,totals,Under,224.0,1.91
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,spreads,Indiana Pacers,2.0,1.91
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,spreads,Phoenix Suns,-2.0,1.91
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,totals,Over,223.5,1.91
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,totals,Under,223.5,1.91
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,mybookieag,spreads,Indiana Pacers,1.5,1.91
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,mybookieag,spreads,Phoenix Suns,-1.5,1.91
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,mybookieag,totals,Over,224.0,1.91
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,mybookieag,totals,Under,224.0,1.91
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,fanduel,spreads,Dallas Mavericks,-7.5,1.98
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,fanduel,spreads,Sacramento Kings,7.5,1.83
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,fanduel,totals,Over,227.5,1.95
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,fanduel,totals,Under,227.5,1.87
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,draftkings,spreads,Dallas Mavericks,-7.5,1.95
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,draftkings,spreads,Sacramento Kings,7.5,1.86
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,draftkings,totals,Over,226.5,1.87
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,draftkings,totals,Under,226.5,1.95
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,mybookieag,spreads,Dallas Mavericks,-7.0,1.91
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,mybookieag,spreads,Sacramento Kings,7.0,1.91
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,mybookieag,totals,Over,227.0,1.91
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,mybookieag,totals,Under,227.0,1.91
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,betrivers,spreads,Dallas Mavericks,-6.5,1.85
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,betrivers,spreads,Sacramento Kings,6.5,1.94
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,betrivers,totals,Over,227.5,1.91
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,betrivers,totals,Under,227.5,1.88
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,lowvig,spreads,Dallas Mavericks,-7.0,1.94
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,lowvig,spreads,Sacramento Kings,7.0,1.94
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,lowvig,totals,Over,227.0,1.93
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,lowvig,totals,Under,227.0,1.93
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,betonlineag,spreads,Dallas Mavericks,-7.0,1.91
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,betonlineag,spreads,Sacramento Kings,7.0,1.91
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,betonlineag,totals,Over,227.0,1.91
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,betonlineag,totals,Under,227.0,1.91
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,betmgm,spreads,Dallas Mavericks,-6.5,1.85
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,betmgm,spreads,Sacramento Kings,6.5,1.98
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,betmgm,totals,Over,226.5,1.89
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,betmgm,totals,Under,226.5,1.95
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,bovada,spreads,Dallas Mavericks,-7.5,1.95
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,bovada,spreads,Sacramento Kings,7.5,1.87
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,bovada,totals,Over,226.5,1.91
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,bovada,totals,Under,226.5,1.91
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,betus,spreads,Dallas Mavericks,-7.0,1.91
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,betus,spreads,Sacramento Kings,7.0,1.91
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,betus,totals,Over,227.0,1.91
+2026-12-24T01:33:32Z,96.5,7ad4333a30fe80a84de777d5dd36bf15,2026-12-24T03:10:00Z,Dallas Mavericks,Sacramento Kings,betus,totals,Under,227.0,1.91
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,fanduel,spreads,Denver Nuggets,3.5,1.88
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,fanduel,spreads,Los Angeles Lakers,-3.5,1.94
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,fanduel,totals,Over,233.5,1.89
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,fanduel,totals,Under,233.5,1.93
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,betrivers,spreads,Denver Nuggets,3.5,1.91
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,betrivers,spreads,Los Angeles Lakers,-3.5,1.89
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,betrivers,totals,Over,232.5,1.87
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,betrivers,totals,Under,232.5,1.93
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,draftkings,spreads,Denver Nuggets,3.5,1.92
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,draftkings,spreads,Los Angeles Lakers,-3.5,1.9
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,draftkings,totals,Over,233.5,1.91
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,draftkings,totals,Under,233.5,1.91
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,lowvig,spreads,Denver Nuggets,3.5,1.94
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,lowvig,spreads,Los Angeles Lakers,-3.5,1.94
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,lowvig,totals,Over,233.5,1.96
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,lowvig,totals,Under,233.5,1.91
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,betonlineag,spreads,Denver Nuggets,3.5,1.91
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,betonlineag,spreads,Los Angeles Lakers,-3.5,1.91
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,betonlineag,totals,Over,233.5,1.93
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,betonlineag,totals,Under,233.5,1.88
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,betmgm,spreads,Denver Nuggets,3.5,1.93
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,betmgm,spreads,Los Angeles Lakers,-3.5,1.98
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,betmgm,totals,Over,233.5,1.93
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,betmgm,totals,Under,233.5,1.91
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,bovada,spreads,Denver Nuggets,3.5,1.91
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,bovada,spreads,Los Angeles Lakers,-3.5,1.91
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,bovada,totals,Over,233.0,1.91
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,bovada,totals,Under,233.0,1.91
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,mybookieag,spreads,Denver Nuggets,3.5,1.91
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,mybookieag,spreads,Los Angeles Lakers,-3.5,1.91
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,mybookieag,totals,Over,233.5,1.91
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,mybookieag,totals,Under,233.5,1.91
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,betus,spreads,Denver Nuggets,3.5,1.91
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,betus,spreads,Los Angeles Lakers,-3.5,1.91
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,betus,totals,Over,233.5,1.91
+2026-12-24T01:33:32Z,96.5,1331ce0cfba4f97459eee111124cdf66,2026-12-24T03:10:00Z,Denver Nuggets,Los Angeles Lakers,betus,totals,Under,233.5,1.91
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,fanduel,spreads,Golden State Warriors,-4.5,1.88
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,fanduel,spreads,Los Angeles Clippers,4.5,1.94
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,fanduel,totals,Over,228.5,1.88
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,fanduel,totals,Under,228.5,1.94
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,mybookieag,spreads,Golden State Warriors,-4.5,1.91
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,mybookieag,spreads,Los Angeles Clippers,4.5,1.91
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,mybookieag,totals,Over,229.0,1.91
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,mybookieag,totals,Under,229.0,1.91
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,draftkings,spreads,Golden State Warriors,-4.5,1.88
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,draftkings,spreads,Los Angeles Clippers,4.5,1.94
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,draftkings,totals,Over,228.5,1.88
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,draftkings,totals,Under,228.5,1.94
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,betrivers,spreads,Golden State Warriors,-4.5,1.88
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,betrivers,spreads,Los Angeles Clippers,4.5,1.92
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,betrivers,totals,Over,228.5,1.89
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,betrivers,totals,Under,228.5,1.91
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,lowvig,spreads,Golden State Warriors,-4.5,1.9
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,lowvig,spreads,Los Angeles Clippers,4.5,1.99
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,lowvig,totals,Over,229.0,1.93
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,lowvig,totals,Under,229.0,1.93
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,betonlineag,spreads,Golden State Warriors,-4.5,1.87
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,betonlineag,spreads,Los Angeles Clippers,4.5,1.95
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,betonlineag,totals,Over,229.0,1.91
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,betonlineag,totals,Under,229.0,1.91
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,betmgm,spreads,Golden State Warriors,-4.5,1.87
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,betmgm,spreads,Los Angeles Clippers,4.5,1.95
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,betmgm,totals,Over,228.5,1.89
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,betmgm,totals,Under,228.5,1.95
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,bovada,spreads,Golden State Warriors,-4.5,1.91
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,bovada,spreads,Los Angeles Clippers,4.5,1.91
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,bovada,totals,Over,229.0,1.91
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,bovada,totals,Under,229.0,1.91
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,betus,spreads,Golden State Warriors,-4.5,1.91
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,betus,spreads,Los Angeles Clippers,4.5,1.91
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,betus,totals,Over,229.0,1.91
+2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,betus,totals,Under,229.0,1.91

@@ -25766,3 +25766,115 @@ captured_utc,minutes_to_tip,event_id,commence_utc,away,home,book,market,player,s
 2026-12-20T19:56:34Z,43.4,b6dbc24afd9de9febdc6ca54794f18b1,2026-12-20T20:40:00Z,Houston Rockets,Toronto Raptors,bovada,player_threes,R.J. Barrett,Under,1.5,1.95
 2026-12-20T19:56:34Z,43.4,b6dbc24afd9de9febdc6ca54794f18b1,2026-12-20T20:40:00Z,Houston Rockets,Toronto Raptors,bovada,player_threes,Tari Eason,Over,0.5,1.47
 2026-12-20T19:56:34Z,43.4,b6dbc24afd9de9febdc6ca54794f18b1,2026-12-20T20:40:00Z,Houston Rockets,Toronto Raptors,bovada,player_threes,Tari Eason,Under,0.5,2.6
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,fanduel,player_threes,Miles Bridges,Over,1.5,1.64
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,fanduel,player_threes,Miles Bridges,Under,1.5,2.22
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,fanduel,player_threes,Obi Toppin,Over,1.5,2.34
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,fanduel,player_threes,Obi Toppin,Under,1.5,1.58
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,fanduel,player_threes,Jordan Goodwin,Over,1.5,1.8
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,fanduel,player_threes,Jordan Goodwin,Under,1.5,1.98
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,fanduel,player_threes,Andrew Nembhard,Over,1.5,1.68
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,fanduel,player_threes,Andrew Nembhard,Under,1.5,2.16
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,fanduel,player_threes,Dejounte Murray,Over,1.5,2.62
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,fanduel,player_threes,Dejounte Murray,Under,1.5,1.48
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,fanduel,player_threes,Aaron Nesmith,Over,2.5,2.46
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,fanduel,player_threes,Aaron Nesmith,Under,2.5,1.53
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,fanduel,player_threes,Devin Booker,Over,2.5,2.24
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,fanduel,player_threes,Devin Booker,Under,2.5,1.63
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,fanduel,player_threes,Kelly Oubre Jr.,Over,1.5,2.18
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,fanduel,player_threes,Kelly Oubre Jr.,Under,1.5,1.67
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,fanduel,player_threes,Pascal Siakam,Over,1.5,1.71
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,fanduel,player_threes,Pascal Siakam,Under,1.5,2.1
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,player_threes,Andrew Nembhard,Over,1.5,1.56
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,player_threes,Andrew Nembhard,Under,1.5,2.28
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,player_threes,Devin Booker,Over,1.5,1.54
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,player_threes,Devin Booker,Under,1.5,2.35
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,player_threes,Miles Bridges,Over,1.5,1.56
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,player_threes,Miles Bridges,Under,1.5,2.28
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,player_threes,Dejounte Murray,Over,1.5,2.65
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,player_threes,Dejounte Murray,Under,1.5,1.43
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,player_threes,Jordan Goodwin,Over,1.5,1.57
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,player_threes,Jordan Goodwin,Under,1.5,2.25
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,player_threes,Kelly Oubre Jr.,Over,1.5,1.93
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,player_threes,Kelly Oubre Jr.,Under,1.5,1.79
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,player_threes,Ryan Dunn,Over,0.5,1.67
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,player_threes,Ryan Dunn,Under,0.5,2.1
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,player_threes,Aaron Nesmith,Over,2.5,2.38
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,player_threes,Aaron Nesmith,Under,2.5,1.53
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,player_threes,Obi Toppin,Over,1.5,2.25
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,player_threes,Obi Toppin,Under,1.5,1.57
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,player_threes,Pascal Siakam,Over,1.5,1.74
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betrivers,player_threes,Pascal Siakam,Under,1.5,2.0
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,player_threes,Aaron Nesmith,Over,2.5,2.14
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,player_threes,Aaron Nesmith,Under,2.5,1.67
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,player_threes,Devin Booker,Over,2.5,2.16
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,player_threes,Devin Booker,Under,2.5,1.65
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,player_threes,Miles Bridges,Over,1.5,1.57
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,player_threes,Miles Bridges,Under,1.5,2.33
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,player_threes,Andrew Nembhard,Over,1.5,1.63
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,player_threes,Andrew Nembhard,Under,1.5,2.2
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,player_threes,Pascal Siakam,Over,1.5,1.7
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,player_threes,Pascal Siakam,Under,1.5,2.08
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,player_threes,Jordan Goodwin,Over,1.5,1.7
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,player_threes,Jordan Goodwin,Under,1.5,2.08
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,player_threes,Kelly Oubre Jr.,Over,1.5,2.01
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,player_threes,Kelly Oubre Jr.,Under,1.5,1.75
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,player_threes,Obi Toppin,Over,1.5,2.22
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,player_threes,Obi Toppin,Under,1.5,1.62
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,player_threes,Dejounte Murray,Over,1.5,2.67
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,player_threes,Dejounte Murray,Under,1.5,1.45
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,player_threes,Ryan Dunn,Over,0.5,1.59
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,player_threes,Ryan Dunn,Under,0.5,2.28
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,player_threes,Khaman Maluach,Over,0.5,6.16
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,draftkings,player_threes,Khaman Maluach,Under,0.5,1.13
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betmgm,player_threes,Dejounte Murray,Over,1.5,2.75
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betmgm,player_threes,Dejounte Murray,Under,1.5,1.43
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betmgm,player_threes,Devin Booker,Over,2.5,2.3
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betmgm,player_threes,Devin Booker,Under,2.5,1.57
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betmgm,player_threes,Miles Bridges,Over,1.5,1.61
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betmgm,player_threes,Miles Bridges,Under,1.5,2.25
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betmgm,player_threes,Andrew Nembhard,Over,1.5,1.71
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betmgm,player_threes,Andrew Nembhard,Under,1.5,2.05
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betmgm,player_threes,Aaron Nesmith,Over,2.5,2.15
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betmgm,player_threes,Aaron Nesmith,Under,2.5,1.65
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betmgm,player_threes,Pascal Siakam,Over,1.5,1.74
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betmgm,player_threes,Pascal Siakam,Under,1.5,2.0
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betmgm,player_threes,Jordan Goodwin,Over,1.5,1.74
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betmgm,player_threes,Jordan Goodwin,Under,1.5,2.0
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betmgm,player_threes,Kelly Oubre Jr.,Over,1.5,1.95
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betmgm,player_threes,Kelly Oubre Jr.,Under,1.5,1.8
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betmgm,player_threes,Obi Toppin,Over,1.5,2.0
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,betmgm,player_threes,Obi Toppin,Under,1.5,1.74
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Aaron Nesmith,Over,1.5,1.36
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Aaron Nesmith,Under,1.5,3.0
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Aaron Nesmith,Over,2.5,2.15
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Aaron Nesmith,Under,2.5,1.67
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Andrew Nembhard,Over,1.5,1.62
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Andrew Nembhard,Under,1.5,2.2
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Andrew Nembhard,Over,2.5,2.9
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Andrew Nembhard,Under,2.5,1.38
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Dejounte Murray,Over,1.5,2.45
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Dejounte Murray,Under,1.5,1.53
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Devin Booker,Over,1.5,1.4
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Devin Booker,Under,1.5,2.85
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Devin Booker,Over,2.5,2.2
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Devin Booker,Under,2.5,1.62
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Jordan Goodwin,Over,1.5,1.67
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Jordan Goodwin,Under,1.5,2.15
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Jordan Goodwin,Over,2.5,2.9
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Jordan Goodwin,Under,2.5,1.38
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Kelly Oubre Jr.,Over,1.5,2.05
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Kelly Oubre Jr.,Under,1.5,1.74
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Khaman Maluach,Over,0.5,6.0
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Khaman Maluach,Under,0.5,1.11
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Miles Bridges,Over,1.5,1.56
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Miles Bridges,Under,1.5,2.35
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Miles Bridges,Over,2.5,2.7
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Miles Bridges,Under,2.5,1.43
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Obi Toppin,Over,1.5,2.2
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Obi Toppin,Under,1.5,1.62
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Pascal Siakam,Over,1.5,1.67
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Pascal Siakam,Under,1.5,2.15
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Pascal Siakam,Over,2.5,2.9
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Pascal Siakam,Under,2.5,1.38
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Ryan Dunn,Over,0.5,1.59
+2026-12-24T01:33:32Z,36.5,e98182283bdfd957bebeb75f998a8bd0,2026-12-24T02:10:00Z,Indiana Pacers,Phoenix Suns,bovada,player_threes,Ryan Dunn,Under,0.5,2.3
