@@ -9949,3 +9949,75 @@ captured_utc,minutes_to_tip,event_id,commence_utc,away,home,book,market,selectio
 2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,betus,spreads,Los Angeles Clippers,4.5,1.91
 2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,betus,totals,Over,229.0,1.91
 2026-12-24T01:33:32Z,126.5,869555c0d043b4f1e82dd6bba2a02ee4,2026-12-24T03:40:00Z,Golden State Warriors,Los Angeles Clippers,betus,totals,Under,229.0,1.91
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,fanduel,spreads,Los Angeles Lakers,-1.5,1.88
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,fanduel,spreads,Philadelphia 76ers,1.5,1.94
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,fanduel,totals,Over,219.5,1.95
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,fanduel,totals,Under,219.5,1.87
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,betrivers,spreads,Los Angeles Lakers,-1.5,1.89
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,betrivers,spreads,Philadelphia 76ers,1.5,1.91
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,betrivers,totals,Over,219.5,1.92
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,betrivers,totals,Under,219.5,1.88
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,draftkings,spreads,Los Angeles Lakers,-1.5,1.89
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,draftkings,spreads,Philadelphia 76ers,1.5,1.93
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,draftkings,totals,Over,218.5,1.91
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,draftkings,totals,Under,218.5,1.91
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,betmgm,spreads,Los Angeles Lakers,-1.5,1.95
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,betmgm,spreads,Philadelphia 76ers,1.5,1.95
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,betmgm,totals,Over,218.5,1.91
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,betmgm,totals,Under,218.5,1.93
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,bovada,spreads,Los Angeles Lakers,-2.0,1.91
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,bovada,spreads,Philadelphia 76ers,2.0,1.91
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,bovada,totals,Over,218.5,1.91
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,bovada,totals,Under,218.5,1.91
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,betonlineag,spreads,Los Angeles Lakers,-1.5,1.91
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,betonlineag,spreads,Philadelphia 76ers,1.5,1.91
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,betonlineag,totals,Over,219.0,1.95
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,betonlineag,totals,Under,219.0,1.87
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,lowvig,spreads,Los Angeles Lakers,-1.5,1.94
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,lowvig,spreads,Philadelphia 76ers,1.5,1.94
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,lowvig,totals,Over,219.0,1.98
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,lowvig,totals,Under,219.0,1.88
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,mybookieag,spreads,Los Angeles Lakers,-1.5,1.91
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,mybookieag,spreads,Philadelphia 76ers,1.5,1.91
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,mybookieag,totals,Over,218.5,1.91
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,mybookieag,totals,Under,218.5,1.91
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,betus,spreads,Los Angeles Lakers,-1.5,1.91
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,betus,spreads,Philadelphia 76ers,1.5,1.91
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,betus,totals,Over,218.5,1.91
+2026-12-25T21:15:24Z,44.6,dfd908bad3a3bfcae9e08bf128273b18,2026-12-25T22:00:00Z,Philadelphia 76ers,Los Angeles Lakers,betus,totals,Under,218.5,1.91
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,fanduel,spreads,Minnesota Timberwolves,-4.5,1.91
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,fanduel,spreads,Oklahoma City Thunder,4.5,1.91
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,fanduel,totals,Over,223.5,1.96
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,fanduel,totals,Under,223.5,1.85
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,betrivers,spreads,Minnesota Timberwolves,-4.5,1.91
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,betrivers,spreads,Oklahoma City Thunder,4.5,1.88
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,betrivers,totals,Over,223.5,1.93
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,betrivers,totals,Under,223.5,1.87
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,draftkings,spreads,Minnesota Timberwolves,-4.5,1.9
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,draftkings,spreads,Oklahoma City Thunder,4.5,1.92
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,draftkings,totals,Over,223.5,1.93
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,draftkings,totals,Under,223.5,1.88
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,betmgm,spreads,Minnesota Timberwolves,-4.5,1.93
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,betmgm,spreads,Oklahoma City Thunder,4.5,1.91
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,betmgm,totals,Over,223.5,1.95
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,betmgm,totals,Under,223.5,1.89
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,bovada,spreads,Minnesota Timberwolves,-4.0,1.87
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,bovada,spreads,Oklahoma City Thunder,4.0,1.95
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,bovada,totals,Over,224.0,1.91
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,bovada,totals,Under,224.0,1.91
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,betonlineag,spreads,Minnesota Timberwolves,-4.5,1.93
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,betonlineag,spreads,Oklahoma City Thunder,4.5,1.88
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,betonlineag,totals,Over,223.5,1.95
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,betonlineag,totals,Under,223.5,1.87
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,lowvig,spreads,Minnesota Timberwolves,-4.5,1.97
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,lowvig,spreads,Oklahoma City Thunder,4.5,1.92
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,lowvig,totals,Over,223.5,1.98
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,lowvig,totals,Under,223.5,1.88
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,mybookieag,spreads,Minnesota Timberwolves,-4.5,1.91
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,mybookieag,spreads,Oklahoma City Thunder,4.5,1.91
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,mybookieag,totals,Over,223.5,1.91
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,mybookieag,totals,Under,223.5,1.91
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,betus,spreads,Minnesota Timberwolves,-4.5,1.91
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,betus,spreads,Oklahoma City Thunder,4.5,1.91
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,betus,totals,Over,223.5,1.91
+2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,betus,totals,Under,223.5,1.91
