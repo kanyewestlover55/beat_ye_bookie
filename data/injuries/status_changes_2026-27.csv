@@ -5818,3 +5818,37 @@ report_et,report_utc,game_date,game_time_et,matchup,team,player,status,prev_stat
 2026-12-23 21:45,2026-12-24 02:45,2026-12-23,10:30,GSW@LAC,Golden State Warriors,Stephen Curry,Available,Questionable,Injury/Illness - Right Elbow Injury Management,status
 2026-12-23 21:45,2026-12-24 02:45,2026-12-23,10:30,GSW@LAC,Golden State Warriors,Draymond Green,Available,Questionable,Injury/Illness - Left Abdominal Injury Management,status
 2026-12-23 23:30,2026-12-24 04:30,2026-12-23,09:00,IND@PHX,Indiana Pacers,Kobe Brown,Out,,G League - Two-Way,new
+2026-12-24 15:15,2026-12-24 20:15,2026-12-25,02:30,MIA@BOS,Boston Celtics,Amari Williams,Out,,Injury/Illness - Wisdom Teeth Extraction,new
+2026-12-24 15:30,2026-12-24 20:30,2026-12-25,02:30,MIA@BOS,Miami Heat,Andrew Wiggins,Available,,Injury/Illness - Low Back Spasms,new
+2026-12-24 16:15,2026-12-24 21:15,2026-12-25,12:00,SAS@NYK,San Antonio Spurs,De'Aaron Fox,Out,,Injury/Illness - Right Hamstring Strain,new
+2026-12-24 16:15,2026-12-24 21:15,2026-12-25,12:00,SAS@NYK,San Antonio Spurs,Keldon Johnson,Out,,Injury/Illness - Right Hamstring Strain,new
+2026-12-24 16:15,2026-12-24 21:15,2026-12-25,12:00,SAS@NYK,San Antonio Spurs,Jayden Quaintance,Out,,Injury/Illness - Right Knee Surgery,new
+2026-12-24 16:45,2026-12-24 21:45,2026-12-25,12:00,SAS@NYK,New York Knicks,Jordan Clarkson,Questionable,,Injury/Illness - Right Plantar Fasciitis,new
+2026-12-24 16:45,2026-12-24 21:45,2026-12-25,12:00,SAS@NYK,New York Knicks,Mohamed Diawara,Out,,Injury/Illness - Left Calf Strain,new
+2026-12-24 16:45,2026-12-24 21:45,2026-12-25,12:00,SAS@NYK,New York Knicks,Miles McBride,Out,,Injury/Illness - Left Athletic Pubalgia,new
+2026-12-24 16:45,2026-12-24 21:45,2026-12-25,12:00,SAS@NYK,New York Knicks,Landry Shamet,Out,,Injury/Illness - Right Calf Strain,new
+2026-12-24 17:00,2026-12-24 22:00,2026-12-25,08:00,OKC@MIN,Oklahoma City Thunder,Chet Holmgren,Out,,Injury/Illness - Right Knee/ Injury Recovery,new
+2026-12-24 17:00,2026-12-24 22:00,2026-12-25,08:00,OKC@MIN,Oklahoma City Thunder,Ajay Mitchell,Out,,Injury/Illness - Left Knee/ Torn ACL- MCL,new
+2026-12-24 17:00,2026-12-24 22:00,2026-12-25,08:00,OKC@MIN,Oklahoma City Thunder,Thomas Sorber,Out,,Injury/Illness - Right Knee Surgery,new
+2026-12-24 17:00,2026-12-24 22:00,2026-12-25,08:00,OKC@MIN,Oklahoma City Thunder,Cason Wallace,Out,,Injury/Illness - Left Shoulder Surgery,new
+2026-12-24 17:00,2026-12-24 22:00,2026-12-25,08:00,OKC@MIN,Oklahoma City Thunder,Jalen Williams,Out,,Injury/Illness - Left Ankle Surgery,new
+2026-12-24 17:00,2026-12-24 22:00,2026-12-25,08:00,OKC@MIN,Oklahoma City Thunder,Jaylin Williams,Out,,Injury/Illness - Illness,new
+2026-12-24 18:00,2026-12-24 23:00,2026-12-25,08:00,OKC@MIN,Minnesota Timberwolves,Joan Beringer,Out,,Injury/Illness - Left Knee Sprain,new
+2026-12-24 18:00,2026-12-24 23:00,2026-12-25,08:00,OKC@MIN,Minnesota Timberwolves,Donte DiVincenzo,Questionable,,Injury/Illness - Right Achilles Tendon Repair / Surgery,new
+2026-12-24 18:00,2026-12-24 23:00,2026-12-25,08:00,OKC@MIN,Minnesota Timberwolves,Anthony Edwards,Out,,Injury/Illness - Right Knee Arthroscopy,new
+2026-12-24 18:00,2026-12-24 23:00,2026-12-25,08:00,OKC@MIN,Minnesota Timberwolves,Bones Hyland,Out,,Injury/Illness - Right Ankle Sprain,new
+2026-12-24 18:00,2026-12-24 23:00,2026-12-25,08:00,OKC@MIN,Minnesota Timberwolves,Jonathan Kuminga,Questionable,,Injury/Illness - Right Foot / Heel Injury Management,new
+2026-12-24 18:00,2026-12-24 23:00,2026-12-25,08:00,OKC@MIN,Minnesota Timberwolves,Terrence Shannon Jr,Out,,Injury/Illness - Left Wrist Contusion,new
+2026-12-24 19:30,2026-12-25 00:30,2026-12-25,10:30,DEN@GSW,Golden State Warriors,Jimmy Butler III,Out,,Injury/Illness - Right ACL Repair / Surgery,new
+2026-12-24 19:30,2026-12-25 00:30,2026-12-25,10:30,DEN@GSW,Golden State Warriors,Stephen Curry,Questionable,,Injury/Illness - Right Elbow Injury Management,new
+2026-12-24 19:30,2026-12-25 00:30,2026-12-25,10:30,DEN@GSW,Golden State Warriors,Draymond Green,Probable,,Injury/Illness - Left Abdominal Injury Management,new
+2026-12-24 19:30,2026-12-25 00:30,2026-12-25,10:30,DEN@GSW,Golden State Warriors,De'Anthony Melton,Out,,Injury/Illness - Left Knee Injury Management,new
+2026-12-24 19:30,2026-12-25 00:30,2026-12-25,10:30,DEN@GSW,Golden State Warriors,Moses Moody,Out,,Injury/Illness - Left Patellar Tendon Repair / Surgery,new
+2026-12-24 19:30,2026-12-25 00:30,2026-12-25,10:30,DEN@GSW,Golden State Warriors,Kristaps Porzingis,Out,,Not With Team,new
+2026-12-24 19:45,2026-12-25 00:45,2026-12-25,10:30,DEN@GSW,Denver Nuggets,Trevon Brazile,Out,,Injury/Illness - Right Thumb Sprain,new
+2026-12-24 19:45,2026-12-25 00:45,2026-12-25,10:30,DEN@GSW,Denver Nuggets,DeMar DeRozan,Out,,Personal Reasons,new
+2026-12-24 19:45,2026-12-25 00:45,2026-12-25,10:30,DEN@GSW,Denver Nuggets,Spencer Jones,Out,,Injury/Illness - Left Thumb Sprain,new
+2026-12-24 20:00,2026-12-25 01:00,2026-12-25,05:00,PHI@LAL,Philadelphia 76ers,Adem Bona,Probable,,Injury/Illness - Right Hamstring Tightness / Soreness,new
+2026-12-24 20:00,2026-12-25 01:00,2026-12-25,05:00,PHI@LAL,Philadelphia 76ers,Joel Embiid,Out,,Injury/Illness - Left Ankle Sprain/Bone Bruise,new
+2026-12-24 20:00,2026-12-25 01:00,2026-12-25,05:00,PHI@LAL,Philadelphia 76ers,Ariel Hukporti,Out,,Injury/Illness - Right Achilles Tendon Rupture / Tear,new
+2026-12-24 20:00,2026-12-25 01:00,2026-12-25,05:00,PHI@LAL,Philadelphia 76ers,LeBron James,Probable,,Injury/Illness - Low Back/Sciatica Management,new
