@@ -10021,3 +10021,111 @@ captured_utc,minutes_to_tip,event_id,commence_utc,away,home,book,market,selectio
 2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,betus,spreads,Oklahoma City Thunder,4.5,1.91
 2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,betus,totals,Over,223.5,1.91
 2026-12-25T21:15:24Z,224.6,2b7218aa25cf98318a40e6f2469a5c5d,2026-12-26T01:00:00Z,Oklahoma City Thunder,Minnesota Timberwolves,betus,totals,Under,223.5,1.91
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,draftkings,spreads,Atlanta Hawks,-5.5,1.94
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,draftkings,spreads,Charlotte Hornets,5.5,1.87
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,draftkings,totals,Over,211.5,1.93
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,draftkings,totals,Under,211.5,1.88
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,lowvig,spreads,Atlanta Hawks,-5.5,1.94
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,lowvig,spreads,Charlotte Hornets,5.5,1.94
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,lowvig,totals,Over,211.5,1.95
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,lowvig,totals,Under,211.5,1.92
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,bovada,spreads,Atlanta Hawks,-5.5,1.91
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,bovada,spreads,Charlotte Hornets,5.5,1.91
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,bovada,totals,Over,211.5,1.91
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,bovada,totals,Under,211.5,1.91
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,betonlineag,spreads,Atlanta Hawks,-5.5,1.91
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,betonlineag,spreads,Charlotte Hornets,5.5,1.91
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,betonlineag,totals,Over,211.5,1.93
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,betonlineag,totals,Under,211.5,1.89
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,mybookieag,spreads,Atlanta Hawks,-5.5,1.91
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,mybookieag,spreads,Charlotte Hornets,5.5,1.91
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,mybookieag,totals,Over,211.5,1.91
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,mybookieag,totals,Under,211.5,1.91
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,betrivers,spreads,Atlanta Hawks,-5.5,1.88
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,betrivers,spreads,Charlotte Hornets,5.5,1.91
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,betrivers,totals,Over,211.5,1.87
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,betrivers,totals,Under,211.5,1.93
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,betmgm,spreads,Atlanta Hawks,-5.5,1.93
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,betmgm,spreads,Charlotte Hornets,5.5,1.91
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,betmgm,totals,Over,211.5,1.93
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,betmgm,totals,Under,211.5,1.91
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,fanduel,spreads,Atlanta Hawks,-5.5,1.89
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,fanduel,spreads,Charlotte Hornets,5.5,1.93
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,fanduel,totals,Over,211.5,1.94
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,fanduel,totals,Under,211.5,1.88
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,betus,spreads,Atlanta Hawks,-5.5,1.95
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,betus,spreads,Charlotte Hornets,5.5,1.87
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,betus,totals,Over,211.5,1.91
+2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,betus,totals,Under,211.5,1.91
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,draftkings,spreads,Indiana Pacers,-2.5,1.85
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,draftkings,spreads,Utah Jazz,2.5,1.97
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,draftkings,totals,Over,232.5,1.93
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,draftkings,totals,Under,232.5,1.89
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,betonlineag,spreads,Indiana Pacers,-3.0,1.91
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,betonlineag,spreads,Utah Jazz,3.0,1.91
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,betonlineag,totals,Over,232.0,1.91
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,betonlineag,totals,Under,232.0,1.91
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,lowvig,spreads,Indiana Pacers,-3.0,1.94
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,lowvig,spreads,Utah Jazz,3.0,1.94
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,lowvig,totals,Over,232.0,1.93
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,lowvig,totals,Under,232.0,1.93
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,bovada,spreads,Indiana Pacers,-3.0,1.95
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,bovada,spreads,Utah Jazz,3.0,1.87
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,bovada,totals,Over,232.5,1.91
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,bovada,totals,Under,232.5,1.91
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,mybookieag,spreads,Indiana Pacers,-3.0,1.91
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,mybookieag,spreads,Utah Jazz,3.0,1.91
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,mybookieag,totals,Over,232.5,1.91
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,mybookieag,totals,Under,232.5,1.91
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,betmgm,spreads,Indiana Pacers,-2.5,1.85
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,betmgm,spreads,Utah Jazz,2.5,1.98
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,betmgm,totals,Over,232.5,1.95
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,betmgm,totals,Under,232.5,1.89
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,betrivers,spreads,Indiana Pacers,-3.5,1.96
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,betrivers,spreads,Utah Jazz,3.5,1.83
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,betrivers,totals,Over,232.5,1.89
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,betrivers,totals,Under,232.5,1.89
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,fanduel,spreads,Indiana Pacers,-2.5,1.85
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,fanduel,spreads,Utah Jazz,2.5,1.96
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,fanduel,totals,Over,232.5,1.94
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,fanduel,totals,Under,232.5,1.88
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,betus,spreads,Indiana Pacers,-3.0,1.91
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,betus,spreads,Utah Jazz,3.0,1.91
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,betus,totals,Over,232.0,1.91
+2026-12-26T20:03:26Z,126.6,6d44f442ccd625d5aa74066003030039,2026-12-26T22:10:00Z,Indiana Pacers,Utah Jazz,betus,totals,Under,232.0,1.91
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,draftkings,spreads,Brooklyn Nets,-2.5,1.94
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,draftkings,spreads,New Orleans Pelicans,2.5,1.87
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,draftkings,totals,Over,223.5,1.89
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,draftkings,totals,Under,223.5,1.93
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,betonlineag,spreads,Brooklyn Nets,-2.0,1.91
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,betonlineag,spreads,New Orleans Pelicans,2.0,1.91
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,betonlineag,totals,Over,223.5,1.89
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,betonlineag,totals,Under,223.5,1.93
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,bovada,spreads,Brooklyn Nets,-2.0,1.91
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,bovada,spreads,New Orleans Pelicans,2.0,1.91
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,bovada,totals,Over,224.0,1.95
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,bovada,totals,Under,224.0,1.87
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,lowvig,spreads,Brooklyn Nets,-2.0,1.94
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,lowvig,spreads,New Orleans Pelicans,2.0,1.94
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,lowvig,totals,Over,223.5,1.92
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,lowvig,totals,Under,223.5,1.95
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,mybookieag,spreads,Brooklyn Nets,-2.0,1.91
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,mybookieag,spreads,New Orleans Pelicans,2.0,1.91
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,mybookieag,totals,Over,223.5,1.91
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,mybookieag,totals,Under,223.5,1.91
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,betmgm,spreads,Brooklyn Nets,-2.5,1.98
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,betmgm,spreads,New Orleans Pelicans,2.5,1.85
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,betmgm,totals,Over,223.5,1.89
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,betmgm,totals,Under,223.5,1.93
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,betrivers,spreads,Brooklyn Nets,-1.5,1.88
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,betrivers,spreads,New Orleans Pelicans,1.5,1.92
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,betrivers,totals,Over,223.5,1.91
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,betrivers,totals,Under,223.5,1.88
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,fanduel,spreads,Brooklyn Nets,-2.5,1.95
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,fanduel,spreads,New Orleans Pelicans,2.5,1.87
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,fanduel,totals,Over,223.5,1.91
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,fanduel,totals,Under,223.5,1.91
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,betus,spreads,Brooklyn Nets,-2.0,1.87
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,betus,spreads,New Orleans Pelicans,2.0,1.95
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,betus,totals,Over,223.5,1.91
+2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,betus,totals,Under,223.5,1.91
