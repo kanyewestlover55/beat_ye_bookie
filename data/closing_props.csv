@@ -26124,3 +26124,111 @@ captured_utc,minutes_to_tip,event_id,commence_utc,away,home,book,market,player,s
 2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,fanduel,player_threes,Naz Reid,Under,2.5,1.68
 2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,fanduel,player_threes,Corey Kispert,Over,2.5,2.44
 2026-12-26T20:03:26Z,36.6,9309de3312832381732f0c61d63dbf50,2026-12-26T20:40:00Z,Charlotte Hornets,Atlanta Hawks,fanduel,player_threes,Corey Kispert,Under,2.5,1.54
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,draftkings,player_threes,Desmond Bane,Over,3.5,2.04
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,draftkings,player_threes,Desmond Bane,Under,3.5,1.73
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,draftkings,player_threes,Tristan da Silva,Over,2.5,1.81
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,draftkings,player_threes,Tristan da Silva,Under,2.5,1.93
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,draftkings,player_threes,Immanuel Quickley,Over,2.5,1.94
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,draftkings,player_threes,Immanuel Quickley,Under,2.5,1.81
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,draftkings,player_threes,Jalen Suggs,Over,2.5,2.38
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,draftkings,player_threes,Jalen Suggs,Under,2.5,1.55
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,draftkings,player_threes,Ja'Kobe Walter,Over,1.5,1.57
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,draftkings,player_threes,Ja'Kobe Walter,Under,1.5,2.32
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,draftkings,player_threes,R.J. Barrett,Over,1.5,1.81
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,draftkings,player_threes,R.J. Barrett,Under,1.5,1.94
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,draftkings,player_threes,Anthony Black,Over,1.5,2.53
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,draftkings,player_threes,Anthony Black,Under,1.5,1.49
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,draftkings,player_threes,Jamal Shead,Over,1.5,2.61
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,draftkings,player_threes,Jamal Shead,Under,1.5,1.47
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,draftkings,player_threes,Allen Graves,Over,1.5,2.62
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,draftkings,player_threes,Allen Graves,Under,1.5,1.46
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betonlineag,player_threes,Tristan da Silva,Over,2.5,1.79
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betonlineag,player_threes,Tristan da Silva,Under,2.5,1.98
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betonlineag,player_threes,Jamal Shead,Over,1.5,2.58
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betonlineag,player_threes,Jamal Shead,Under,1.5,1.48
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betonlineag,player_threes,R.J. Barrett,Over,1.5,1.88
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betonlineag,player_threes,R.J. Barrett,Under,1.5,1.88
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betonlineag,player_threes,Immanuel Quickley,Over,2.5,1.95
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betonlineag,player_threes,Immanuel Quickley,Under,2.5,1.81
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betonlineag,player_threes,Ja'Kobe Walter,Over,1.5,1.63
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betonlineag,player_threes,Ja'Kobe Walter,Under,1.5,2.22
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betonlineag,player_threes,Desmond Bane,Over,3.5,1.95
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betonlineag,player_threes,Desmond Bane,Under,3.5,1.81
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betonlineag,player_threes,Allen Graves,Over,1.5,2.71
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betonlineag,player_threes,Allen Graves,Under,1.5,1.44
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betonlineag,player_threes,Jalen Suggs,Over,2.5,2.46
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betonlineag,player_threes,Jalen Suggs,Under,2.5,1.52
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betonlineag,player_threes,Anthony Black,Over,1.5,2.61
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betonlineag,player_threes,Anthony Black,Under,1.5,1.47
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Allen Graves,Over,0.5,1.34
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Allen Graves,Under,0.5,3.15
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Allen Graves,Over,1.5,2.6
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Allen Graves,Under,1.5,1.47
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Anthony Black,Over,1.5,2.5
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Anthony Black,Under,1.5,1.5
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Desmond Bane,Over,2.5,1.41
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Desmond Bane,Under,2.5,2.8
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Desmond Bane,Over,3.5,2.05
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Desmond Bane,Under,3.5,1.74
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Immanuel Quickley,Over,2.5,1.95
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Immanuel Quickley,Under,2.5,1.8
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Ja'Kobe Walter,Over,1.5,1.59
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Ja'Kobe Walter,Under,1.5,2.3
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Ja'Kobe Walter,Over,2.5,2.75
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Ja'Kobe Walter,Under,2.5,1.42
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Jalen Suggs,Over,1.5,1.45
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Jalen Suggs,Under,1.5,2.65
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Jalen Suggs,Over,2.5,2.4
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Jalen Suggs,Under,2.5,1.54
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Jamal Shead,Over,0.5,1.34
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Jamal Shead,Under,0.5,3.15
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Jamal Shead,Over,1.5,2.6
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Jamal Shead,Under,1.5,1.47
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,R.J. Barrett,Over,1.5,1.8
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,R.J. Barrett,Under,1.5,1.95
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Tristan da Silva,Over,2.5,1.8
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Tristan da Silva,Under,2.5,1.95
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Tristan da Silva,Over,3.5,3.0
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,player_threes,Tristan da Silva,Under,3.5,1.36
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betmgm,player_threes,Immanuel Quickley,Over,2.5,1.91
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betmgm,player_threes,Immanuel Quickley,Under,2.5,1.83
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betmgm,player_threes,Desmond Bane,Over,3.5,1.87
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betmgm,player_threes,Desmond Bane,Under,3.5,1.87
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betmgm,player_threes,R.J. Barrett,Over,1.5,1.83
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betmgm,player_threes,R.J. Barrett,Under,1.5,1.91
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betmgm,player_threes,Jalen Suggs,Over,1.5,1.61
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betmgm,player_threes,Jalen Suggs,Under,1.5,2.25
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betmgm,player_threes,Tristan da Silva,Over,2.5,1.74
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betmgm,player_threes,Tristan da Silva,Under,2.5,2.0
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betmgm,player_threes,Anthony Black,Over,1.5,2.65
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betmgm,player_threes,Anthony Black,Under,1.5,1.45
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,fanduel,player_threes,R.J. Barrett,Over,1.5,1.93
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,fanduel,player_threes,R.J. Barrett,Under,1.5,1.85
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,fanduel,player_threes,Anthony Black,Over,1.5,2.58
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,fanduel,player_threes,Anthony Black,Under,1.5,1.49
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,fanduel,player_threes,Jalen Suggs,Over,2.5,2.62
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,fanduel,player_threes,Jalen Suggs,Under,2.5,1.48
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,fanduel,player_threes,Tristan da Silva,Over,2.5,1.74
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,fanduel,player_threes,Tristan da Silva,Under,2.5,2.06
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,fanduel,player_threes,Immanuel Quickley,Over,2.5,2.02
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,fanduel,player_threes,Immanuel Quickley,Under,2.5,1.77
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,fanduel,player_threes,Desmond Bane,Over,3.5,1.96
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,fanduel,player_threes,Desmond Bane,Under,3.5,1.83
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,player_threes,Anthony Black,Over,1.5,2.7
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,player_threes,Anthony Black,Under,1.5,1.42
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,player_threes,Kevin Porter Jr.,Over,0.5,1.89
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,player_threes,Kevin Porter Jr.,Under,0.5,1.83
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,player_threes,Desmond Bane,Over,3.5,1.88
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,player_threes,Desmond Bane,Under,3.5,1.83
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,player_threes,Nikola Vucevic,Over,1.5,2.65
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,player_threes,Nikola Vucevic,Under,1.5,1.43
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,player_threes,Wendell Carter Jr,Over,0.5,1.66
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,player_threes,Wendell Carter Jr,Under,0.5,2.12
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,player_threes,R.J. Barrett,Over,1.5,1.89
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,player_threes,R.J. Barrett,Under,1.5,1.83
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,player_threes,Immanuel Quickley,Over,2.5,1.88
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,player_threes,Immanuel Quickley,Under,2.5,1.83
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,player_threes,Tristan da Silva,Over,2.5,1.8
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,player_threes,Tristan da Silva,Under,2.5,1.93
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,player_threes,Jalen Suggs,Over,1.5,1.54
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,player_threes,Jalen Suggs,Under,1.5,2.35

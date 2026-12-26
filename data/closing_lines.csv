@@ -10129,3 +10129,111 @@ captured_utc,minutes_to_tip,event_id,commence_utc,away,home,book,market,selectio
 2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,betus,spreads,New Orleans Pelicans,2.0,1.95
 2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,betus,totals,Over,223.5,1.91
 2026-12-26T20:03:26Z,186.6,d9c0710852c86a326f1fc450fb4c25cd,2026-12-26T23:10:00Z,New Orleans Pelicans,Brooklyn Nets,betus,totals,Under,223.5,1.91
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,draftkings,spreads,Orlando Magic,-4.5,1.96
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,draftkings,spreads,Toronto Raptors,4.5,1.86
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,draftkings,totals,Over,215.5,1.88
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,draftkings,totals,Under,215.5,1.93
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betonlineag,spreads,Orlando Magic,-4.0,1.91
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betonlineag,spreads,Toronto Raptors,4.0,1.91
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betonlineag,totals,Over,216.0,1.93
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betonlineag,totals,Under,216.0,1.88
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,lowvig,spreads,Orlando Magic,-4.0,1.94
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,lowvig,spreads,Toronto Raptors,4.0,1.94
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,lowvig,totals,Over,216.0,1.96
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,lowvig,totals,Under,216.0,1.91
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,spreads,Orlando Magic,-4.5,1.91
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,spreads,Toronto Raptors,4.5,1.91
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,totals,Over,215.5,1.91
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,bovada,totals,Under,215.5,1.91
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,mybookieag,spreads,Orlando Magic,-4.0,1.91
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,mybookieag,spreads,Toronto Raptors,4.0,1.91
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,mybookieag,totals,Over,216.0,1.91
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,mybookieag,totals,Under,216.0,1.91
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betmgm,spreads,Orlando Magic,-4.5,1.95
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betmgm,spreads,Toronto Raptors,4.5,1.89
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betmgm,totals,Over,215.5,1.89
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betmgm,totals,Under,215.5,1.95
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,fanduel,spreads,Orlando Magic,-4.5,1.91
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,fanduel,spreads,Toronto Raptors,4.5,1.91
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,fanduel,totals,Over,216.5,1.95
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,fanduel,totals,Under,216.5,1.87
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,spreads,Orlando Magic,-4.5,1.94
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,spreads,Toronto Raptors,4.5,1.85
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,totals,Over,216.5,1.93
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,totals,Under,216.5,1.87
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betus,spreads,Orlando Magic,-4.0,1.91
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betus,spreads,Toronto Raptors,4.0,1.91
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betus,totals,Over,216.0,1.91
+2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betus,totals,Under,216.0,1.91
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,fanduel,spreads,Chicago Bulls,4.5,1.91
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,fanduel,spreads,Detroit Pistons,-4.5,1.91
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,fanduel,totals,Over,225.5,1.91
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,fanduel,totals,Under,225.5,1.91
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,draftkings,spreads,Chicago Bulls,4.5,1.94
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,draftkings,spreads,Detroit Pistons,-4.5,1.88
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,draftkings,totals,Over,225.5,1.91
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,draftkings,totals,Under,225.5,1.91
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,betmgm,spreads,Chicago Bulls,4.5,1.91
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,betmgm,spreads,Detroit Pistons,-4.5,1.91
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,betmgm,totals,Over,225.5,1.91
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,betmgm,totals,Under,225.5,1.93
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,betrivers,spreads,Chicago Bulls,4.5,1.85
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,betrivers,spreads,Detroit Pistons,-4.5,1.94
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,betrivers,totals,Over,225.5,1.87
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,betrivers,totals,Under,225.5,1.93
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,lowvig,spreads,Chicago Bulls,4.5,1.96
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,lowvig,spreads,Detroit Pistons,-4.5,1.93
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,lowvig,totals,Over,225.5,1.92
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,lowvig,totals,Under,225.5,1.95
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,betonlineag,spreads,Chicago Bulls,4.5,1.93
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,betonlineag,spreads,Detroit Pistons,-4.5,1.89
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,betonlineag,totals,Over,225.5,1.89
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,betonlineag,totals,Under,225.5,1.93
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,mybookieag,spreads,Chicago Bulls,4.5,1.91
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,mybookieag,spreads,Detroit Pistons,-4.5,1.91
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,mybookieag,totals,Over,225.5,1.91
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,mybookieag,totals,Under,225.5,1.91
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,bovada,spreads,Chicago Bulls,4.5,1.91
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,bovada,spreads,Detroit Pistons,-4.5,1.91
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,bovada,totals,Over,225.5,1.87
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,bovada,totals,Under,225.5,1.95
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,betus,spreads,Chicago Bulls,4.5,1.91
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,betus,spreads,Detroit Pistons,-4.5,1.91
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,betus,totals,Over,225.5,1.91
+2026-12-26T23:34:42Z,95.3,3301eda55963f5f3b07831c63daf38c8,2026-12-27T01:10:00Z,Detroit Pistons,Chicago Bulls,betus,totals,Under,225.5,1.91
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,draftkings,spreads,Dallas Mavericks,-2.5,1.88
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,draftkings,spreads,Phoenix Suns,2.5,1.93
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,draftkings,totals,Over,220.5,1.93
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,draftkings,totals,Under,220.5,1.88
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,betonlineag,spreads,Dallas Mavericks,-2.5,1.87
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,betonlineag,spreads,Phoenix Suns,2.5,1.95
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,betonlineag,totals,Over,220.5,1.91
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,betonlineag,totals,Under,220.5,1.91
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,bovada,spreads,Dallas Mavericks,-2.5,1.87
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,bovada,spreads,Phoenix Suns,2.5,1.95
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,bovada,totals,Over,220.5,1.91
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,bovada,totals,Under,220.5,1.91
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,betmgm,spreads,Dallas Mavericks,-2.5,1.89
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,betmgm,spreads,Phoenix Suns,2.5,1.95
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,betmgm,totals,Over,220.5,1.93
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,betmgm,totals,Under,220.5,1.91
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,lowvig,spreads,Dallas Mavericks,-2.5,1.9
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,lowvig,spreads,Phoenix Suns,2.5,1.99
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,lowvig,totals,Over,220.5,1.93
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,lowvig,totals,Under,220.5,1.93
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,mybookieag,spreads,Dallas Mavericks,-2.5,1.91
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,mybookieag,spreads,Phoenix Suns,2.5,1.91
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,mybookieag,totals,Over,220.5,1.91
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,mybookieag,totals,Under,220.5,1.91
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,fanduel,spreads,Dallas Mavericks,-2.5,1.85
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,fanduel,spreads,Phoenix Suns,2.5,1.96
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,fanduel,totals,Over,220.5,1.91
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,fanduel,totals,Under,220.5,1.91
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,betrivers,spreads,Dallas Mavericks,-2.5,1.89
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,betrivers,spreads,Phoenix Suns,2.5,1.91
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,betrivers,totals,Over,220.5,1.94
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,betrivers,totals,Under,220.5,1.85
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,betus,spreads,Dallas Mavericks,-2.5,1.91
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,betus,spreads,Phoenix Suns,2.5,1.91
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,betus,totals,Over,220.5,1.91
+2026-12-26T23:34:42Z,95.3,c93e7c4124dedbbbdae8c014f49b46ce,2026-12-27T01:10:00Z,Phoenix Suns,Dallas Mavericks,betus,totals,Under,220.5,1.91
