@@ -26232,3 +26232,123 @@ captured_utc,minutes_to_tip,event_id,commence_utc,away,home,book,market,player,s
 2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,player_threes,Tristan da Silva,Under,2.5,1.93
 2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,player_threes,Jalen Suggs,Over,1.5,1.54
 2026-12-26T23:34:42Z,35.3,a6fc2e76df6f3a0287aa5dd686ed7adf,2026-12-27T00:10:00Z,Toronto Raptors,Orlando Magic,betrivers,player_threes,Jalen Suggs,Under,1.5,2.35
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,fanduel,player_threes,Kevin Durant,Over,1.5,1.83
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,fanduel,player_threes,Kevin Durant,Under,1.5,1.94
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,fanduel,player_threes,Kenrich Williams,Over,1.5,1.82
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,fanduel,player_threes,Kenrich Williams,Under,1.5,1.96
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,fanduel,player_threes,Tari Eason,Over,1.5,2.14
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,fanduel,player_threes,Tari Eason,Under,1.5,1.68
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,fanduel,player_threes,Jabari Smith Jr,Over,1.5,1.59
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,fanduel,player_threes,Jabari Smith Jr,Under,1.5,2.32
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,fanduel,player_threes,Marcus Smart,Over,1.5,2.14
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,fanduel,player_threes,Marcus Smart,Under,1.5,1.68
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,fanduel,player_threes,Bennett Stirtz,Over,2.5,2.06
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,fanduel,player_threes,Bennett Stirtz,Under,2.5,1.74
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,fanduel,player_threes,Reed Sheppard,Over,1.5,1.74
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,fanduel,player_threes,Reed Sheppard,Under,1.5,2.06
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,fanduel,player_threes,Fred VanVleet,Over,2.5,2.02
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,fanduel,player_threes,Fred VanVleet,Under,2.5,1.77
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,fanduel,player_threes,Jared McCain,Over,3.5,2.32
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,fanduel,player_threes,Jared McCain,Under,3.5,1.59
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betonlineag,player_threes,Marcus Smart,Over,1.5,2.24
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betonlineag,player_threes,Marcus Smart,Under,1.5,1.62
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betonlineag,player_threes,Fred VanVleet,Over,2.5,1.91
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betonlineag,player_threes,Fred VanVleet,Under,2.5,1.85
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betonlineag,player_threes,Tari Eason,Over,1.5,2.17
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betonlineag,player_threes,Tari Eason,Under,1.5,1.66
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betonlineag,player_threes,Kevin Durant,Over,1.5,1.78
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betonlineag,player_threes,Kevin Durant,Under,1.5,1.99
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betonlineag,player_threes,Kenrich Williams,Over,1.5,1.81
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betonlineag,player_threes,Kenrich Williams,Under,1.5,1.96
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betonlineag,player_threes,Jared McCain,Over,3.5,2.32
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betonlineag,player_threes,Jared McCain,Under,3.5,1.58
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betonlineag,player_threes,Bennett Stirtz,Over,2.5,1.94
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betonlineag,player_threes,Bennett Stirtz,Under,2.5,1.82
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betonlineag,player_threes,Jabari Smith Jr,Over,1.5,1.59
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betonlineag,player_threes,Jabari Smith Jr,Under,1.5,2.3
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betonlineag,player_threes,Alperen Sengun,Over,0.5,1.81
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betonlineag,player_threes,Alperen Sengun,Under,0.5,1.95
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betonlineag,player_threes,Reed Sheppard,Over,1.5,1.66
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betonlineag,player_threes,Reed Sheppard,Under,1.5,2.16
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,draftkings,player_threes,Jared McCain,Over,2.5,1.59
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,draftkings,player_threes,Jared McCain,Under,2.5,2.28
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,draftkings,player_threes,Bennett Stirtz,Over,2.5,1.81
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,draftkings,player_threes,Bennett Stirtz,Under,2.5,1.94
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,draftkings,player_threes,Fred VanVleet,Over,2.5,1.85
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,draftkings,player_threes,Fred VanVleet,Under,2.5,1.88
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,draftkings,player_threes,Jabari Smith Jr,Over,1.5,1.56
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,draftkings,player_threes,Jabari Smith Jr,Under,1.5,2.36
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,draftkings,player_threes,Reed Sheppard,Over,1.5,1.61
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,draftkings,player_threes,Reed Sheppard,Under,1.5,2.23
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,draftkings,player_threes,Kevin Durant,Over,1.5,1.73
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,draftkings,player_threes,Kevin Durant,Under,1.5,2.04
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,draftkings,player_threes,Kenrich Williams,Over,1.5,1.79
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,draftkings,player_threes,Kenrich Williams,Under,1.5,1.96
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,draftkings,player_threes,Tari Eason,Over,1.5,2.18
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,draftkings,player_threes,Tari Eason,Under,1.5,1.65
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,draftkings,player_threes,Marcus Smart,Over,1.5,2.36
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,draftkings,player_threes,Marcus Smart,Under,1.5,1.55
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,draftkings,player_threes,Alperen Sengun,Over,0.5,1.75
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,draftkings,player_threes,Alperen Sengun,Under,0.5,2.01
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betrivers,player_threes,Marcus Smart,Over,1.5,2.0
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betrivers,player_threes,Marcus Smart,Under,1.5,1.74
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betrivers,player_threes,Reed Sheppard,Over,1.5,1.77
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betrivers,player_threes,Reed Sheppard,Under,1.5,1.95
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betrivers,player_threes,Jabari Smith Jr,Over,1.5,1.61
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betrivers,player_threes,Jabari Smith Jr,Under,1.5,2.2
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betrivers,player_threes,Jared McCain,Over,2.5,1.61
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betrivers,player_threes,Jared McCain,Under,2.5,2.2
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betrivers,player_threes,Fred VanVleet,Over,2.5,2.07
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betrivers,player_threes,Fred VanVleet,Under,2.5,1.68
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betrivers,player_threes,Bennett Stirtz,Over,2.5,2.0
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betrivers,player_threes,Bennett Stirtz,Under,2.5,1.74
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betrivers,player_threes,Kenrich Williams,Over,1.5,1.92
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betrivers,player_threes,Kenrich Williams,Under,1.5,1.8
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betrivers,player_threes,Tari Eason,Over,1.5,2.0
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betrivers,player_threes,Tari Eason,Under,1.5,1.74
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betrivers,player_threes,Alperen Sengun,Over,0.5,1.91
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betrivers,player_threes,Alperen Sengun,Under,0.5,1.82
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betrivers,player_threes,Kevin Durant,Over,1.5,1.66
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betrivers,player_threes,Kevin Durant,Under,1.5,2.12
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betmgm,player_threes,Alperen Sengun,Over,0.5,1.8
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betmgm,player_threes,Alperen Sengun,Under,0.5,1.95
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betmgm,player_threes,Fred VanVleet,Over,2.5,1.85
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betmgm,player_threes,Fred VanVleet,Under,2.5,1.9
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betmgm,player_threes,Jabari Smith Jr,Over,1.5,1.65
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betmgm,player_threes,Jabari Smith Jr,Under,1.5,2.15
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betmgm,player_threes,Kevin Durant,Over,1.5,1.8
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betmgm,player_threes,Kevin Durant,Under,1.5,1.95
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betmgm,player_threes,Bennett Stirtz,Over,2.5,2.0
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betmgm,player_threes,Bennett Stirtz,Under,2.5,1.74
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betmgm,player_threes,Jared McCain,Over,3.5,2.25
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betmgm,player_threes,Jared McCain,Under,3.5,1.61
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betmgm,player_threes,Marcus Smart,Over,1.5,2.2
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betmgm,player_threes,Marcus Smart,Under,1.5,1.62
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betmgm,player_threes,Nikola Topic,Over,0.5,1.74
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betmgm,player_threes,Nikola Topic,Under,0.5,2.0
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betmgm,player_threes,Nique Clifford,Over,0.5,1.91
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,betmgm,player_threes,Nique Clifford,Under,0.5,1.83
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Alperen Sengun,Over,0.5,1.77
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Alperen Sengun,Under,0.5,2.0
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Bennett Stirtz,Over,2.5,1.8
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Bennett Stirtz,Under,2.5,1.95
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Bennett Stirtz,Over,3.5,3.0
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Bennett Stirtz,Under,3.5,1.36
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Fred VanVleet,Over,2.5,1.87
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Fred VanVleet,Under,2.5,1.87
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Jabari Smith Jr,Over,1.5,1.56
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Jabari Smith Jr,Under,1.5,2.35
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Jabari Smith Jr,Over,2.5,2.7
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Jabari Smith Jr,Under,2.5,1.43
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Jared McCain,Over,2.5,1.59
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Jared McCain,Under,2.5,2.3
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Jared McCain,Over,3.5,2.45
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Jared McCain,Under,3.5,1.53
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Kenrich Williams,Over,1.5,1.8
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Kenrich Williams,Under,1.5,1.95
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Kevin Durant,Over,1.5,1.74
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Kevin Durant,Under,1.5,2.05
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Marcus Smart,Over,1.5,2.35
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Marcus Smart,Under,1.5,1.56
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Tari Eason,Over,1.5,2.2
+2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Tari Eason,Under,1.5,1.62
