@@ -26352,3 +26352,289 @@ captured_utc,minutes_to_tip,event_id,commence_utc,away,home,book,market,player,s
 2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Marcus Smart,Under,1.5,1.56
 2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Tari Eason,Over,1.5,2.2
 2026-12-27T20:33:59Z,6.0,1d08c42d1c7e9e05aa7999caa59e843d,2026-12-27T20:40:00Z,Oklahoma City Thunder,Houston Rockets,bovada,player_threes,Tari Eason,Under,1.5,1.62
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,fanduel,player_threes,Allen Graves,Over,1.5,2.96
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,fanduel,player_threes,Allen Graves,Under,1.5,1.38
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,fanduel,player_threes,Immanuel Quickley,Over,2.5,1.76
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,fanduel,player_threes,Immanuel Quickley,Under,2.5,2.04
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,fanduel,player_threes,Michael Porter Jr.,Over,2.5,1.87
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,fanduel,player_threes,Michael Porter Jr.,Under,2.5,1.88
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,fanduel,player_threes,Collin Murray-Boyles,Over,0.5,1.96
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,fanduel,player_threes,Collin Murray-Boyles,Under,0.5,1.82
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,fanduel,player_threes,R.J. Barrett,Over,1.5,1.77
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,fanduel,player_threes,R.J. Barrett,Under,1.5,2.02
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,fanduel,player_threes,Saddiq Bey,Over,1.5,2.02
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,fanduel,player_threes,Saddiq Bey,Under,1.5,1.77
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,fanduel,player_threes,Ja'Kobe Walter,Over,2.5,2.52
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,fanduel,player_threes,Ja'Kobe Walter,Under,2.5,1.5
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,fanduel,player_threes,Jeremiah Fears,Over,1.5,3.0
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,fanduel,player_threes,Jeremiah Fears,Under,1.5,1.38
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,fanduel,player_threes,Jalen Green,Over,1.5,1.88
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,fanduel,player_threes,Jalen Green,Under,1.5,1.88
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betonlineag,player_threes,R.J. Barrett,Over,1.5,1.81
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betonlineag,player_threes,R.J. Barrett,Under,1.5,1.96
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betonlineag,player_threes,Ja'Kobe Walter,Over,2.5,2.49
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betonlineag,player_threes,Ja'Kobe Walter,Under,2.5,1.51
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betonlineag,player_threes,Jalen Green,Over,1.5,1.93
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betonlineag,player_threes,Jalen Green,Under,1.5,1.83
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betonlineag,player_threes,Saddiq Bey,Over,1.5,2.0
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betonlineag,player_threes,Saddiq Bey,Under,1.5,1.77
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betonlineag,player_threes,Jeremiah Fears,Over,1.5,2.82
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betonlineag,player_threes,Jeremiah Fears,Under,1.5,1.41
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betonlineag,player_threes,Michael Porter Jr.,Over,2.5,1.86
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betonlineag,player_threes,Michael Porter Jr.,Under,2.5,1.9
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betonlineag,player_threes,Immanuel Quickley,Over,2.5,1.79
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betonlineag,player_threes,Immanuel Quickley,Under,2.5,1.98
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betonlineag,player_threes,Jamal Shead,Over,0.5,1.61
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betonlineag,player_threes,Jamal Shead,Under,0.5,2.25
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betonlineag,player_threes,Collin Murray-Boyles,Over,0.5,1.88
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betonlineag,player_threes,Collin Murray-Boyles,Under,0.5,1.88
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betonlineag,player_threes,Allen Graves,Over,0.5,1.51
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betonlineag,player_threes,Allen Graves,Under,0.5,2.5
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,draftkings,player_threes,Immanuel Quickley,Over,2.5,1.86
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,draftkings,player_threes,Immanuel Quickley,Under,2.5,1.88
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,draftkings,player_threes,Michael Porter Jr.,Over,2.5,1.9
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,draftkings,player_threes,Michael Porter Jr.,Under,2.5,1.85
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,draftkings,player_threes,Ja'Kobe Walter,Over,2.5,2.45
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,draftkings,player_threes,Ja'Kobe Walter,Under,2.5,1.52
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,draftkings,player_threes,R.J. Barrett,Over,1.5,1.8
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,draftkings,player_threes,R.J. Barrett,Under,1.5,1.95
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,draftkings,player_threes,Jalen Green,Over,1.5,1.89
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,draftkings,player_threes,Jalen Green,Under,1.5,1.85
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,draftkings,player_threes,Saddiq Bey,Over,1.5,2.0
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,draftkings,player_threes,Saddiq Bey,Under,1.5,1.76
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,draftkings,player_threes,Jeremiah Fears,Over,0.5,1.41
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,draftkings,player_threes,Jeremiah Fears,Under,0.5,2.82
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,draftkings,player_threes,Allen Graves,Over,0.5,1.5
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,draftkings,player_threes,Allen Graves,Under,0.5,2.5
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,draftkings,player_threes,Jamal Shead,Over,0.5,1.54
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,draftkings,player_threes,Jamal Shead,Under,0.5,2.39
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,draftkings,player_threes,Collin Murray-Boyles,Over,0.5,1.9
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,draftkings,player_threes,Collin Murray-Boyles,Under,0.5,1.84
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betrivers,player_threes,Allen Graves,Over,0.5,1.44
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betrivers,player_threes,Allen Graves,Under,0.5,2.6
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betrivers,player_threes,Michael Porter Jr.,Over,2.5,1.83
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betrivers,player_threes,Michael Porter Jr.,Under,2.5,1.89
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betrivers,player_threes,Jalen Green,Over,1.5,1.79
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betrivers,player_threes,Jalen Green,Under,1.5,1.93
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betrivers,player_threes,Collin Murray-Boyles,Over,0.5,1.78
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betrivers,player_threes,Collin Murray-Boyles,Under,0.5,1.94
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betrivers,player_threes,Saddiq Bey,Over,1.5,1.85
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betrivers,player_threes,Saddiq Bey,Under,1.5,1.88
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betrivers,player_threes,Immanuel Quickley,Over,2.5,1.68
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betrivers,player_threes,Immanuel Quickley,Under,2.5,2.08
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betrivers,player_threes,Jamal Shead,Over,0.5,1.61
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betrivers,player_threes,Jamal Shead,Under,0.5,2.2
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betrivers,player_threes,R.J. Barrett,Over,1.5,1.77
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betrivers,player_threes,R.J. Barrett,Under,1.5,1.96
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betrivers,player_threes,Jeremiah Fears,Over,1.5,2.6
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betrivers,player_threes,Jeremiah Fears,Under,1.5,1.44
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betrivers,player_threes,Ja'Kobe Walter,Over,2.5,2.33
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betrivers,player_threes,Ja'Kobe Walter,Under,2.5,1.55
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betmgm,player_threes,Michael Porter Jr.,Over,2.5,1.77
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betmgm,player_threes,Michael Porter Jr.,Under,2.5,1.95
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betmgm,player_threes,Immanuel Quickley,Over,2.5,1.65
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betmgm,player_threes,Immanuel Quickley,Under,2.5,2.15
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betmgm,player_threes,R.J. Barrett,Over,1.5,1.87
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betmgm,player_threes,R.J. Barrett,Under,1.5,1.87
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betmgm,player_threes,Jeremiah Fears,Over,1.5,2.55
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betmgm,player_threes,Jeremiah Fears,Under,1.5,1.48
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betmgm,player_threes,Jalen Green,Over,1.5,1.95
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betmgm,player_threes,Jalen Green,Under,1.5,1.8
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betmgm,player_threes,Saddiq Bey,Over,1.5,2.0
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betmgm,player_threes,Saddiq Bey,Under,1.5,1.74
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betmgm,player_threes,Jamal Shead,Over,0.5,1.67
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betmgm,player_threes,Jamal Shead,Under,0.5,2.1
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betmgm,player_threes,Ja'Kobe Walter,Over,2.5,2.35
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,betmgm,player_threes,Ja'Kobe Walter,Under,2.5,1.54
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,Allen Graves,Over,0.5,1.5
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,Allen Graves,Under,0.5,2.5
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,Collin Murray-Boyles,Over,0.5,1.91
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,Collin Murray-Boyles,Under,0.5,1.83
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,Immanuel Quickley,Over,2.5,1.87
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,Immanuel Quickley,Under,2.5,1.87
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,Ja'Kobe Walter,Over,1.5,1.48
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,Ja'Kobe Walter,Under,1.5,2.55
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,Ja'Kobe Walter,Over,2.5,2.45
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,Ja'Kobe Walter,Under,2.5,1.53
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,Jalen Green,Over,1.5,1.91
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,Jalen Green,Under,1.5,1.83
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,Jamal Shead,Over,0.5,1.54
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,Jamal Shead,Under,0.5,2.4
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,Jeremiah Fears,Over,0.5,1.4
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,Jeremiah Fears,Under,0.5,2.85
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,Jeremiah Fears,Over,1.5,2.85
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,Jeremiah Fears,Under,1.5,1.4
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,Michael Porter Jr.,Over,2.5,1.91
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,Michael Porter Jr.,Under,2.5,1.83
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,R.J. Barrett,Over,1.5,1.8
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,R.J. Barrett,Under,1.5,1.95
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,Saddiq Bey,Over,1.5,2.0
+2026-12-29T00:35:34Z,4.4,ceaad85f17bd8cb38c3d891b53f18dc7,2026-12-29T00:40:00Z,New Orleans Pelicans,Toronto Raptors,bovada,player_threes,Saddiq Bey,Under,1.5,1.77
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,fanduel,player_threes,Derrick White,Over,2.5,2.08
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,fanduel,player_threes,Derrick White,Under,2.5,1.72
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,fanduel,player_threes,Payton Pritchard,Over,2.5,2.0
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,fanduel,player_threes,Payton Pritchard,Under,2.5,1.78
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,fanduel,player_threes,James Harden,Over,2.5,2.02
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,fanduel,player_threes,James Harden,Under,2.5,1.77
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,fanduel,player_threes,Peyton Watson,Over,1.5,2.58
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,fanduel,player_threes,Peyton Watson,Under,1.5,1.49
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,fanduel,player_threes,Donovan Mitchell,Over,2.5,2.12
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,fanduel,player_threes,Donovan Mitchell,Under,2.5,1.7
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,fanduel,player_threes,Jayson Tatum,Over,3.5,2.26
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,fanduel,player_threes,Jayson Tatum,Under,3.5,1.62
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,fanduel,player_threes,Paul George,Over,3.5,2.22
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,fanduel,player_threes,Paul George,Under,3.5,1.64
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,fanduel,player_threes,Sam Merrill,Over,2.5,2.1
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,fanduel,player_threes,Sam Merrill,Under,2.5,1.71
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,fanduel,player_threes,Baylor Scheierman,Over,1.5,2.24
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,fanduel,player_threes,Baylor Scheierman,Under,1.5,1.63
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,fanduel,player_threes,Meleek Thomas,Over,1.5,2.16
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,fanduel,player_threes,Meleek Thomas,Under,1.5,1.68
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,fanduel,player_threes,Evan Mobley,Over,1.5,2.12
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,fanduel,player_threes,Evan Mobley,Under,1.5,1.7
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Jayson Tatum,Over,3.5,2.0
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Jayson Tatum,Under,3.5,1.76
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Paul George,Over,3.5,2.26
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Paul George,Under,3.5,1.6
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Donovan Mitchell,Over,2.5,1.89
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Donovan Mitchell,Under,2.5,1.85
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,James Harden,Over,2.5,1.89
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,James Harden,Under,2.5,1.85
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Sam Merrill,Over,2.5,2.16
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Sam Merrill,Under,2.5,1.65
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Payton Pritchard,Over,2.5,2.2
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Payton Pritchard,Under,2.5,1.63
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Derrick White,Over,2.5,2.23
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Derrick White,Under,2.5,1.62
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Meleek Thomas,Over,1.5,1.94
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Meleek Thomas,Under,1.5,1.8
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Evan Mobley,Over,1.5,2.0
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Evan Mobley,Under,1.5,1.76
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Sam Hauser,Over,1.5,2.02
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Sam Hauser,Under,1.5,1.75
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Baylor Scheierman,Over,1.5,2.12
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Baylor Scheierman,Under,1.5,1.68
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Peyton Watson,Over,1.5,2.66
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Peyton Watson,Under,1.5,1.45
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Jordan Walsh,Over,0.5,1.44
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Jordan Walsh,Under,0.5,2.69
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Neemias Queta,Over,0.5,2.89
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,draftkings,player_threes,Neemias Queta,Under,0.5,1.39
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Sam Merrill,Over,2.5,2.1
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Sam Merrill,Under,2.5,1.67
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Derrick White,Over,2.5,2.35
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Derrick White,Under,2.5,1.54
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,James Harden,Over,2.5,1.87
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,James Harden,Under,2.5,1.87
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Jayson Tatum,Over,3.5,2.2
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Jayson Tatum,Under,3.5,1.62
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Evan Mobley,Over,1.5,2.1
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Evan Mobley,Under,1.5,1.67
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Donovan Mitchell,Over,2.5,1.87
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Donovan Mitchell,Under,2.5,1.87
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Paul George,Over,2.5,1.61
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Paul George,Under,2.5,2.25
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Payton Pritchard,Over,2.5,2.05
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Payton Pritchard,Under,2.5,1.71
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Neemias Queta,Over,0.5,3.2
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Neemias Queta,Under,0.5,1.33
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Meleek Thomas,Over,1.5,1.95
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Meleek Thomas,Under,1.5,1.8
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Sam Hauser,Over,1.5,1.91
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Sam Hauser,Under,1.5,1.83
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Peyton Watson,Over,1.5,2.35
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Peyton Watson,Under,1.5,1.54
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Baylor Scheierman,Over,1.5,2.1
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betmgm,player_threes,Baylor Scheierman,Under,1.5,1.67
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Derrick White,Over,2.5,2.2
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Derrick White,Under,2.5,1.64
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Jayson Tatum,Over,3.5,2.15
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Jayson Tatum,Under,3.5,1.67
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Payton Pritchard,Over,2.5,2.12
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Payton Pritchard,Under,2.5,1.69
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Baylor Scheierman,Over,1.5,2.17
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Baylor Scheierman,Under,1.5,1.66
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Donovan Mitchell,Over,2.5,1.97
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Donovan Mitchell,Under,2.5,1.8
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Peyton Watson,Over,1.5,2.58
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Peyton Watson,Under,1.5,1.48
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Meleek Thomas,Over,1.5,2.0
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Meleek Thomas,Under,1.5,1.77
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Evan Mobley,Over,1.5,2.1
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Evan Mobley,Under,1.5,1.7
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,James Harden,Over,2.5,1.94
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,James Harden,Under,2.5,1.82
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Paul George,Over,3.5,2.26
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Paul George,Under,3.5,1.61
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Sam Merrill,Over,2.5,2.12
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Sam Merrill,Under,2.5,1.69
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Neemias Queta,Over,0.5,2.9
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Neemias Queta,Under,0.5,1.39
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Sam Hauser,Over,1.5,2.02
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Sam Hauser,Under,1.5,1.76
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Jordan Walsh,Over,0.5,1.44
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betonlineag,player_threes,Jordan Walsh,Under,0.5,2.69
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betrivers,player_threes,Jayson Tatum,Over,3.5,2.12
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betrivers,player_threes,Jayson Tatum,Under,3.5,1.66
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betrivers,player_threes,Peyton Watson,Over,1.5,2.5
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betrivers,player_threes,Peyton Watson,Under,1.5,1.48
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betrivers,player_threes,James Harden,Over,2.5,1.97
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betrivers,player_threes,James Harden,Under,2.5,1.76
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betrivers,player_threes,Evan Mobley,Over,1.5,2.15
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betrivers,player_threes,Evan Mobley,Under,1.5,1.64
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betrivers,player_threes,Sam Merrill,Over,2.5,2.1
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betrivers,player_threes,Sam Merrill,Under,2.5,1.67
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betrivers,player_threes,Baylor Scheierman,Over,1.5,2.23
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betrivers,player_threes,Baylor Scheierman,Under,1.5,1.6
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betrivers,player_threes,Derrick White,Over,2.5,1.94
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betrivers,player_threes,Derrick White,Under,2.5,1.78
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betrivers,player_threes,Paul George,Over,3.5,2.14
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betrivers,player_threes,Paul George,Under,3.5,1.65
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betrivers,player_threes,Payton Pritchard,Over,2.5,1.88
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betrivers,player_threes,Payton Pritchard,Under,2.5,1.85
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betrivers,player_threes,Donovan Mitchell,Over,2.5,1.87
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betrivers,player_threes,Donovan Mitchell,Under,2.5,1.85
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betrivers,player_threes,Meleek Thomas,Over,1.5,1.97
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,betrivers,player_threes,Meleek Thomas,Under,1.5,1.76
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Baylor Scheierman,Over,1.5,2.15
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Baylor Scheierman,Under,1.5,1.67
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Derrick White,Over,1.5,1.41
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Derrick White,Under,1.5,2.8
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Derrick White,Over,2.5,2.25
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Derrick White,Under,2.5,1.61
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Donovan Mitchell,Over,2.5,1.91
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Donovan Mitchell,Under,2.5,1.83
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Evan Mobley,Over,1.5,2.05
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Evan Mobley,Under,1.5,1.74
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,James Harden,Over,2.5,1.91
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,James Harden,Under,2.5,1.83
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Jayson Tatum,Over,2.5,1.4
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Jayson Tatum,Under,2.5,2.85
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Jayson Tatum,Over,3.5,2.0
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Jayson Tatum,Under,3.5,1.77
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Jordan Walsh,Over,0.5,1.43
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Jordan Walsh,Under,0.5,2.7
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Jordan Walsh,Over,1.5,3.05
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Jordan Walsh,Under,1.5,1.36
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Meleek Thomas,Over,1.5,1.95
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Meleek Thomas,Under,1.5,1.8
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Neemias Queta,Over,0.5,2.9
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Neemias Queta,Under,0.5,1.38
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Paul George,Over,2.5,1.5
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Paul George,Under,2.5,2.5
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Paul George,Over,3.5,2.25
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Paul George,Under,3.5,1.61
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Payton Pritchard,Over,1.5,1.4
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Payton Pritchard,Under,1.5,2.85
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Payton Pritchard,Over,2.5,2.2
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Payton Pritchard,Under,2.5,1.62
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Peyton Watson,Over,0.5,1.36
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Peyton Watson,Under,0.5,3.05
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Peyton Watson,Over,1.5,2.65
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Peyton Watson,Under,1.5,1.45
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Sam Hauser,Over,1.5,2.05
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Sam Hauser,Under,1.5,1.74
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Sam Merrill,Over,1.5,1.36
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Sam Merrill,Under,1.5,3.0
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Sam Merrill,Over,2.5,2.15
+2026-12-29T00:35:34Z,34.4,c8af0d9a043ca46ba977a5446546b950,2026-12-29T01:10:00Z,Cleveland Cavaliers,Boston Celtics,bovada,player_threes,Sam Merrill,Under,2.5,1.67
