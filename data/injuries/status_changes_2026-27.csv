@@ -6209,3 +6209,61 @@ report_et,report_utc,game_date,game_time_et,matchup,team,player,status,prev_stat
 2026-12-28 17:15,2026-12-28 22:15,2026-12-29,07:00,ORL@CHA,Charlotte Hornets,Kon Knueppel,Out,,Injury/Illness - Left Hamstring Strain,new
 2026-12-28 17:15,2026-12-28 22:15,2026-12-29,07:00,ORL@CHA,Charlotte Hornets,Naz Reid,Probable,,Injury/Illness - Right Patellar Tendinopathy,new
 2026-12-28 17:15,2026-12-28 22:15,2026-12-29,07:00,ORL@CHA,Charlotte Hornets,Coby White,Out,,Injury/Illness - Left Groin Strain,new
+2026-12-28 17:30,2026-12-28 22:30,2026-12-28,08:00,CLE@BOS,Boston Celtics,Christopher Cenac Jr.,Available,Questionable,G League - On Assignment,status
+2026-12-28 17:30,2026-12-28 22:30,2026-12-28,08:00,CLE@BOS,Boston Celtics,Dillon Mitchell,Available,Questionable,G League - Two-Way,status
+2026-12-28 17:30,2026-12-28 22:30,2026-12-28,08:00,CLE@BOS,Boston Celtics,Amari Williams,Available,Questionable,G League - Two-Way,status
+2026-12-28 17:30,2026-12-28 22:30,2026-12-29,10:00,BKN@POR,Brooklyn Nets,Chaney Johnson,Out,,G League - Two-Way,new
+2026-12-28 17:30,2026-12-28 22:30,2026-12-29,10:00,BKN@POR,Brooklyn Nets,Drake Powell,Out,,G League - On Assignment,new
+2026-12-28 17:30,2026-12-28 22:30,2026-12-29,10:00,BKN@POR,Brooklyn Nets,Ben Saraf,Out,,G League - On Assignment,new
+2026-12-28 17:30,2026-12-28 22:30,2026-12-29,10:00,BKN@POR,Brooklyn Nets,Nolan Traore,Out,,Injury/Illness - Right Hamstring Strain,new
+2026-12-28 17:45,2026-12-28 22:45,2026-12-29,08:00,MIA@DAL,Dallas Mavericks,Jett Howard,Out,,Injury/Illness - Right Knee Sprain,new
+2026-12-28 17:45,2026-12-28 22:45,2026-12-29,08:00,MIA@DAL,Dallas Mavericks,Kyrie Irving,Out,,Injury/Illness - Left Knee Injury Management,new
+2026-12-28 17:45,2026-12-28 22:45,2026-12-29,08:00,MIA@DAL,Dallas Mavericks,Tobi Lawal,Out,,Injury/Illness - Right Ankle Impingement,new
+2026-12-28 17:45,2026-12-28 22:45,2026-12-29,08:00,MIA@DAL,Dallas Mavericks,Dereck Lively II,Out,,Injury/Illness - Right Foot Surgery,new
+2026-12-28 17:45,2026-12-28 22:45,2026-12-29,08:00,MIA@DAL,Dallas Mavericks,Caleb Martin,Available,,Injury/Illness - Right Thumb Splint,new
+2026-12-28 17:45,2026-12-28 22:45,2026-12-29,08:00,MIA@DAL,Dallas Mavericks,P.J. Washington,Out,,Injury/Illness - Left Fourth Finger Sprain,new
+2026-12-28 18:00,2026-12-28 23:00,2026-12-28,07:30,NOP@TOR,Toronto Raptors,Jamison Battle,Probable,Questionable,Injury/Illness - Left Ankle Sprain,status
+2026-12-28 18:00,2026-12-28 23:00,2026-12-28,07:30,NOP@TOR,Toronto Raptors,Nate Bittle,Available,Probable,Injury/Illness - Right Shin / Tibia Inflammation,status
+2026-12-28 18:00,2026-12-28 23:00,2026-12-29,08:00,SAS@MEM,San Antonio Spurs,De'Aaron Fox,Out,,Injury/Illness - Right Hamstring Strain,new
+2026-12-28 18:00,2026-12-28 23:00,2026-12-29,08:00,SAS@MEM,San Antonio Spurs,Keldon Johnson,Out,,Injury/Illness - Right Hamstring Strain,new
+2026-12-28 18:00,2026-12-28 23:00,2026-12-29,08:00,SAS@MEM,San Antonio Spurs,Jordan McLaughlin,Questionable,,Injury/Illness - Illness,new
+2026-12-28 18:00,2026-12-28 23:00,2026-12-29,08:00,SAS@MEM,San Antonio Spurs,Jayden Quaintance,Out,,Injury/Illness - Right Knee Surgery,new
+2026-12-28 18:00,2026-12-28 23:00,2026-12-29,08:00,SAS@MEM,San Antonio Spurs,Victor Wembanyama,Questionable,,Injury/Illness - Left Ankle Sprain,new
+2026-12-28 18:15,2026-12-28 23:15,2026-12-28,07:30,NOP@TOR,Toronto Raptors,Jamison Battle,Available,Probable,Injury/Illness - Left Ankle Sprain,status
+2026-12-28 18:15,2026-12-28 23:15,2026-12-29,08:00,MIL@OKC,Oklahoma City Thunder,Chet Holmgren,Out,,Injury/Illness - Right Knee/ Injury Recovery,new
+2026-12-28 18:15,2026-12-28 23:15,2026-12-29,08:00,MIL@OKC,Oklahoma City Thunder,Ajay Mitchell,Out,,Injury/Illness - Left Knee/ Torn ACL- MCL,new
+2026-12-28 18:15,2026-12-28 23:15,2026-12-29,08:00,MIL@OKC,Oklahoma City Thunder,Thomas Sorber,Out,,Injury/Illness - Right Knee Surgery,new
+2026-12-28 18:15,2026-12-28 23:15,2026-12-29,08:00,MIL@OKC,Oklahoma City Thunder,Cason Wallace,Out,,Injury/Illness - Left Shoulder Surgery,new
+2026-12-28 18:15,2026-12-28 23:15,2026-12-29,08:00,MIL@OKC,Oklahoma City Thunder,Jalen Williams,Out,,Injury/Illness - Left Ankle Surgery,new
+2026-12-28 18:15,2026-12-28 23:15,2026-12-29,08:00,MIL@OKC,Oklahoma City Thunder,Jaylin Williams,Out,,Injury/Illness - Illness/ Reconditioning,new
+2026-12-28 18:15,2026-12-28 23:15,2026-12-29,08:00,SAS@MEM,Memphis Grizzlies,GG Jackson,Out,,Injury/Illness - Left 5th Metatarsal Fracture,new
+2026-12-28 18:15,2026-12-28 23:15,2026-12-29,08:00,SAS@MEM,Memphis Grizzlies,Ty Jerome,Out,,Injury/Illness - Right Hamstring Strain,new
+2026-12-28 18:15,2026-12-28 23:15,2026-12-29,08:00,SAS@MEM,Memphis Grizzlies,Karim Lopez,Out,,Injury/Illness - Right Hamstring Strain,new
+2026-12-28 18:15,2026-12-28 23:15,2026-12-29,08:00,SAS@MEM,Memphis Grizzlies,Kris Murray,Questionable,,Injury/Illness - Low Back Soreness,new
+2026-12-28 18:15,2026-12-28 23:15,2026-12-29,08:00,SAS@MEM,Memphis Grizzlies,Quinten Post,Out,,Injury/Illness - Left Ankle Sprain,new
+2026-12-28 18:15,2026-12-28 23:15,2026-12-29,08:00,SAS@MEM,Memphis Grizzlies,Richie Saunders,Out,,Injury/Illness - Right Knee Surgery,new
+2026-12-28 19:45,2026-12-29 00:45,2026-12-29,10:00,PHI@SAC,Sacramento Kings,Leaky Black,Out,,Injury/Illness - Left Plantar Fasciitis,new
+2026-12-28 19:45,2026-12-29 00:45,2026-12-29,10:00,PHI@SAC,Sacramento Kings,Jonathan Mogbo,Out,,G League - Two-Way,new
+2026-12-28 19:45,2026-12-29 00:45,2026-12-29,10:00,PHI@SAC,Sacramento Kings,Keegan Murray,Out,,Injury/Illness - Left Ankle Injury Management,new
+2026-12-28 19:45,2026-12-29 00:45,2026-12-29,10:00,PHI@SAC,Sacramento Kings,Sean Pedulla,Out,,G League - Two-Way,new
+2026-12-28 19:45,2026-12-29 00:45,2026-12-29,10:00,PHI@SAC,Sacramento Kings,Ben Simmons,Out,,Injury/Illness - Right Achilles Tendon Repair / Surgery,new
+2026-12-28 20:00,2026-12-29 01:00,2026-12-28,09:00,GSW@PHX,Phoenix Suns,Duop Reath,Out,,G League - Two-Way,new
+2026-12-28 20:00,2026-12-29 01:00,2026-12-28,09:00,GSW@PHX,Phoenix Suns,Drew Timme,Out,,G League - Two-Way,new
+2026-12-28 20:00,2026-12-29 01:00,2026-12-29,10:00,BKN@POR,Portland Trail Blazers,Donovan Clingan,Questionable,,Injury/Illness - Right Ankle Sprain,new
+2026-12-28 20:00,2026-12-29 01:00,2026-12-29,10:00,BKN@POR,Portland Trail Blazers,Vit Krejci,Out,,Injury/Illness - Left Ankle Fracture,new
+2026-12-28 20:00,2026-12-29 01:00,2026-12-29,10:00,BKN@POR,Portland Trail Blazers,Damian Lillard,Questionable,,Injury/Illness - Right Calf Injury Management,new
+2026-12-28 20:00,2026-12-29 01:00,2026-12-29,10:00,BKN@POR,Portland Trail Blazers,Shaedon Sharpe,Out,,Injury/Illness - Right Meniscus Surgery,new
+2026-12-28 20:00,2026-12-29 01:00,2026-12-29,10:00,BKN@POR,Portland Trail Blazers,John Tonje,Questionable,,G League - Two-Way,new
+2026-12-28 20:00,2026-12-29 01:00,2026-12-29,10:00,BKN@POR,Portland Trail Blazers,Hansen Yang,Questionable,,G League - On Assignment,new
+2026-12-28 20:00,2026-12-29 01:00,2026-12-29,10:00,BKN@POR,Portland Trail Blazers,Chris Youngblood,Out,,G League - Two-Way,new
+2026-12-28 20:00,2026-12-29 01:00,2026-12-29,10:00,PHI@SAC,Philadelphia 76ers,Joel Embiid,Questionable,,Injury/Illness - Left Ankle Sprain/Bone Bruise Injury Management,new
+2026-12-28 20:00,2026-12-29 01:00,2026-12-29,10:00,PHI@SAC,Philadelphia 76ers,Ariel Hukporti,Out,,Injury/Illness - Right Achilles Tendon Rupture / Tear,new
+2026-12-28 20:00,2026-12-29 01:00,2026-12-29,10:00,PHI@SAC,Philadelphia 76ers,LeBron James,Questionable,,Injury/Illness - Low Back/Sciatica Management,new
+2026-12-28 20:00,2026-12-29 01:00,2026-12-29,10:30,HOU@LAL,Houston Rockets,Quadir Copeland,Out,,G League - Two-Way,new
+2026-12-28 20:00,2026-12-29 01:00,2026-12-29,10:30,HOU@LAL,Houston Rockets,Julian Phillips,Out,,G League - Two-Way,new
+2026-12-28 20:00,2026-12-29 01:00,2026-12-29,10:30,HOU@LAL,Houston Rockets,Bruce Thornton,Out,,G League - On Assignment,new
+2026-12-28 20:00,2026-12-29 01:00,2026-12-29,10:30,HOU@LAL,Los Angeles Lakers,Cameron Carr,Out,,Injury/Illness - Right Hip Contusion,new
+2026-12-28 20:00,2026-12-29 01:00,2026-12-29,10:30,HOU@LAL,Los Angeles Lakers,Luka Doncic,Questionable,,Injury/Illness - Right Quadriceps Contusion,new
+2026-12-28 20:00,2026-12-29 01:00,2026-12-29,10:30,HOU@LAL,Los Angeles Lakers,Quentin Grimes,Available,,Injury/Illness - Right Finger Splint,new
+2026-12-28 20:00,2026-12-29 01:00,2026-12-29,10:30,HOU@LAL,Los Angeles Lakers,Adou Thiero,Available,,Injury/Illness - Face Mask,new
+2026-12-28 20:45,2026-12-29 01:45,2026-12-28,10:30,MIN@DEN,Denver Nuggets,Rui Hachimura,Out,Doubtful,Injury/Illness - Illness,status
