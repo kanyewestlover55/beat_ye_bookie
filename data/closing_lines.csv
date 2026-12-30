@@ -10669,3 +10669,111 @@ captured_utc,minutes_to_tip,event_id,commence_utc,away,home,book,market,selectio
 2026-12-29T00:35:34Z,184.4,0089ab0a60332be8537d525b8b1f2d65,2026-12-29T03:40:00Z,Minnesota Timberwolves,Denver Nuggets,betus,spreads,Minnesota Timberwolves,6.5,1.91
 2026-12-29T00:35:34Z,184.4,0089ab0a60332be8537d525b8b1f2d65,2026-12-29T03:40:00Z,Minnesota Timberwolves,Denver Nuggets,betus,totals,Over,229.5,1.91
 2026-12-29T00:35:34Z,184.4,0089ab0a60332be8537d525b8b1f2d65,2026-12-29T03:40:00Z,Minnesota Timberwolves,Denver Nuggets,betus,totals,Under,229.5,1.91
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,fanduel,spreads,Brooklyn Nets,9.5,1.91
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,fanduel,spreads,Portland Trail Blazers,-9.5,1.91
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,fanduel,totals,Over,223.5,1.93
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,fanduel,totals,Under,223.5,1.89
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,lowvig,spreads,Brooklyn Nets,9.5,1.99
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,lowvig,spreads,Portland Trail Blazers,-9.5,1.9
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,lowvig,totals,Over,223.5,1.98
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,lowvig,totals,Under,223.5,1.88
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,betonlineag,spreads,Brooklyn Nets,9.5,1.95
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,betonlineag,spreads,Portland Trail Blazers,-9.5,1.87
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,betonlineag,totals,Over,223.5,1.95
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,betonlineag,totals,Under,223.5,1.87
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,draftkings,spreads,Brooklyn Nets,9.5,1.92
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,draftkings,spreads,Portland Trail Blazers,-9.5,1.9
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,draftkings,totals,Over,223.5,1.93
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,draftkings,totals,Under,223.5,1.88
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,betmgm,spreads,Brooklyn Nets,9.5,1.93
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,betmgm,spreads,Portland Trail Blazers,-9.5,1.91
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,betmgm,totals,Over,223.5,1.95
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,betmgm,totals,Under,223.5,1.89
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,betrivers,spreads,Brooklyn Nets,9.5,1.85
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,betrivers,spreads,Portland Trail Blazers,-9.5,1.93
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,betrivers,totals,Over,222.5,1.88
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,betrivers,totals,Under,222.5,1.91
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,betus,spreads,Brooklyn Nets,9.5,1.95
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,betus,spreads,Portland Trail Blazers,-9.5,1.87
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,betus,totals,Over,223.0,1.91
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,betus,totals,Under,223.0,1.91
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,bovada,spreads,Brooklyn Nets,9.5,1.91
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,bovada,spreads,Portland Trail Blazers,-9.5,1.91
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,bovada,totals,Over,223.0,1.91
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,bovada,totals,Under,223.0,1.91
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,mybookieag,spreads,Brooklyn Nets,9.5,1.91
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,mybookieag,spreads,Portland Trail Blazers,-9.5,1.91
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,mybookieag,totals,Over,223.0,1.91
+2026-12-30T02:47:05Z,22.9,aac71b496263ce2637259cbac589d7bd,2026-12-30T03:10:00Z,Brooklyn Nets,Portland Trail Blazers,mybookieag,totals,Under,223.0,1.91
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,draftkings,spreads,Philadelphia 76ers,-10.5,1.87
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,draftkings,spreads,Sacramento Kings,10.5,1.95
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,draftkings,totals,Over,227.5,1.87
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,draftkings,totals,Under,227.5,1.95
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,lowvig,spreads,Philadelphia 76ers,-11.0,1.94
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,lowvig,spreads,Sacramento Kings,11.0,1.94
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,lowvig,totals,Over,228.0,1.93
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,lowvig,totals,Under,228.0,1.93
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,betus,spreads,Philadelphia 76ers,-11.0,1.91
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,betus,spreads,Sacramento Kings,11.0,1.91
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,betus,totals,Over,228.5,1.91
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,betus,totals,Under,228.5,1.91
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,betonlineag,spreads,Philadelphia 76ers,-11.0,1.91
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,betonlineag,spreads,Sacramento Kings,11.0,1.91
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,betonlineag,totals,Over,228.0,1.91
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,betonlineag,totals,Under,228.0,1.91
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,fanduel,spreads,Philadelphia 76ers,-10.5,1.87
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,fanduel,spreads,Sacramento Kings,10.5,1.95
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,fanduel,totals,Over,229.5,1.95
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,fanduel,totals,Under,229.5,1.87
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,mybookieag,spreads,Philadelphia 76ers,-11.0,1.91
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,mybookieag,spreads,Sacramento Kings,11.0,1.91
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,mybookieag,totals,Over,229.0,1.91
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,mybookieag,totals,Under,229.0,1.91
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,betmgm,spreads,Philadelphia 76ers,-10.5,1.89
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,betmgm,spreads,Sacramento Kings,10.5,1.95
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,betmgm,totals,Over,228.5,1.91
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,betmgm,totals,Under,228.5,1.93
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,bovada,spreads,Philadelphia 76ers,-11.0,1.95
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,bovada,spreads,Sacramento Kings,11.0,1.87
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,bovada,totals,Over,229.0,1.91
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,bovada,totals,Under,229.0,1.91
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,betrivers,spreads,Philadelphia 76ers,-10.5,1.94
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,betrivers,spreads,Sacramento Kings,10.5,1.85
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,betrivers,totals,Over,228.5,1.88
+2026-12-30T02:47:05Z,22.9,c8bd3a929fd86a39fe412323fdc811af,2026-12-30T03:10:00Z,Philadelphia 76ers,Sacramento Kings,betrivers,totals,Under,228.5,1.93
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,fanduel,spreads,Houston Rockets,-1.5,1.96
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,fanduel,spreads,Los Angeles Lakers,1.5,1.85
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,fanduel,totals,Over,225.5,1.88
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,fanduel,totals,Under,225.5,1.94
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,betrivers,spreads,Houston Rockets,0.5,1.85
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,betrivers,spreads,Los Angeles Lakers,-0.5,1.95
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,betrivers,totals,Over,226.5,1.93
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,betrivers,totals,Under,226.5,1.88
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,draftkings,spreads,Houston Rockets,-1.5,1.96
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,draftkings,spreads,Los Angeles Lakers,1.5,1.86
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,draftkings,totals,Over,225.5,1.89
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,draftkings,totals,Under,225.5,1.93
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,betmgm,spreads,Houston Rockets,-1.5,1.95
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,betmgm,spreads,Los Angeles Lakers,1.5,1.89
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,betmgm,totals,Over,226.5,1.93
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,betmgm,totals,Under,226.5,1.91
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,betonlineag,spreads,Houston Rockets,-1.0,1.91
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,betonlineag,spreads,Los Angeles Lakers,1.0,1.91
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,betonlineag,totals,Over,226.0,1.91
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,betonlineag,totals,Under,226.0,1.91
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,lowvig,spreads,Houston Rockets,-1.0,1.94
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,lowvig,spreads,Los Angeles Lakers,1.0,1.94
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,lowvig,totals,Over,226.0,1.93
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,lowvig,totals,Under,226.0,1.93
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,bovada,spreads,Houston Rockets,-1.0,1.91
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,bovada,spreads,Los Angeles Lakers,1.0,1.91
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,bovada,totals,Over,226.5,1.91
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,bovada,totals,Under,226.5,1.91
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,betus,spreads,Houston Rockets,-1.0,1.91
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,betus,spreads,Los Angeles Lakers,1.0,1.91
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,betus,totals,Over,226.0,1.91
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,betus,totals,Under,226.0,1.91
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,mybookieag,spreads,Houston Rockets,-1.0,1.91
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,mybookieag,spreads,Los Angeles Lakers,1.0,1.91
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,mybookieag,totals,Over,226.5,1.91
+2026-12-30T02:47:05Z,52.9,d71e6cdb6fb61191229763c7fbf314cb,2026-12-30T03:40:00Z,Houston Rockets,Los Angeles Lakers,mybookieag,totals,Under,226.5,1.91
