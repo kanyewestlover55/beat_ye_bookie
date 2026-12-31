@@ -6446,3 +6446,22 @@ report_et,report_utc,game_date,game_time_et,matchup,team,player,status,prev_stat
 2026-12-30 18:15,2026-12-30 23:15,2026-12-31,08:00,MIA@OKC,Oklahoma City Thunder,Thomas Sorber,Out,,Injury/Illness - Right Knee Surgery,new
 2026-12-30 18:15,2026-12-30 23:15,2026-12-31,08:00,MIA@OKC,Oklahoma City Thunder,Cason Wallace,Out,,Injury/Illness - Left Shoulder Surgery,new
 2026-12-30 18:15,2026-12-30 23:15,2026-12-31,08:00,MIA@OKC,Oklahoma City Thunder,Jalen Williams,Out,,Injury/Illness - Left Ankle Surgery,new
+2026-12-30 18:30,2026-12-30 23:30,2026-12-30,07:00,NOP@DET,Detroit Pistons,Jalen Duren,Available,Questionable,Injury/Illness - Right Hamstring Injury Management,status
+2026-12-30 18:30,2026-12-30 23:30,2026-12-30,07:00,NOP@DET,Detroit Pistons,Tolu Smith,Available,Questionable,Injury/Illness - Right Knee Sprain,status
+2026-12-30 18:45,2026-12-30 23:45,2026-12-30,10:00,HOU@GSW,Golden State Warriors,Gary Payton II,Out,Questionable,Injury/Illness - Left Knee Effusion / Swelling,status
+2026-12-30 19:45,2026-12-31 00:45,2026-12-31,06:00,BKN@SAC,Sacramento Kings,Leaky Black,Out,,Injury/Illness - Left Plantar Fasciitis,new
+2026-12-30 19:45,2026-12-31 00:45,2026-12-31,06:00,BKN@SAC,Sacramento Kings,De'Andre Hunter,Questionable,,Injury/Illness - Right Hip Soreness / Tightness,new
+2026-12-30 19:45,2026-12-31 00:45,2026-12-31,06:00,BKN@SAC,Sacramento Kings,Jonathan Mogbo,Out,,G League - Two-Way,new
+2026-12-30 19:45,2026-12-31 00:45,2026-12-31,06:00,BKN@SAC,Sacramento Kings,Keegan Murray,Questionable,,Injury/Illness - Left Ankle Injury Management,new
+2026-12-30 19:45,2026-12-31 00:45,2026-12-31,06:00,BKN@SAC,Sacramento Kings,Sean Pedulla,Out,,G League - Two-Way,new
+2026-12-30 19:45,2026-12-31 00:45,2026-12-31,06:00,BKN@SAC,Sacramento Kings,Ben Simmons,Out,,Injury/Illness - Right Achilles Tendon Repair / Surgery,new
+2026-12-30 19:45,2026-12-31 00:45,2026-12-31,06:00,BKN@SAC,Sacramento Kings,Gabe Vincent,Out,,Injury/Illness - Right MCL Sprain,new
+2026-12-30 20:00,2026-12-31 01:00,2026-12-30,09:00,NYK@UTA,Utah Jazz,Jaxson Hayes,Out,Questionable,Injury/Illness - Left Knee Tendinitis,status
+2026-12-30 20:00,2026-12-31 01:00,2026-12-30,09:00,PHI@PHX,Phoenix Suns,Duop Reath,Out,,G League - Two-Way,new
+2026-12-30 20:15,2026-12-31 01:15,2026-12-30,10:00,HOU@GSW,Golden State Warriors,Will Richard,Available,Questionable,Injury/Illness - Left Low Back Soreness,status
+2026-12-30 20:30,2026-12-31 01:30,2026-12-31,06:00,BKN@SAC,Brooklyn Nets,Chaney Johnson,Out,,G League - Two-Way,new
+2026-12-30 20:30,2026-12-31 01:30,2026-12-31,06:00,BKN@SAC,Brooklyn Nets,Drake Powell,Out,,G League - On Assignment,new
+2026-12-30 20:30,2026-12-31 01:30,2026-12-31,06:00,BKN@SAC,Brooklyn Nets,Ben Saraf,Out,,G League - On Assignment,new
+2026-12-30 20:30,2026-12-31 01:30,2026-12-31,06:00,BKN@SAC,Brooklyn Nets,Nolan Traore,Out,,Injury/Illness - Right Hamstring Strain,new
+2026-12-30 20:45,2026-12-31 01:45,2026-12-30,10:00,HOU@GSW,Houston Rockets,Tari Eason,Out,Questionable,Injury/Illness - Left IT Band Tightness,status
+2026-12-30 21:30,2026-12-31 02:30,2026-12-30,10:00,HOU@GSW,Houston Rockets,Alperen Sengun,Available,Questionable,Injury/Illness - Right Hand Sprain,status
