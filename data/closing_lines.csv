@@ -10813,3 +10813,183 @@ captured_utc,minutes_to_tip,event_id,commence_utc,away,home,book,market,selectio
 2026-12-31T02:27:29Z,42.5,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Houston Rockets,Golden State Warriors,betus,spreads,Houston Rockets,-4.5,1.91
 2026-12-31T02:27:29Z,42.5,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Houston Rockets,Golden State Warriors,betus,totals,Over,220.5,1.91
 2026-12-31T02:27:29Z,42.5,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Houston Rockets,Golden State Warriors,betus,totals,Under,220.5,1.91
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,fanduel,spreads,San Antonio Spurs,-11.5,1.85
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,fanduel,spreads,Washington Wizards,11.5,1.96
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,fanduel,totals,Over,216.5,1.89
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,fanduel,totals,Under,216.5,1.93
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,draftkings,spreads,San Antonio Spurs,-12.5,1.96
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,draftkings,spreads,Washington Wizards,12.5,1.85
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,draftkings,totals,Over,216.5,1.91
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,draftkings,totals,Under,216.5,1.91
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,betonlineag,spreads,San Antonio Spurs,-12.0,1.91
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,betonlineag,spreads,Washington Wizards,12.0,1.91
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,betonlineag,totals,Over,216.5,1.87
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,betonlineag,totals,Under,216.5,1.95
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,betmgm,spreads,San Antonio Spurs,-11.5,1.85
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,betmgm,spreads,Washington Wizards,11.5,1.98
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,betmgm,totals,Over,216.5,1.89
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,betmgm,totals,Under,216.5,1.95
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,lowvig,spreads,San Antonio Spurs,-12.0,1.94
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,lowvig,spreads,Washington Wizards,12.0,1.94
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,lowvig,totals,Over,216.5,1.88
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,lowvig,totals,Under,216.5,1.98
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,bovada,spreads,San Antonio Spurs,-12.0,1.91
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,bovada,spreads,Washington Wizards,12.0,1.91
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,bovada,totals,Over,217.5,1.91
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,bovada,totals,Under,217.5,1.91
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,mybookieag,spreads,San Antonio Spurs,-12.0,1.91
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,mybookieag,spreads,Washington Wizards,12.0,1.91
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,mybookieag,totals,Over,216.0,1.91
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,mybookieag,totals,Under,216.0,1.91
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,betrivers,spreads,San Antonio Spurs,-11.5,1.88
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,betrivers,spreads,Washington Wizards,11.5,1.91
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,betrivers,totals,Over,216.5,1.88
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,betrivers,totals,Under,216.5,1.92
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,betus,spreads,San Antonio Spurs,-12.0,1.91
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,betus,spreads,Washington Wizards,12.0,1.91
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,betus,totals,Over,216.5,1.87
+2027-01-01T22:07:09Z,2.8,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs,Washington Wizards,betus,totals,Under,216.5,1.95
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,fanduel,spreads,Detroit Pistons,-6.5,1.89
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,fanduel,spreads,Orlando Magic,6.5,1.93
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,fanduel,totals,Over,211.5,1.89
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,fanduel,totals,Under,211.5,1.93
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,mybookieag,spreads,Detroit Pistons,-6.5,1.91
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,mybookieag,spreads,Orlando Magic,6.5,1.91
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,mybookieag,totals,Over,212.5,1.91
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,mybookieag,totals,Under,212.5,1.91
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,draftkings,spreads,Detroit Pistons,-6.5,1.89
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,draftkings,spreads,Orlando Magic,6.5,1.93
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,draftkings,totals,Over,213.5,1.93
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,draftkings,totals,Under,213.5,1.88
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,betrivers,spreads,Detroit Pistons,-5.5,1.83
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,betrivers,spreads,Orlando Magic,5.5,1.96
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,betrivers,totals,Over,213.5,1.93
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,betrivers,totals,Under,213.5,1.87
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,betmgm,spreads,Detroit Pistons,-6.5,1.89
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,betmgm,spreads,Orlando Magic,6.5,1.93
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,betmgm,totals,Over,212.5,1.91
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,betmgm,totals,Under,212.5,1.93
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,betonlineag,spreads,Detroit Pistons,-6.5,1.88
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,betonlineag,spreads,Orlando Magic,6.5,1.94
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,betonlineag,totals,Over,212.0,1.88
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,betonlineag,totals,Under,212.0,1.93
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,lowvig,spreads,Detroit Pistons,-6.5,1.91
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,lowvig,spreads,Orlando Magic,6.5,1.98
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,lowvig,totals,Over,212.0,1.91
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,lowvig,totals,Under,212.0,1.96
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,bovada,spreads,Detroit Pistons,-6.5,1.87
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,bovada,spreads,Orlando Magic,6.5,1.95
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,bovada,totals,Over,212.5,1.91
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,bovada,totals,Under,212.5,1.91
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,betus,spreads,Detroit Pistons,-6.5,1.91
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,betus,spreads,Orlando Magic,6.5,1.91
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,betus,totals,Over,212.5,1.91
+2027-01-01T22:07:09Z,152.8,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic,Detroit Pistons,betus,totals,Under,212.5,1.91
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,fanduel,spreads,Los Angeles Clippers,9.5,1.95
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,fanduel,spreads,Toronto Raptors,-9.5,1.87
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,fanduel,totals,Over,218.5,1.93
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,fanduel,totals,Under,218.5,1.89
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,draftkings,spreads,Los Angeles Clippers,9.5,1.93
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,draftkings,spreads,Toronto Raptors,-9.5,1.89
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,draftkings,totals,Over,217.5,1.88
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,draftkings,totals,Under,217.5,1.94
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,betmgm,spreads,Los Angeles Clippers,9.5,1.93
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,betmgm,spreads,Toronto Raptors,-9.5,1.91
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,betmgm,totals,Over,218.5,1.95
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,betmgm,totals,Under,218.5,1.89
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,betonlineag,spreads,Los Angeles Clippers,9.5,1.93
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,betonlineag,spreads,Toronto Raptors,-9.5,1.88
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,betonlineag,totals,Over,218.0,1.91
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,betonlineag,totals,Under,218.0,1.91
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,lowvig,spreads,Los Angeles Clippers,9.5,1.97
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,lowvig,spreads,Toronto Raptors,-9.5,1.92
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,lowvig,totals,Over,218.0,1.93
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,lowvig,totals,Under,218.0,1.93
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,bovada,spreads,Los Angeles Clippers,9.5,1.91
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,bovada,spreads,Toronto Raptors,-9.5,1.91
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,bovada,totals,Over,218.0,1.91
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,bovada,totals,Under,218.0,1.91
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,mybookieag,spreads,Los Angeles Clippers,9.5,1.91
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,mybookieag,spreads,Toronto Raptors,-9.5,1.91
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,mybookieag,totals,Over,218.0,1.91
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,mybookieag,totals,Under,218.0,1.91
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,betrivers,spreads,Los Angeles Clippers,10.5,1.87
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,betrivers,spreads,Toronto Raptors,-10.5,1.93
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,betrivers,totals,Over,219.5,1.93
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,betrivers,totals,Under,219.5,1.87
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,betus,spreads,Los Angeles Clippers,9.5,1.91
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,betus,spreads,Toronto Raptors,-9.5,1.91
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,betus,totals,Over,218.0,1.91
+2027-01-01T22:07:09Z,152.8,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers,Toronto Raptors,betus,totals,Under,218.0,1.91
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,fanduel,spreads,Milwaukee Bucks,11.5,1.95
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,fanduel,spreads,Philadelphia 76ers,-11.5,1.87
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,fanduel,totals,Over,229.5,1.88
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,fanduel,totals,Under,229.5,1.94
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,mybookieag,spreads,Milwaukee Bucks,11.5,1.91
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,mybookieag,spreads,Philadelphia 76ers,-11.5,1.91
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,mybookieag,totals,Over,229.5,1.91
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,mybookieag,totals,Under,229.5,1.91
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,draftkings,spreads,Milwaukee Bucks,11.5,1.91
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,draftkings,spreads,Philadelphia 76ers,-11.5,1.91
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,draftkings,totals,Over,229.5,1.89
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,draftkings,totals,Under,229.5,1.93
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,betonlineag,spreads,Milwaukee Bucks,11.5,1.89
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,betonlineag,spreads,Philadelphia 76ers,-11.5,1.93
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,betonlineag,totals,Over,229.5,1.87
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,betonlineag,totals,Under,229.5,1.95
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,lowvig,spreads,Milwaukee Bucks,11.5,1.93
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,lowvig,spreads,Philadelphia 76ers,-11.5,1.96
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,lowvig,totals,Over,229.5,1.88
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,lowvig,totals,Under,229.5,1.98
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,betmgm,spreads,Milwaukee Bucks,11.5,1.95
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,betmgm,spreads,Philadelphia 76ers,-11.5,1.89
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,betmgm,totals,Over,229.5,1.91
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,betmgm,totals,Under,229.5,1.93
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,bovada,spreads,Milwaukee Bucks,11.5,1.91
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,bovada,spreads,Philadelphia 76ers,-11.5,1.91
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,bovada,totals,Over,229.5,1.91
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,bovada,totals,Under,229.5,1.91
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,betrivers,spreads,Milwaukee Bucks,11.5,1.91
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,betrivers,spreads,Philadelphia 76ers,-11.5,1.89
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,betrivers,totals,Over,229.5,1.88
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,betrivers,totals,Under,229.5,1.92
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,betus,spreads,Milwaukee Bucks,12.0,1.87
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,betus,spreads,Philadelphia 76ers,-12.0,1.95
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,betus,totals,Over,229.5,1.91
+2027-01-01T22:07:09Z,182.8,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers,Milwaukee Bucks,betus,totals,Under,229.5,1.91
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,fanduel,spreads,Dallas Mavericks,13.5,1.88
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,fanduel,spreads,Houston Rockets,-13.5,1.94
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,fanduel,totals,Over,219.5,1.91
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,fanduel,totals,Under,219.5,1.91
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,draftkings,spreads,Dallas Mavericks,13.5,1.89
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,draftkings,spreads,Houston Rockets,-13.5,1.93
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,draftkings,totals,Over,219.5,1.91
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,draftkings,totals,Under,219.5,1.91
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,betrivers,spreads,Dallas Mavericks,13.5,1.87
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,betrivers,spreads,Houston Rockets,-13.5,1.93
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,betrivers,totals,Over,220.5,1.92
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,betrivers,totals,Under,220.5,1.88
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,betmgm,spreads,Dallas Mavericks,13.5,1.89
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,betmgm,spreads,Houston Rockets,-13.5,1.95
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,betmgm,totals,Over,219.5,1.91
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,betmgm,totals,Under,219.5,1.93
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,lowvig,spreads,Dallas Mavericks,13.5,1.91
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,lowvig,spreads,Houston Rockets,-13.5,1.98
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,lowvig,totals,Over,219.5,1.93
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,lowvig,totals,Under,219.5,1.93
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,betonlineag,spreads,Dallas Mavericks,13.5,1.88
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,betonlineag,spreads,Houston Rockets,-13.5,1.94
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,betonlineag,totals,Over,219.5,1.91
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,betonlineag,totals,Under,219.5,1.91
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,mybookieag,spreads,Dallas Mavericks,13.5,1.91
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,mybookieag,spreads,Houston Rockets,-13.5,1.91
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,mybookieag,totals,Over,219.5,1.91
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,mybookieag,totals,Under,219.5,1.91
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,bovada,spreads,Dallas Mavericks,13.5,1.91
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,bovada,spreads,Houston Rockets,-13.5,1.91
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,bovada,totals,Over,219.5,1.91
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,bovada,totals,Under,219.5,1.91
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,betus,spreads,Dallas Mavericks,13.5,1.91
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,betus,spreads,Houston Rockets,-13.5,1.91
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,betus,totals,Over,219.5,1.91
+2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,betus,totals,Under,219.5,1.91
