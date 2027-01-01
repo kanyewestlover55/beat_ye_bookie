@@ -6554,3 +6554,97 @@ report_et,report_utc,game_date,game_time_et,matchup,team,player,status,prev_stat
 2027-01-01 10:00,2027-01-01 15:00,2027-01-01,05:00,SAS@WAS,Washington Wizards,Moses Moody,Out,,Trade Pending,new
 2027-01-01 10:00,2027-01-01 15:00,2027-01-01,05:00,SAS@WAS,Washington Wizards,Kristaps Porzingis,Out,,Trade Pending,new
 2027-01-01 10:00,2027-01-01 15:00,2027-01-01,05:00,SAS@WAS,Washington Wizards,Anthony Davis,Removed,Out,Not With Team,removed
+2027-01-01 12:15,2027-01-01 17:15,2027-01-01,05:00,SAS@WAS,San Antonio Spurs,Stephon Castle,Out,,Rest,new
+2027-01-01 12:15,2027-01-01 17:15,2027-01-01,05:00,SAS@WAS,San Antonio Spurs,Julian Champagnie,Out,,Rest,new
+2027-01-01 12:15,2027-01-01 17:15,2027-01-01,05:00,SAS@WAS,San Antonio Spurs,De'Aaron Fox,Out,,Injury/Illness - Right Hamstring Strain,new
+2027-01-01 12:15,2027-01-01 17:15,2027-01-01,05:00,SAS@WAS,San Antonio Spurs,Keldon Johnson,Out,,Injury/Illness - Right Hamstring Strain,new
+2027-01-01 12:15,2027-01-01 17:15,2027-01-01,05:00,SAS@WAS,San Antonio Spurs,Jayden Quaintance,Out,,Injury/Illness - Right Knee Surgery,new
+2027-01-01 12:30,2027-01-01 17:30,2027-01-01,08:30,DAL@HOU,Houston Rockets,Quadir Copeland,Out,,G League - Two-Way,new
+2027-01-01 12:30,2027-01-01 17:30,2027-01-01,08:30,DAL@HOU,Houston Rockets,Marcus Smart,Questionable,,Injury/Illness - Illness,new
+2027-01-01 12:45,2027-01-01 17:45,2027-01-01,07:30,LAC@TOR,Toronto Raptors,Tyreke Key,Out,,G League - Two-Way,new
+2027-01-01 12:45,2027-01-01 17:45,2027-01-01,07:30,ORL@DET,Orlando Magic,Paolo Banchero,Out,,Injury/Illness - Right High Ankle Sprain,new
+2027-01-01 12:45,2027-01-01 17:45,2027-01-01,07:30,ORL@DET,Orlando Magic,Goga Bitadze,Out,,Injury/Illness - Left ruptured pectoral tendon,new
+2027-01-01 12:45,2027-01-01 17:45,2027-01-01,07:30,ORL@DET,Orlando Magic,Jonathan Isaac,Out,,Injury/Illness - Left Knee Injury Management,new
+2027-01-01 12:45,2027-01-01 17:45,2027-01-01,07:30,ORL@DET,Orlando Magic,Izaiyah Nelson,Out,,Injury/Illness - Left ankle injury recovery,new
+2027-01-01 12:45,2027-01-01 17:45,2027-01-01,07:30,ORL@DET,Orlando Magic,Noah Penda,Out,,Injury/Illness - Right partially torn hamstring,new
+2027-01-01 12:45,2027-01-01 17:45,2027-01-01,07:30,ORL@DET,Orlando Magic,Franz Wagner,Out,,Injury/Illness - Left Ankle Sprain,new
+2027-01-01 13:00,2027-01-01 18:00,2027-01-01,07:30,LAC@TOR,LA Clippers,Bradley Beal,Out,,Injury/Illness - Right Knee Injury Management,new
+2027-01-01 13:00,2027-01-01 18:00,2027-01-01,07:30,LAC@TOR,LA Clippers,Darius Garland,Out,,Injury/Illness - Left Ankle Injury Management,new
+2027-01-01 13:00,2027-01-01 18:00,2027-01-01,07:30,LAC@TOR,LA Clippers,Nick Martinelli,Out,,G League - Two-Way,new
+2027-01-01 13:00,2027-01-01 18:00,2027-01-01,07:30,LAC@TOR,LA Clippers,Baba Miller,Out,,Injury/Illness - Illness,new
+2027-01-01 13:00,2027-01-01 18:00,2027-01-01,07:30,LAC@TOR,LA Clippers,Jordan Miller,Out,,Injury/Illness - Left Rotator Cuff Surgery,new
+2027-01-01 13:00,2027-01-01 18:00,2027-01-01,07:30,ORL@DET,Detroit Pistons,Elijah Harkless,Out,Questionable,G League - Two-Way,status
+2027-01-01 13:15,2027-01-01 18:15,2027-01-01,09:30,BOS@UTA,Utah Jazz,Jonas Aidoo,Available,Questionable,G League - Two-Way,status
+2027-01-01 13:15,2027-01-01 18:15,2027-01-01,09:30,BOS@UTA,Utah Jazz,Chucky Hepburn,Available,Questionable,G League - Two-Way,status
+2027-01-01 14:00,2027-01-01 19:00,2027-01-01,08:00,PHI@MIL,Milwaukee Bucks,Jaime Jaquez Jr.,Out,,Injury/Illness - Left Ankle Synovitis,new
+2027-01-01 14:00,2027-01-01 19:00,2027-01-01,08:00,PHI@MIL,Milwaukee Bucks,Kam Jones,Out,,G League - Two-Way,new
+2027-01-01 14:00,2027-01-01 19:00,2027-01-01,08:00,PHI@MIL,Milwaukee Bucks,Kyle Kuzma,Out,,Injury/Illness - Right External Oblique Muscle Strain,new
+2027-01-01 14:00,2027-01-01 19:00,2027-01-01,08:00,PHI@MIL,Milwaukee Bucks,Ryan Rollins,Questionable,,Injury/Illness - Lumbar Spine Spasm,new
+2027-01-01 14:00,2027-01-01 19:00,2027-01-01,08:00,PHI@MIL,Milwaukee Bucks,Myles Turner,Out,,Injury/Illness - Right MCL Sprain,new
+2027-01-01 14:15,2027-01-01 19:15,2027-01-01,09:30,BOS@UTA,Boston Celtics,Devin Carter,Out,Doubtful,Injury/Illness - Right Wrist Sprain,status
+2027-01-01 14:15,2027-01-01 19:15,2027-01-01,09:30,BOS@UTA,Boston Celtics,Mitchell Robinson,Out,Questionable,Rest,status
+2027-01-01 14:15,2027-01-01 19:15,2027-01-01,09:30,BOS@UTA,Boston Celtics,Jayson Tatum,Out,Questionable,Rest,status
+2027-01-01 16:00,2027-01-01 21:00,2027-01-01,05:00,SAS@WAS,Washington Wizards,Will Riley,Out,Questionable,Injury/Illness - Migraine,status
+2027-01-01 16:00,2027-01-01 21:00,2027-01-01,05:00,SAS@WAS,Washington Wizards,Alex Sarr,Available,Questionable,Injury/Illness - Right Thumb Sprain,status
+2027-01-01 16:15,2027-01-01 21:15,2027-01-02,08:00,LAL@CHI,Chicago Bulls,Tobe Awaka,Out,,G League - Two-Way,new
+2027-01-01 16:15,2027-01-01 21:15,2027-01-02,08:00,LAL@CHI,Chicago Bulls,Josh Giddey,Questionable,,Injury/Illness - Right Low Back Spasms,new
+2027-01-01 16:15,2027-01-01 21:15,2027-01-02,08:00,LAL@CHI,Chicago Bulls,Jaylin Sellers,Out,,G League - Two-Way,new
+2027-01-01 16:15,2027-01-01 21:15,2027-01-02,08:00,LAL@CHI,Chicago Bulls,Jalen Smith,Out,,Injury/Illness - Left Calf Strain,new
+2027-01-01 16:15,2027-01-01 21:15,2027-01-02,08:00,LAL@CHI,Chicago Bulls,Dailyn Swain,Out,,G League - On Assignment,new
+2027-01-01 16:45,2027-01-01 21:45,2027-01-02,01:00,CLE@CHA,Cleveland Cavaliers,Jarrett Allen,Questionable,,Injury/Illness - Right Knee Injury Management,new
+2027-01-01 16:45,2027-01-01 21:45,2027-01-02,01:00,CLE@CHA,Cleveland Cavaliers,Zack Austin,Out,,G League - Two-Way,new
+2027-01-01 16:45,2027-01-01 21:45,2027-01-02,01:00,CLE@CHA,Cleveland Cavaliers,Norchad Omier,Out,,G League - Two-Way,new
+2027-01-01 16:45,2027-01-01 21:45,2027-01-02,01:00,CLE@CHA,Cleveland Cavaliers,Nae'Qwan Tomlin,Out,,Injury/Illness - Low Back Stress Reaction,new
+2027-01-01 16:45,2027-01-01 21:45,2027-01-02,01:00,CLE@CHA,Cleveland Cavaliers,Jaylon Tyson,Questionable,,Injury/Illness - Right Ankle Injury Management,new
+2027-01-01 16:45,2027-01-01 21:45,2027-01-02,01:00,CLE@CHA,Cleveland Cavaliers,Ernest Udeh Jr.,Out,,G League - Two-Way,new
+2027-01-01 17:00,2027-01-01 22:00,2027-01-02,01:00,CLE@CHA,Charlotte Hornets,Michael Ajayi,Out,,G League - Two-Way,new
+2027-01-01 17:00,2027-01-01 22:00,2027-01-02,01:00,CLE@CHA,Charlotte Hornets,PJ Hall,Out,,G League - Two-Way,new
+2027-01-01 17:00,2027-01-01 22:00,2027-01-02,01:00,CLE@CHA,Charlotte Hornets,Kon Knueppel,Out,,Injury/Illness - Left Hamstring Strain,new
+2027-01-01 17:00,2027-01-01 22:00,2027-01-02,01:00,CLE@CHA,Charlotte Hornets,Coby White,Out,,Injury/Illness - Left Groin Strain,new
+2027-01-01 17:00,2027-01-01 22:00,2027-01-02,07:00,MIN@IND,Minnesota Timberwolves,Joan Beringer,Out,,Injury/Illness - Left Knee Sprain,new
+2027-01-01 17:00,2027-01-01 22:00,2027-01-02,07:00,MIN@IND,Minnesota Timberwolves,Jaylen Clark,Out,,Injury/Illness - Right Hamstring Strain,new
+2027-01-01 17:00,2027-01-01 22:00,2027-01-02,07:00,MIN@IND,Minnesota Timberwolves,Anthony Edwards,Out,,Injury/Illness - Right Knee Arthroscopy,new
+2027-01-01 17:00,2027-01-01 22:00,2027-01-02,07:00,MIN@IND,Minnesota Timberwolves,Bones Hyland,Out,,Injury/Illness - Right Ankle Sprain,new
+2027-01-01 17:00,2027-01-01 22:00,2027-01-02,07:00,MIN@IND,Minnesota Timberwolves,Jonathan Kuminga,Out,,Injury/Illness - Right Shoulder Sprain,new
+2027-01-01 17:00,2027-01-01 22:00,2027-01-02,07:00,MIN@IND,Minnesota Timberwolves,Terrence Shannon Jr,Questionable,,Injury/Illness - Left Wrist Contusion,new
+2027-01-01 17:00,2027-01-01 22:00,2027-01-02,07:00,MIN@IND,Indiana Pacers,Tyrese Haliburton,Out,,Injury/Illness - Left Hamstring Strain,new
+2027-01-01 17:00,2027-01-01 22:00,2027-01-02,07:00,MIN@IND,Indiana Pacers,Quenton Jackson,Out,,Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture),new
+2027-01-01 17:00,2027-01-01 22:00,2027-01-02,07:00,MIN@IND,Indiana Pacers,Ben Sheppard,Out,,Injury/Illness - Left Meniscus Surgery,new
+2027-01-01 17:00,2027-01-01 22:00,2027-01-02,07:30,DAL@ATL,Atlanta Hawks,Rafael Castro,Questionable,,G League - Two-Way,new
+2027-01-01 17:00,2027-01-01 22:00,2027-01-02,07:30,DAL@ATL,Atlanta Hawks,RayJ Dennis,Questionable,,G League - Two-Way,new
+2027-01-01 17:00,2027-01-01 22:00,2027-01-02,07:30,DAL@ATL,Atlanta Hawks,Mouhamed Gueye,Out,,Injury/Illness - Left Foot Fracture,new
+2027-01-01 17:00,2027-01-01 22:00,2027-01-02,07:30,DAL@ATL,Atlanta Hawks,Jalen Johnson,Out,,Injury/Illness - Left Ankle Sprain,new
+2027-01-01 17:00,2027-01-01 22:00,2027-01-02,07:30,DAL@ATL,Atlanta Hawks,Jock Landale,Out,,Injury/Illness - Left Knee Inflammation,new
+2027-01-01 17:00,2027-01-01 22:00,2027-01-02,07:30,DAL@ATL,Atlanta Hawks,Asa Newell,Out,,Injury/Illness - Left Great Toe Surgery,new
+2027-01-01 17:00,2027-01-01 22:00,2027-01-02,07:30,DAL@ATL,Atlanta Hawks,Henri Veesaar,Out,,Injury/Illness - Right ACL Repair / Surgery,new
+2027-01-01 17:00,2027-01-01 22:00,2027-01-02,07:30,DAL@ATL,Atlanta Hawks,Aaron Wiggins,Out,,Injury/Illness - Left Achilles Tendinitis / Tendinopathy,new
+2027-01-01 17:00,2027-01-01 22:00,2027-01-02,07:30,DAL@ATL,Atlanta Hawks,Jalen Wilson,Questionable,,G League - Two-Way,new
+2027-01-01 17:45,2027-01-01 22:45,2027-01-02,05:00,NYK@DEN,Denver Nuggets,Rui Hachimura,Out,,Injury/Illness - Illness,new
+2027-01-01 17:45,2027-01-01 22:45,2027-01-02,05:00,NYK@DEN,Denver Nuggets,Derrick Jones Jr.,Out,,Injury/Illness - Right Adductor Strain,new
+2027-01-01 17:45,2027-01-01 22:45,2027-01-02,05:00,NYK@DEN,Denver Nuggets,Spencer Jones,Out,,Injury/Illness - Left Thumb Sprain,new
+2027-01-01 17:45,2027-01-01 22:45,2027-01-02,07:00,MIA@NOP,New Orleans Pelicans,Saddiq Bey,Probable,,Injury/Illness - Illness,new
+2027-01-01 17:45,2027-01-01 22:45,2027-01-02,07:00,MIA@NOP,New Orleans Pelicans,Malik Dia,Out,,G League - Two-Way,new
+2027-01-01 17:45,2027-01-01 22:45,2027-01-02,07:00,MIA@NOP,New Orleans Pelicans,AJ Johnson,Out,,G League - On Assignment,new
+2027-01-01 17:45,2027-01-01 22:45,2027-01-02,07:00,MIA@NOP,New Orleans Pelicans,Herbert Jones,Questionable,,Injury/Illness - Right Ankle Sprain,new
+2027-01-01 17:45,2027-01-01 22:45,2027-01-02,07:00,MIA@NOP,New Orleans Pelicans,Jaron Pierre Jr.,Questionable,,G League - Two-Way,new
+2027-01-01 17:45,2027-01-01 22:45,2027-01-02,07:00,MIA@NOP,New Orleans Pelicans,Michael Porter Jr.,Questionable,,Injury/Illness - Illness,new
+2027-01-01 17:45,2027-01-01 22:45,2027-01-02,07:00,MIA@NOP,New Orleans Pelicans,Julian Reese,Out,,G League - Two-Way,new
+2027-01-01 17:45,2027-01-01 22:45,2027-01-02,07:00,MIA@NOP,New Orleans Pelicans,Zion Williamson,Probable,,Injury/Illness - Lower Back Pain,new
+2027-01-01 18:00,2027-01-01 23:00,2027-01-01,07:30,LAC@TOR,Toronto Raptors,Jakob Poeltl,Out,Questionable,Injury/Illness - Right Rib Contusion,status
+2027-01-01 18:00,2027-01-01 23:00,2027-01-01,07:30,LAC@TOR,Toronto Raptors,Immanuel Quickley,Available,Questionable,Injury/Illness - Right Finger Sprain,status
+2027-01-01 18:00,2027-01-01 23:00,2027-01-01,08:00,PHI@MIL,Milwaukee Bucks,Ryan Rollins,Out,Questionable,Injury/Illness - Lumbar Spine Spasm,status
+2027-01-01 18:00,2027-01-01 23:00,2027-01-02,07:00,MIA@NOP,Miami Heat,Tre Donaldson,Out,,G League - Two-Way,new
+2027-01-01 18:00,2027-01-01 23:00,2027-01-02,07:00,MIA@NOP,Miami Heat,Vladislav Goldin,Out,,G League - Two-Way,new
+2027-01-01 18:00,2027-01-01 23:00,2027-01-02,07:00,MIA@NOP,Miami Heat,Tim Hardaway Jr.,Questionable,,Injury/Illness - Head Illness,new
+2027-01-01 18:00,2027-01-01 23:00,2027-01-02,07:00,MIA@NOP,Miami Heat,Pelle Larsson,Probable,,Injury/Illness - Left Ankle Soreness,new
+2027-01-01 18:00,2027-01-01 23:00,2027-01-02,08:00,LAL@CHI,Los Angeles Lakers,Quentin Grimes,Available,,Injury/Illness - Right Finger Splint,new
+2027-01-01 18:00,2027-01-01 23:00,2027-01-02,08:00,LAL@CHI,Los Angeles Lakers,Walker Kessler,Questionable,,Injury/Illness - Illness,new
+2027-01-01 18:00,2027-01-01 23:00,2027-01-02,08:00,LAL@CHI,Los Angeles Lakers,Adou Thiero,Available,,Injury/Illness - Face Mask,new
+2027-01-01 18:00,2027-01-01 23:00,2027-01-02,08:00,UTA@OKC,Oklahoma City Thunder,Chet Holmgren,Out,,Injury/Illness - Right Knee/ Injury Recovery,new
+2027-01-01 18:00,2027-01-01 23:00,2027-01-02,08:00,UTA@OKC,Oklahoma City Thunder,Ajay Mitchell,Out,,Injury/Illness - Left Knee/ Torn ACL- MCL,new
+2027-01-01 18:00,2027-01-01 23:00,2027-01-02,08:00,UTA@OKC,Oklahoma City Thunder,Thomas Sorber,Out,,Injury/Illness - Right Knee Surgery,new
+2027-01-01 18:00,2027-01-01 23:00,2027-01-02,08:00,UTA@OKC,Oklahoma City Thunder,Cason Wallace,Out,,Injury/Illness - Left Shoulder Surgery,new
+2027-01-01 18:00,2027-01-01 23:00,2027-01-02,08:00,UTA@OKC,Oklahoma City Thunder,Jalen Williams,Out,,Injury/Illness - Left Ankle Surgery,new
+2027-01-01 18:15,2027-01-01 23:15,2027-01-01,09:30,BOS@UTA,Utah Jazz,Harrison Ingram,Available,Questionable,G League - Two-Way,status
+2027-01-01 18:30,2027-01-01 23:30,2027-01-01,08:00,PHI@MIL,Philadelphia 76ers,Kentavious Caldwell-Pope,Out,Questionable,Injury/Illness - Left Toe Sprain,status
+2027-01-01 18:30,2027-01-01 23:30,2027-01-01,08:00,PHI@MIL,Philadelphia 76ers,VJ Edgecombe,Out,Questionable,Injury/Illness - Lumbar Spine Contusion,status
