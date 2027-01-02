@@ -10993,3 +10993,39 @@ captured_utc,minutes_to_tip,event_id,commence_utc,away,home,book,market,selectio
 2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,betus,spreads,Houston Rockets,-13.5,1.91
 2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,betus,totals,Over,219.5,1.91
 2027-01-01T22:07:09Z,212.8,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks,Houston Rockets,betus,totals,Under,219.5,1.91
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,fanduel,spreads,Boston Celtics,-8.5,1.87
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,fanduel,spreads,Utah Jazz,8.5,1.95
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,fanduel,totals,Over,224.5,1.91
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,fanduel,totals,Under,224.5,1.91
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,betrivers,spreads,Boston Celtics,-8.5,1.85
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,betrivers,spreads,Utah Jazz,8.5,1.95
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,betrivers,totals,Over,223.5,1.93
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,betrivers,totals,Under,223.5,1.88
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,draftkings,spreads,Boston Celtics,-9.5,1.96
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,draftkings,spreads,Utah Jazz,9.5,1.86
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,draftkings,totals,Over,224.5,1.88
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,draftkings,totals,Under,224.5,1.93
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,betmgm,spreads,Boston Celtics,-8.5,1.87
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,betmgm,spreads,Utah Jazz,8.5,1.98
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,betmgm,totals,Over,224.5,1.93
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,betmgm,totals,Under,224.5,1.91
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,lowvig,spreads,Boston Celtics,-9.0,1.96
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,lowvig,spreads,Utah Jazz,9.0,1.93
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,lowvig,totals,Over,224.5,1.93
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,lowvig,totals,Under,224.5,1.93
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,betonlineag,spreads,Boston Celtics,-9.0,1.93
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,betonlineag,spreads,Utah Jazz,9.0,1.89
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,betonlineag,totals,Over,224.5,1.91
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,betonlineag,totals,Under,224.5,1.91
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,bovada,spreads,Boston Celtics,-9.5,1.95
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,bovada,spreads,Utah Jazz,9.5,1.87
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,bovada,totals,Over,224.0,1.91
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,bovada,totals,Under,224.0,1.91
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,mybookieag,spreads,Boston Celtics,-8.5,1.91
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,mybookieag,spreads,Utah Jazz,8.5,1.91
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,mybookieag,totals,Over,224.5,1.91
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,mybookieag,totals,Under,224.5,1.91
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,betus,spreads,Boston Celtics,-9.0,1.91
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,betus,spreads,Utah Jazz,9.0,1.91
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,betus,totals,Over,224.5,1.91
+2027-01-02T02:39:52Z,0.1,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics,Utah Jazz,betus,totals,Under,224.5,1.91
